@@ -8,7 +8,7 @@ Dans **THEMERYS Pro**, vous retrouverez la liste de vos proforma ou devis dans l
 ## Accéder à la liste
 Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Facturation` puis sur `Proforma`.
 
-![img alt](/img/proforma-goto.png)
+![img alt](/img/proforma-goto.webp)
 
 ## Présentation
 ### Affichage par période
@@ -28,7 +28,7 @@ Juste en dessous se trouve le tableau (5) de liste.
 
 Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
 la **[documentation](../../outils/tableaux)** dédiée.
-![img alt](/img/proforma-structure.png)
+![img alt](/img/proforma-structure.webp)
 
 Parmi les colonnes présentées, certaines vous permettent de savoir en un coup d'oeil la situation du proforma.
 Nous avons donc :
@@ -38,11 +38,11 @@ Nous avons donc :
 `Vesrion active` (2) qui est marquée par une étoile ⭐ si c'est le cas. D'autre icones peuvent également y faire leur apparition 
 comme celui d'un document (3) si le proforma est à la source d'une facture.
 
-![img alt](/img/proforma-colonnes.png)
+![img alt](/img/proforma-colonnes.webp)
 
 ## Créer un nouveau proforma
 Tout d'abord, vous devez savoir qu'il vous est possible de lancer la création d'une facture depuis le `bouton d'ajout rapide` présent sur toutes les pages.
-![img alt](/img/proforma-ajout-rapide.png)
+![img alt](/img/proforma-ajout-rapide.webp)
 
 Néanmoins, une fois sur la pages des `Proforma`, vous trouverez un tableau de liste (1).
 
@@ -56,7 +56,7 @@ Cela nous permet de vous proposer le plus d'options possibles pour la création 
 
 :::
 
-![img alt](/img/proforma-creation.png)
+![img alt](/img/proforma-creation.webp)
 
 ## Modifier un proforma
 Si vous souhaitez modifier les informations d'un proforma, il vous faudra :
@@ -76,7 +76,7 @@ Les proforma qui sont `Approuvés` (à l'origine d'une facture) ne peuvent plus 
 
 :::
 
-![img alt](/img/proforma-modifier.png)
+![img alt](/img/proforma-modifier.webp)
 
 ## Autres actions
 En plus de la modification, vous pouvez effectuer d'autres actions :
@@ -91,7 +91,7 @@ En plus de la modification, vous pouvez effectuer d'autres actions :
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/proforma-action-bouton.png)
+![img alt](/img/proforma-action-bouton.webp)
 
 :::info
 

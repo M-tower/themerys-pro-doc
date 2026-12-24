@@ -8,7 +8,7 @@ Qui dit gestion de stock éfficace, dit système d'inventaires performant! **THE
 ## Accéder à la page
 Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Inventaires`.
 
-![img alt](/img/inventaires-goto.png)
+![img alt](/img/inventaires-goto.webp)
 
 ## Présentation
 La page des inventaires est composée de deux parties :
@@ -21,12 +21,12 @@ Vous aurez ainsi 4 indicateurs :
 - Les Réceptions qui sont en attente suite à une commande auprès des fournisseurs,
 - Les Livraisons aux clients qui sont en attente.
 
-![img alt](/img/inventaires-bloc-info.png)
+![img alt](/img/inventaires-bloc-info.webp)
 
 ### Les tableaux de données
 Un système d'onglets (1) vous permettra de basculer entre plusieurs tableaux, grâce aux boutons de sélections (2).
 
-![img alt](/img/inventaires-structure.png)
+![img alt](/img/inventaires-structure.webp)
 
 ## Liste des stockages
 Les **stockages** représentent des groupes d'articles qui partagent la même unité de quantification (ex. Pce, Kg, Litre, ...), entreposés physiquement ou non.
@@ -39,7 +39,7 @@ la **[documentation](../outils/tableaux)** dédiée.
 ### Créer un nouveau stockage
 Pour ajouter un nouveau stockage à la liste, veuillez cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
 
-![img alt](/img/stockages-creation.png)
+![img alt](/img/stockages-creation.webp)
 
 Une fois sur le formulaire, vous aurez deux options à activer ou désactiver :
 - `Lier à un projet` (1) : comme son nom l'indique, vous avez la possibilité de créer un stockage uniquement dans le cadre d'un projet client que vous exécuté.
@@ -69,7 +69,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/stockages-creation-form.png)
+![img alt](/img/stockages-creation-form.webp)
 
 Félicitation 🎊, vous avez créé un stockage dans  **THEMERYS Pro**!
 
@@ -87,7 +87,7 @@ Vous avez 2 possibilités :
 - ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/stockages-modifier.png)
+![img alt](/img/stockages-modifier.webp)
 
 3. **Validation**
 
@@ -103,7 +103,7 @@ Dans cet onglet, vous avez la possibilité d'effectuer un certain nombre d'actio
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/stockages-action-bouton.png)
+![img alt](/img/stockages-action-bouton.webp)
 
 ## Etat des stocks
 Cet onglet vous donne la situation en temps réel des stockages avec l'option `Gestion de stock` activée.
@@ -115,7 +115,7 @@ Tout comme dans la plus part des tableaux, vous pourrez effectuer certaines acti
 - afficher le **[journal des opérations](#journal)** uniquement pour ce stockage,
 - faire un ajustement de la quantité actuelle, grâce aux **[bons d'ajustement](./bons-ajustement)** en cliquant sur l'option `Ajuster le stock final`.
 
-![img alt](/img/etat-stocks.png)
+![img alt](/img/etat-stocks.webp)
 
 ## Journal
 Il s'agit du registre des mouvements qui ont été enregistrés sur tous les stockages.
@@ -129,7 +129,7 @@ Dans cet onglet, le tableau est assez riche d'informations sur chaque mouvement.
 
 Dans les colonnes de départ et d'arrivée, des mentions en surbrillance vous permet de savoir de quel entité il s'agit, d'un simple coup d'oeil.
 
-![img alt](/img/journal.png)
+![img alt](/img/journal.webp)
 
 ## Fil d'Attente
 Dans **THEMERYS Pro** dès que vous crée une facture qui contient des lignes d'**[articles](../articles-prestations)** à livrer, cela crée automatiquement 
@@ -150,7 +150,7 @@ Dans ce tableau, il vous sera possible d'effectuer certaines actions (2) :
 - Consulter la **[Facture]** et la **[Dépense]** à l'origine
 - Consulter la liste des bons de **[Livraison](./bons-sortie)** ou de **[reception](./bons-reception)** correspondants
 
-![img alt](/img/fil-attente.png)
+![img alt](/img/fil-attente.webp)
 
 :::info
 

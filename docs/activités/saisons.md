@@ -10,7 +10,7 @@ Dès la création de votre espace, une saison par défaut est automatiquement cr
 ## Accéder à la page
 Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Activités` (1) puis sur `Saisons` (2).
 
-![img alt](/img/saisons-goto.png)
+![img alt](/img/saisons-goto.webp)
 
 ## Présentation
 La page des saisons est composée principalement du tableau de liste (1).
@@ -20,7 +20,7 @@ la **[documentation](../outils/tableaux)** dédiée.
 ## Créer une nouvelle saison
 Pour ajouter une nouvelle saison à la liste, veuillez cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
 
-![img alt](/img/saisons-creation.png)
+![img alt](/img/saisons-creation.webp)
 
 Une fois sur le formulaire, vous devez définir le `nom` et la `date de début` de la saison.
 
@@ -32,7 +32,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/saisons-creation-form.png)
+![img alt](/img/saisons-creation-form.webp)
 
 Félicitation 🎊, vous avez créé une saison dans **THEMERYS Pro**!
 
@@ -48,7 +48,7 @@ en y entrant une information qui lui est propre (le **Nom** de préférence).
 Utilisez ensuite le bouton d'action (2) situé à l'extrémité droite de la ligne puis cliquez sur `Modifier` (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/saisons-modifier.png)
+![img alt](/img/saisons-modifier.webp)
 
 3. **Validation**
 
@@ -64,7 +64,7 @@ Vous avez la possibilité d'effectuer un certain nombre d'actions sur les lignes
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/saisons-action-bouton.png)
+![img alt](/img/saisons-action-bouton.webp)
 
 :::info
 

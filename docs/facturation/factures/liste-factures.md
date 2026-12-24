@@ -8,7 +8,7 @@ Dans **THEMERYS Pro**, vous retrouverez la liste de vos factures ou devis dans l
 ## Accéder à la liste
 Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Facturation` puis sur `facture`.
 
-![img alt](/img/factures-goto.png)
+![img alt](/img/factures-goto.webp)
 
 ## Présentation
 ### Affichage par période
@@ -35,7 +35,7 @@ Juste en dessous se trouve le tableau (9) de liste.
 
 Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
 la **[documentation](../../outils/tableaux)** dédiée.
-![img alt](/img/factures-structure.png)
+![img alt](/img/factures-structure.webp)
 
 Parmi les colonnes présentées, certaines vous permettent de savoir en un coup d'oeil la situation de la facture.
 Nous avons donc :
@@ -51,16 +51,16 @@ Vous avez des notifications visuelles dans cette colonne sous la forme d'un poin
 :::
 
 `État` (2) : cette colonne peut contenir plusieurs indications à la fois, en forme d'icones. Ainsi on peut avoir :
-- ![img alt](/img/factures-icone-soldee.png) si la facture est soldée,
-- ![img alt](/img/factures-icone-livree.png) si les commandes liées à la facture sont livrées,
-- ![img alt](/img/factures-icone-liee-proforma.png) si la facture a été générée à partir d'un proforma,
-- ![img alt](/img/factures-icone-envoyee.png) si la facture a été envoyé par mail depuis **THEMERYS Pro**.
+- ![img alt](/img/factures-icone-soldee.webp) si la facture est soldée,
+- ![img alt](/img/factures-icone-livree.webp) si les commandes liées à la facture sont livrées,
+- ![img alt](/img/factures-icone-liee-proforma.webp) si la facture a été générée à partir d'un proforma,
+- ![img alt](/img/factures-icone-envoyee.webp) si la facture a été envoyé par mail depuis **THEMERYS Pro**.
 
-![img alt](/img/factures-colonnes.png)
+![img alt](/img/factures-colonnes.webp)
 
 ## Créer une nouvelle facture
 Tout d'abord, vous devez savoir qu'il vous est possible de lancer la création d'une facture depuis le `bouton d'ajout rapide` présent sur toutes les pages connectées.
-![img alt](/img/factures-ajout-rapide.png)
+![img alt](/img/factures-ajout-rapide.webp)
 
 Néanmoins, une fois sur la pages des `factures`, pour ajouter une nouvelle facture à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` (1) situé juste au dessus du champ de recherche (2).
 Vous serez redirigé(e)s sur la **[pages d'édition](./edition-facture)**.
@@ -72,7 +72,7 @@ Cela nous permet de vous proposer le plus d'options possibles pour la création 
 
 :::
 
-![img alt](/img/factures-creation.png)
+![img alt](/img/factures-creation.webp)
 
 ## Modifier une facture
 Si vous souhaitez modifier les informations d'une facture, il vous faudra :
@@ -86,7 +86,7 @@ en y entrant une information qui lui est propre (de préférence le **numero du 
 Vous devez ensuite cliquer sur le bouton d'action situé à l'extrémité droite de la ligne (2), puis sur `Modifier` (3).
 Cela déclenchera une redirection vers la **[pages d'édition](./edition-facture)**.
 
-![img alt](/img/factures-modifier.png)
+![img alt](/img/factures-modifier.webp)
 
 ## Autres actions
 En plus de la modification, vous pouvez effectuer d'autres actions :
@@ -101,7 +101,7 @@ En plus de la modification, vous pouvez effectuer d'autres actions :
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/factures-action-bouton.png)
+![img alt](/img/factures-action-bouton.webp)
 
 ### Les relances sur les paiements
 Dans **THEMERYS Pro**, il vous est possible de gérer les relances sur une facture. 
@@ -117,7 +117,7 @@ Il est composé de 2 parties : le panneau d'enregistrement des relances (1) et l
 
 Dans le panneau d'enregistrement, vous pouvez y choisir le type de relance (3) et dans la liste, vous pouvez utiliser le bouton d'action (4) sur les lignes pour afficher le contenu de chaque relance (5).
 
-![img alt](/img/factures-form-relance.png)
+![img alt](/img/factures-form-relance.webp)
 
 :::info
 

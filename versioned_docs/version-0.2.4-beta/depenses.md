@@ -10,7 +10,7 @@ Dans **THEMERYS Pro** vous pouvez ajouter des dépenses et gérer leurs paiement
 ## Accéder à la liste
 Dans le menu de gauche, vous pouvez y accéder en cliquant  sur `Dépenses`.
 
-![img alt](/img/depenses-goto.png)
+![img alt](/img/depenses-goto.webp)
 
 ## Présentation
 ### Affichage par période
@@ -36,22 +36,22 @@ Avant le tableau de liste, vous avez des barres de progression illustrant :
 Juste en dessous se trouve le tableau (9) de liste.
 Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
 la **[documentation](./outils/tableaux)** dédiée.
-![img alt](/img/depenses-structure.png)
+![img alt](/img/depenses-structure.webp)
 
 Parmi les colonnes présentées dans le tableau, la colonne `État` vous permet de savoir en un coup d'oeil la situation de la dépense.
 Nous avons donc :
 
-- ![img alt](/img/factures-icone-soldee.png) si la dépense est soldée,
-- ![img alt](/img/factures-icone-livree.png) si les commandes liées à la dépense sont livrées (vous avez reçu tout ce que vous avez commandé),
-- ![img alt](/img/depenses-icone-document.png) si la dépense a un `Document attaché` (facture fournisseur scannée).
+- ![img alt](/img/factures-icone-soldee.webp) si la dépense est soldée,
+- ![img alt](/img/factures-icone-livree.webp) si les commandes liées à la dépense sont livrées (vous avez reçu tout ce que vous avez commandé),
+- ![img alt](/img/depenses-icone-document.webp) si la dépense a un `Document attaché` (facture fournisseur scannée).
 
 ## Créer une nouvelle dépense
 Tout d'abord, vous devez savoir qu'il vous est possible de lancer la création d'une dépense depuis le `bouton d'ajout rapide` présent sur toutes les pages connectées.
-![img alt](/img/depenses-ajout-rapide.png)
+![img alt](/img/depenses-ajout-rapide.webp)
 
 Néanmoins, une fois sur la pages des `dépenses`, pour ajouter une nouvelle dépense à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
 
-![img alt](/img/bons-reception-creation.png)
+![img alt](/img/bons-reception-creation.webp)
 
 Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est composé de plusieurs éléments :
 - **[Les informations de facturation](#les-informations-de-facturation)** (1) : Lier à un projet, Date, Type de dépense, Fournisseur/Consultant/Sous-traitant, ...
@@ -62,7 +62,7 @@ Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est compo
 **[les détails des paiements](#les-détails-des-paiements)** 
 et **[le document attaché](#le-document-attaché)**.
 
-![img alt](/img/depenses-form-structure.png)
+![img alt](/img/depenses-form-structure.webp)
 
 ### Les informations de facturation
 Dans cette partie, vous pouvez définir :
@@ -72,7 +72,7 @@ Dans cette partie, vous pouvez définir :
 - le fournisseur (ou le consultant/sous-traitant si la dépense est de type `Consustance` ou `Sous-traitance`) (4);
 - le motif de la dépense (5)
 
-![img alt](/img/depenses-form-facturation.png)
+![img alt](/img/depenses-form-facturation.webp)
 
 
 :::tip
@@ -90,7 +90,7 @@ Ainsi, vous y trouverez :
 - le total `payé` (5)
 - le `solde` final (6)
 
-![img alt](/img/depenses-form-details.png)
+![img alt](/img/depenses-form-details.webp)
 
 ### Le bouton "Dépense déjà soldée"
 Cette option située au dessus des `Détails`, une fois activée, va définir une ligne de paiement **"unique"** avec le même montant que le Total de la dépense.
@@ -114,13 +114,13 @@ Dans cet onglet, vous trouverez un bouton `+ AJOUTER UNE LIGNE` (1) situé juste
 
 2. **Les boutons d'action**
 
-Vous pouvez effectuer un certains nombre d'actions sur chaque ligne. Le menu d'action est accessible en cliquant sur l'icone ![img alt](/img/edition-proforma-form-lignes-menu-icone.png) (2) située à l'extrémité.
+Vous pouvez effectuer un certains nombre d'actions sur chaque ligne. Le menu d'action est accessible en cliquant sur l'icone ![img alt](/img/edition-proforma-form-lignes-menu-icone.webp) (2) située à l'extrémité.
 
 Vous pouvez donc : 
 - **Déplacer la ligne** vers le Haut ou vers le Bas,
 - **Supprimer la ligne**.
 
-![img alt](/img/depenses-form-details-commande.png)
+![img alt](/img/depenses-form-details-commande.webp)
 
 ### Les détails des paiements
 Dans **THEMERYS Pro**, vos paiements sont enregistrés directement sur les dépenses. Et cela se passe dans l'onglet `DÉTAILS DES PAIEMENTS`.
@@ -128,7 +128,7 @@ Il est composé de 2 blocs :
 - la liste des paiements enregistrés (1) où vous aurez un tableau de paiements et un bouton (2) pour en ajouter,
 - un panneau (3) qui résume le `total des paiements` et du `reste à payer`.
 
-![img alt](/img/edition-facture-form-paiements.png)
+![img alt](/img/edition-facture-form-paiements.webp)
 
 **Ajouter un paiement**
 
@@ -143,7 +143,7 @@ En suite vous devez remplir les champs :
 
 Dès que vous avez fini, cliquez sur le bouton `ENREGISTRER` (5) et le tableau des paiements sera automatiquement mis à jour.
 
-![img alt](/img/edition-facture-form-paiements-ajouter.png)
+![img alt](/img/edition-facture-form-paiements-ajouter.webp)
 
 **Modifier un paiement**
 
@@ -170,7 +170,7 @@ Cela se passe dans l'onglet `DOCUMENT ATTACHÉ` qui est divisé en 3 parties :
 
 Vous avez également la possibilité de supprimer un document déjà attaché à une dépense. Pour ce faire, vous devez aller dans le même onglet, puis cliquer sur `Options` (4) puis sur `Supprimer` (5)
 
-![img alt](/img/depenses-form-document.png)
+![img alt](/img/depenses-form-document.webp)
 
 :::warning
 
@@ -186,7 +186,7 @@ Félicitation 🎊, vous avez créé votre dépense dans  **THEMERYS Pro**!
 
 Cela peut être pratique pour maintenir à jour vos stocks, si vous avez reçu partiellement ou totalement votre commande.
 
-![img alt](/img/depenses-save-suggestion.png)
+![img alt](/img/depenses-save-suggestion.webp)
 
 ## Modifier une dépense
 Si vous souhaitez modifier les informations et / ou ajouter un paiement à une dépense, il vous faudra :
@@ -200,7 +200,7 @@ en y entrant une information qui lui est propre (de préférence, le **numéro d
 Vous devez utiliser le bouton d'action situé à l'extrémité droite de la ligne (2), puis cliquez sur l'option `Modifier` (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/depenses-modifier.png)
+![img alt](/img/depenses-modifier.webp)
 
 3. **Validation**
 
@@ -216,7 +216,7 @@ En plus de la modification, vous pouvez effectuer d'autres actions :
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/depenses-action-bouton.png)
+![img alt](/img/depenses-action-bouton.webp)
 
 :::info
 

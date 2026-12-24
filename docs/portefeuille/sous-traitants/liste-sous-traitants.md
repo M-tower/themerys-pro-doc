@@ -9,7 +9,7 @@ Dans **THEMERYS Pro**, vous retrouverez la liste de vos sous-traitants dans la r
 Depuis le **Tableau de bord** (ou n'importe quelle autre page), vous pouvez accéder à la liste des sous-traitants via le 
 menu de gauche, en cliquant sur `Portefeuille`(1) puis sur `sous-traitants` (2).
 
-![img alt](/img/sous-traitant-goto.png)
+![img alt](/img/sous-traitant-goto.webp)
 
 ### Créer un nouveau sous-traitant
 Une fois sur la pages des `sous-traitants`, vous trouverez un tableau de liste (1).
@@ -18,7 +18,7 @@ la **[documentation](../../outils/tableaux)** dédiée.
 
 Pour ajouter un nouveau sous-traitant à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
 
-![img alt](/img/sous-traitants-creation.png)
+![img alt](/img/sous-traitants-creation.webp)
 
 Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
 
@@ -28,7 +28,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/consultants-creation-form.png)
+![img alt](/img/consultants-creation-form.webp)
 
 Félicitation 🎊, vous avez créé votre premier sous-traitant dans  **THEMERYS Pro**!
 
@@ -44,7 +44,7 @@ en y entrant une information qui lui est propre (la **raison sociale** de préf�
 Vous avez 2 possibilités : cliquer sur la ligne du sous-traitant concerné (2) ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/sous-traitants-modifier.png)
+![img alt](/img/sous-traitants-modifier.webp)
 
 3. **Validation**
 
@@ -58,7 +58,7 @@ Sur la page des sous-traitants, vous avez la possibilité d'effectuer un certain
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/consultants-action-bouton.png)
+![img alt](/img/consultants-action-bouton.webp)
 
 :::info
 

@@ -21,7 +21,7 @@ vous ne verrez que cette partie du tableau de bord!
 
 :::
 
-![img alt](/img/dashboard-benvenue-astuces.png)
+![img alt](/img/dashboard-benvenue-astuces.webp)
 
 ## Les chiffres
 Outre les panneaux d'aide, la première partie de tableau de bord rassembles des chiffres liés à vos activités commerciales enregistré dans **THEMERYS Pro**.
@@ -41,7 +41,7 @@ et le **total des dépenses concédées** (6).
 
 Et à droite, le rapport entre le total des **restes à payer** et le **total des factures** (7).
 
-![img alt](/img/dashboard-chiffres.png)
+![img alt](/img/dashboard-chiffres.webp)
 
 ## Les chiffres liés aux projets
 
@@ -62,11 +62,11 @@ En suite vous avez les panneaux de rapports liés :
 - aux dépenses et factures, (5)
 - à l'exécution des projets. (6)
 
-![img alt](/img/dashboard-chiffres-projets.png)
+![img alt](/img/dashboard-chiffres-projets.webp)
 
 En bas de cet onglet, vous trouverez des tableaux de classement des Clients et des projets !
 
-![img alt](/img/dashboard-classement-projets.png)
+![img alt](/img/dashboard-classement-projets.webp)
 
 ## Les courbes de performances
 
@@ -74,7 +74,7 @@ Dans cette partie du tableau de bord, vous trouverez des courbes comparatives de
 - des **nouveaux clients** acquis, (1)
 - du **chiffre d'affaire réalisé**. (2)
 
-![img alt](/img/dashboard-courbe-performance.png)
+![img alt](/img/dashboard-courbe-performance.webp)
 
 ## Les tableaux de classement
 Retrouvez dans cette section, vous trouverez des classements basés sur des totaux :
@@ -83,11 +83,11 @@ Retrouvez dans cette section, vous trouverez des classements basés sur des tota
 - des fournisseurs en fonction des Totaux des dépenses enregistrées, (3)
 - des dépenses en fonction des totaux. (4)
 
-![img alt](/img/dashboard-classement.png)
+![img alt](/img/dashboard-classement.webp)
 
 :::tip
 
-1. Dans les tableaux de classement, cliquez sur les icones d'ouverture ![img alt](/img/dashboard-icon-open.png) pour accéder à l'entité évoquée sur la ligne.
+1. Dans les tableaux de classement, cliquez sur les icones d'ouverture ![img alt](/img/dashboard-icon-open.webp) pour accéder à l'entité évoquée sur la ligne.
 2. Toujours dans les tableaux de classement, vous pouvez afficher les données de l'année courante ou de toutes les périodes grâce à des boutons prévus à cet effet, 
 situés en haut des tableaux.
 

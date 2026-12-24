@@ -18,7 +18,7 @@ Même si cela peut changer d'une page à l'autre, les tableaux de liste disposen
 - **les boutons d'action** (6) des lignes permettent souvent d'avoir plusieurs options pour les données correspondantes;
 - **les boutons de pagination** (7) pour naviguer entre les pages du tableau sans chargement supplémentaire.  
 
-![img alt](/img/tableaux-structure.png)
+![img alt](/img/tableaux-structure.webp)
 
 ### Le module de filtres
 Il n'est présent que sur certains tableaux.
@@ -28,11 +28,11 @@ Vous pouvez ensuite cliquer sur l'une d'entre elles pour l'appliquer et renseign
 
 Dès que vous appliquez au moins 1 filtre au tableau, il y a un bouton d'effacement qui apparaît (3). Il permet de retirer tous les filtres à la fois.
 
-![img alt](/img/tableaux-filtre.png)
+![img alt](/img/tableaux-filtre.webp)
 
 Il existe 2 types de filtre : 
 - par texte simple : où vous remplissez un champ de texte (il s'agit de celui de l'exemple du dessus),
 - par choix : où vous activez des critaires. Cela est bien adapté pour des colonnes de type `Etat` par exemple.
 
-![img alt](/img/tableaux-filtre-choix.png)
+![img alt](/img/tableaux-filtre-choix.webp)
 

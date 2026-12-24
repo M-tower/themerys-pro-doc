@@ -10,12 +10,12 @@ Les produits et/ou services que vous facturez ou achetez sont répertoriés sur 
 Pour accéder à cette page dans **THEMERYS Pro**, utilisez le menu de gauche. Vous la trouverez juste en dessous du 
 groupe d'onglets `Portefeuille`
 
-![img alt](/img/articles-goto.png)
+![img alt](/img/articles-goto.webp)
 
 ## Structure de la page
 Une fois sur la page, un système d'onglets (1) vous permettra de basculer entre les Articles et les Prestations, grâce aux boutons de sélections (2).
 
-![img alt](/img/articles-structure.png)
+![img alt](/img/articles-structure.webp)
 
 ## Liste des articles / prestations
 Dans l'onglet correspondant, vous avez un tableau (1) présentant la liste des articles / prestations.
@@ -25,7 +25,7 @@ la **[documentation](./outils/tableaux)** dédiée.
 ### Créer un nouvel article / prestation
 Pour ajouter un nouvel article / prestation à la liste, veuillez cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
 
-![img alt](/img/articles-creation.png)
+![img alt](/img/articles-creation.webp)
 
 Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
 
@@ -43,7 +43,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/articles-creation-form.png)
+![img alt](/img/articles-creation-form.webp)
 
 Félicitation 🎊, vous avez ajouté votre article / prestation dans  **THEMERYS Pro**!
 
@@ -61,7 +61,7 @@ Vous avez 2 possibilités :
 - ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/articles-modifier.png)
+![img alt](/img/articles-modifier.webp)
 
 3. **Validation**
 
@@ -81,7 +81,7 @@ Dans chaque onglet, vous avez la possibilité d'effectuer un certain nombre d'ac
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/articles-action-bouton.png)
+![img alt](/img/articles-action-bouton.webp)
 
 :::info
 

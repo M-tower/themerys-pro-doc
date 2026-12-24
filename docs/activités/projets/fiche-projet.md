@@ -9,7 +9,7 @@ sidebar_position: 2
 Pour accéder à la fiche d'un projet, il faudrait d'abord le retrouver dans la **[liste des projets](./liste-projets#accéder-à-la-liste)**.
 Puis utiliser le bouton d'action à l'extrémité de la ligne et choisir l'option `Consulter la fiche`.
 
-![img alt](/img/fiche-projet-goto.png)
+![img alt](/img/fiche-projet-goto.webp)
 
 ## Présentation
 Les fiches sont constituées de 3 parties :
@@ -17,7 +17,7 @@ Les fiches sont constituées de 3 parties :
 ### Le bloc d'information
 Il résume les informations liées au projet. Comme par exemple : La raison sociale du client/prospect, le code du projet, date de début, ...
 
-![img alt](/img/fiche-projet-bloc-info.png)
+![img alt](/img/fiche-projet-bloc-info.webp)
 
 ### Quelques stats sur les finances
 Vous y trouverez des barres de chargement illustrant :
@@ -28,7 +28,7 @@ Vous y trouverez des barres de chargement illustrant :
 - la `Marge prévisionnelle` en fonction du pourcentage que vous avez défini par rapport au `Total facturé` (5),
 - les `Prestations terminées` par rapport à `Toutes les prestations facturées` (6)
 
-![img alt](/img/fiche-projet-bloc-finances.png)
+![img alt](/img/fiche-projet-bloc-finances.webp)
 
 ### Le bloc des activités
 Vous y trouverez 5 onglets principaux: 
@@ -39,7 +39,7 @@ Vous y trouverez 5 onglets principaux:
 4. `LOCALISATION` : carte interactive avec la localisation du site (lieu d'intervention) (si les coordonnées ont été renseignées parmi les informations du projet)
 5. `DOCUMENTS` : fichiers importés `entrants` (ex. documents administratifs, documents fournis par le client, ...) et `sortants` (ex. Rapport de fin de projet, livrables, ...)
 
-![img alt](/img/fiche-projet-bloc-activite.png)
+![img alt](/img/fiche-projet-bloc-activite.webp)
 
 ## Actions possibles
 Vous pouvez effectuer pas mal d'actions depuis la fiche d'un projet.
@@ -51,7 +51,7 @@ Notez également qu'il vous est possible de supprimer le projet grace au bouton 
 ### Boucler le projet
 Une fois que toutes les factures liées ont été soldée et les dépenses réglées, vous pouvez `boucler de projet` grâce au bouton (3) prévu à cet effet!
 
-![img alt](/img/fiche-projet-editer.png)
+![img alt](/img/fiche-projet-editer.webp)
 
 :::warning
 

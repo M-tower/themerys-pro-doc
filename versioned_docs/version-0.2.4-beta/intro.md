@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Introduction
 
-![img alt](/img/Logo-themerys-pro-saas-erp.png)
+![img alt](/img/Logo-themerys-pro-saas-erp.webp)
 
 Bienvenue sur la Documentation de **THEMERYS Pro**. Un ERP pensé pour les TPE, PME & PMI.
 
@@ -27,7 +27,7 @@ Ou y **accéder directement** via le lien **[themerys.com](https://themerys.com)
 
 ## Page de connexion
 
-![img alt](/img/login.png)
+![img alt](/img/login.webp)
 
 Il s'agit de la première page que vous verez en accédant à l'application pour la première fois. Elle vous donne la possibilité en plus de la connexion de vous inscrire
 si vous n'avez pas encore de compte. 

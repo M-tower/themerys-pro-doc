@@ -9,7 +9,7 @@ Dans **THEMERYS Pro**, vous retrouverez la liste de vos projets dans la rubrique
 Depuis le **Tableau de bord** (ou n'importe quelle autre page), vous pouvez accéder à la liste des projets via le 
 menu de gauche, en cliquant sur `Activités`(1) puis sur `Projets` (2).
 
-![img alt](/img/projets-goto.png)
+![img alt](/img/projets-goto.webp)
 
 ## Présentation
 ### Affichage par période
@@ -37,7 +37,7 @@ Juste en dessous se trouve le tableau (10) de liste.
 
 Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
 la **[documentation](../../outils/tableaux)** dédiée.
-![img alt](/img/projets-structure.png)
+![img alt](/img/projets-structure.webp)
 
 Parmi les colonnes présentées dans le tableau, la colonne `État` vous permet de savoir en un coup d'oeil la situation de la dépense.
 Nous avons donc :
@@ -48,11 +48,11 @@ Nous avons donc :
 
 ### Créer un nouveau projet
 Tout d'abord, vous devez savoir qu'il vous est possible de lancer la création d'un projet depuis le `bouton d'ajout rapide` présent sur toutes les pages connectées.
-![img alt](/img/projets-ajout-rapide.png)
+![img alt](/img/projets-ajout-rapide.webp)
 
 Néanmoins, une fois sur la pages des `projets`, pour ajouter un nouveau projet à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
 
-![img alt](/img/bons-reception-creation.png)
+![img alt](/img/bons-reception-creation.webp)
 
 Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
 
@@ -70,7 +70,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/projets-creation-form.png)
+![img alt](/img/projets-creation-form.webp)
 
 Félicitation 🎊, vous avez créé votre premier projet dans  **THEMERYS Pro**!
 
@@ -86,7 +86,7 @@ en y entrant une information qui lui est propre (de préférence le **nom du pro
 Utilisez le bouton d'action situé à l'extrémité droite de la ligne (2) puis cliquez sur `Modifier` (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/projets-modifier.png)
+![img alt](/img/projets-modifier.webp)
 
 3. **Validation**
 
@@ -103,13 +103,13 @@ Sur la page des projets, vous avez la possibilité d'effectuer un certain nombre
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/projets-action-bouton.png)
+![img alt](/img/projets-action-bouton.webp)
 
 **Les Détails des finances du projet**
 
 Comme indiqué plus haut, vous pouvez afficher les détails des finances. Cela vous donne une vision globale sur les finances d'un projet.
 
-![img alt](/img/projets-details-finances.png)
+![img alt](/img/projets-details-finances.webp)
 
 :::info
 

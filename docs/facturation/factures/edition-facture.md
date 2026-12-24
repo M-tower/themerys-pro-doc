@@ -23,7 +23,7 @@ La page d'édition est composée de plusieurs éléments :
 - **[Les boutons de sélections](#les-boutons-de-sélections-des-commandes)** de l'onglet de commande (8)
 - **[Les onglets de commande](#les-onglets-de-commande)** (9)*
 
-![img alt](/img/edition-facture-structure.png)
+![img alt](/img/edition-facture-structure.webp)
 
 ### L'aperçu du document
 Elle vous présente la forme du document en temps réel au gré des modifications que vous faites. Cela peut vous aider à prévisualiser le document avant l'enregistrement.
@@ -50,7 +50,7 @@ En plus d'une libre personnalisation, **THEMERYS Pro** supporte la gestion de s�
 - de `modifier le séquençage` (1) (action possible tant qu'aucun document du même type n'est enregistré),
 - d'`Activer` ou `Désactiver` (2) le séquençage (Utile s'il y en a plusieurs).
 
-![img alt](/img/edition-proforma-sequencage.png)
+![img alt](/img/edition-proforma-sequencage.webp)
 
 Si vous voulez en savoir plus sur la `modification du séquençage` de **THEMERYS Pro**, veuillez consulter
 la **[documentation sur le séquençage](../../outils/sequencage)**.
@@ -76,18 +76,18 @@ Le premier onglet `RÉGLAGES` vous permet d'effectuer certaines actions sur le d
 - Termes & Conditions (3) : Des mentions au dessus et en dessous du tableau d'articles (Ex: conditions générales de paiement, RIB, ...)
 - Définir les paramètres comme par défaut (4) : Vous évite de redéfinir les mêmes réglages à chaque fois.
 
-![img alt](/img/edition-proforma-reglages.png)
+![img alt](/img/edition-proforma-reglages.webp)
 
 Le deuxième onglet `ENVOYER` vous permet, grâce à un formulaire, d'envoyer par mail le document généré directement depuis **THEMERYS Pro**.
 
-![img alt](/img/edition-proforma-envoyer.png)
+![img alt](/img/edition-proforma-envoyer.webp)
 
 ## Le formulaire d'édition
 En cas de création d'une nouvelle facture, le formulaire se lance automatiquement au chargement de la page.
 En dehors de cela, pour accéder au formulaire, cliquez simplement sur l'aperçu `WEB` du document. 
 Dès que vous survolez la zone, un message s'affiche vous s'indiquant de **cliquez pour modifier**.
 
-![img alt](/img/edition-proforma-hover-apercu.png)
+![img alt](/img/edition-proforma-hover-apercu.webp)
 
 Une fois que c'est fait, vous vous retrouverez face au formulaire d'édition!
 
@@ -102,7 +102,7 @@ Le formulaire d'édition de la facture est composé de plusieurs éléments :
 **[les détails des paiements](#les-détails-des-paiements)** 
 et **[les détails avancés](#les-détails-avancés)**.
 
-![img alt](/img/edition-facture-form-structure.png)
+![img alt](/img/edition-facture-form-structure.webp)
 
 :::tip
 
@@ -117,7 +117,7 @@ Dans cette partie, vous pouvez définir :
 - le client/prospect (ou le projet si la facture y est liée) (2);
 - la date d'émission de la facture (3);
 
-![img alt](/img/edition-facture-form-facturation.png)
+![img alt](/img/edition-facture-form-facturation.webp)
 
 ### Les détails du solde
 Cette rubrique, en plus de vous montrer les composants du solde de la facture, vous permet également de gérer la remise globale et les taxes.
@@ -129,7 +129,7 @@ choisir entre une remise `en pourcentage` ou `en devise`, grâce au bouton dédi
 - le total `payé` (8)
 - le `solde` final (9)
 
-![img alt](/img/edition-facture-form-details.png)
+![img alt](/img/edition-facture-form-details.webp)
 
 ### Le bouton "Facture déjà soldée ?"
 Cette option située au dessus des `Détails`, une fois activée, va définir une ligne de paiement **"unique"** avec le même montant que le Total de la facture.
@@ -158,11 +158,11 @@ Oui! Vous avez bien lu! Dans **THEMERYS Pro** pour pouvez insérer du texte et d
 
 :::
 
-![img alt](/img/edition-proforma-form-lignes.png)
+![img alt](/img/edition-proforma-form-lignes.webp)
 
 3. **Les boutons d'action**
 
-Vous pouvez effectuer un certains nombre d'actions (7) sur chaque ligne. Le menu d'action est accessible en cliquant sur l'icone ![img alt](/img/edition-proforma-form-lignes-menu-icone.png) (6) située à l'extrémité.
+Vous pouvez effectuer un certains nombre d'actions (7) sur chaque ligne. Le menu d'action est accessible en cliquant sur l'icone ![img alt](/img/edition-proforma-form-lignes-menu-icone.webp) (6) située à l'extrémité.
 
 Vous pouvez donc : 
 - **Consulter l'État des stocks** pour les lignes de type `Article`,
@@ -171,7 +171,7 @@ Vous pouvez donc :
 - **Supprimer la ligne**.
 
 
-![img alt](/img/edition-proforma-form-details-commande.png)
+![img alt](/img/edition-proforma-form-details-commande.webp)
 
 ### Les modalités de paiement
 **THEMERYS Pro** supporte 2 types de modalité (`par étapes` et `par échéances`) que vous pouvez choisir dans la partie droite de l'onglet.
@@ -185,7 +185,7 @@ Par exemple : **6O%** pour le **démarrage** et **40%** pour la **livraison**.
 
 Tous comme les **lignes** précitées, chaque ligne d'étape dispose également des actions de **déplacement** et de **suppression**.
 
-![img alt](/img/edition-proforma-form-modalites-etapes.png)
+![img alt](/img/edition-proforma-form-modalites-etapes.webp)
 
 ### Les modalités par échéances
 Pour vos paiements en plusieurs fois, c'est ici que ça se passe!
@@ -199,7 +199,7 @@ Vous devez :
 Une fois que vous aurez effectuer cela, le tableau à votre gauche (5) va se remplir tout seul avec les dates calculées en fonction de vos choix.
 Il ne vous restera qu'à définir les montants (6) de chaque échéance.
 
-![img alt](/img/edition-proforma-form-modalites-echeances.png)
+![img alt](/img/edition-proforma-form-modalites-echeances.webp)
 
 ### Les détails des paiements
 Dans **THEMERYS Pro**, les paiements clients sont enregistrés directement sur les factures. Et cela se passe dans l'onglet `DÉTAILS DES PAIEMENTS`.
@@ -207,7 +207,7 @@ Il est composé de 2 blocs :
 - la liste des paiements enregistrés (1) où vous aurez un tableau de paiements et un bouton (2) pour en ajouter,
 - un panneau (3) qui résume le `total des paiements` et du `reste à payer`.
 
-![img alt](/img/edition-facture-form-paiements.png)
+![img alt](/img/edition-facture-form-paiements.webp)
 
 **Ajouter un paiement**
 
@@ -222,7 +222,7 @@ En suite vous devez remplir les champs :
 
 Dès que vous avez fini, cliquez sur le bouton `ENREGISTRER` (5) et le tableau des paiements sera automatiquement mis à jour.
 
-![img alt](/img/edition-facture-form-paiements-ajouter.png)
+![img alt](/img/edition-facture-form-paiements-ajouter.webp)
 
 **Modifier un paiement**
 
@@ -248,4 +248,4 @@ la continuité logique des opérations.
 
 Cela peut être pratique pour maintenir à jour vos stocks, si la commande du client a été totalement ou partiellement livrée.
 
-![img alt](/img/edition-facture-save-suggestion.png)
+![img alt](/img/edition-facture-save-suggestion.webp)

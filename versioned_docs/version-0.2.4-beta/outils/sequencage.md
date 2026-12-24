@@ -16,7 +16,7 @@ Pour lancer le formulaire d'édition, il faut :
 2. cliquer sur le bouton d'actions sur le séquençage (1) dans la partie droite de la page,
 3. puis sur `Modifier le séquençage` (2).
 
-![img alt](/img/sequencage-modifier.png)
+![img alt](/img/sequencage-modifier.webp)
 
 Vous vous trouverez face au formulaire d'édition.
 
@@ -33,6 +33,6 @@ Cela peut être utile si vous utilisiez une facturation manuelle ou externe (man
 
 Et dès que vous avez consulter l'`Aperçu` et que tout est bon, cliquez sur `ENREGISTRER` (10).
 
-![img alt](/img/sequencage-modifier-form.png)
+![img alt](/img/sequencage-modifier-form.webp)
 
 Et voilà! Votre séquençage est prêt, vous pouvez démarrez vos créations de documents de facturation!

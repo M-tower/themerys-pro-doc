@@ -14,7 +14,7 @@ Ainsi vous pouvez choisir entre les options (2) :
 - `Cette année`,
 - `Personnalisé`.
 
-![img alt](/img/barre-filtre.png)
+![img alt](/img/barre-filtre.webp)
 
 ## Période personnalisée
 Si vous choisissez cette option, des champs vont apparaître. Vous devez donc définir : 
@@ -23,4 +23,4 @@ Si vous choisissez cette option, des champs vont apparaître. Vous devez donc d�
 
 Puis, vous devez cliquer sur le bouton de validation (3) pour appliquer le filtre.
 
-![img alt](/img/barre-filtre-personnalise.png)
+![img alt](/img/barre-filtre-personnalise.webp)

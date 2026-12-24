@@ -11,7 +11,7 @@ la continuité logique des opérations.
 ## Accéder à la liste
 Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Bons De Réception`.
 
-![img alt](/img/bons-reception-goto.png)
+![img alt](/img/bons-reception-goto.webp)
 
 ## Présentation
 ### Affichage par période
@@ -24,12 +24,12 @@ la **[documentation de la barre de filtre](../outils/barre-de-filtre)**.
 Juste en dessous se trouve le tableau (2) de liste.
 Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
 la **[documentation](../outils/tableaux)** dédiée.
-![img alt](/img/bons-reception-structure.png)
+![img alt](/img/bons-reception-structure.webp)
 
 ## Créer un nouveau bon
 Pour ajouter un nouveau bon de réception à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
 
-![img alt](/img/bons-reception-creation.png)
+![img alt](/img/bons-reception-creation.webp)
 
 Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est composé de plusieurs éléments :
 - **[Source](#source)** (1)
@@ -37,7 +37,7 @@ Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est compo
 - **[Le bouton "Tout est reçu"](#le-bouton-tout-est-reçu)** (3)
 - **[Les détails de la composition du bon](#composition)** (4)
 
-![img alt](/img/bons-reception-creation-form.png)
+![img alt](/img/bons-reception-creation-form.webp)
 
 ### **Source**
 Dans cette partie, vous pouvez définir :
@@ -45,7 +45,7 @@ Dans cette partie, vous pouvez définir :
 - la date d'émission du bon (2);
 - Et, si le bon **n'est pas lié à un projet**, la dépense (3) de type `Achat de marchandise` à la source.
 
-![img alt](/img/bons-reception-creation-form-source.png)
+![img alt](/img/bons-reception-creation-form-source.webp)
 
 :::info
 
@@ -58,7 +58,7 @@ des lignes de celle-ci.
 Lorsque vous sélectionnez un projet ou une dépense comme souce, cette partie vous fourni quelques informations utiles sur la source.
 Le but est de vous confirmer que vous avez bien choisi la bonne source.
 
-![img alt](/img/bons-reception-creation-form-details.png)
+![img alt](/img/bons-reception-creation-form-details.webp)
 
 ### **Le bouton "Tout est reçu"**
 Ne fonctionnant uniquement que si la **[source](#source)** est déjà choisie, cette option située au dessus des `Détails`, une fois activée, va remplir automatiquement les champs `Qté` 
@@ -85,7 +85,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/bons-reception-creation-form-composition.png)
+![img alt](/img/bons-reception-creation-form-composition.webp)
 
 Félicitation 🎊, vous avez créé votre bon de réception dans  **THEMERYS Pro**!
 
@@ -114,7 +114,7 @@ Sur la page des bons, vous avez la possibilité d'effectuer un certain nombre d'
 
 Vous pouvez retrouvez ces options dans les boutons d'action (2) à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/bons-reception-modifier.png)
+![img alt](/img/bons-reception-modifier.webp)
 
 :::info
 

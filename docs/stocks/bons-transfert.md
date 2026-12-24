@@ -8,7 +8,7 @@ Il s'agit des documents attestant les mouvements des articles. Par exemple d'un 
 ## Accéder à la liste
 Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Transferts Inter Stockage`.
 
-![img alt](/img/bons-transfert-goto.png)
+![img alt](/img/bons-transfert-goto.webp)
 
 ## Présentation
 ### Affichage par période
@@ -21,26 +21,26 @@ la **[documentation de la barre de filtre](../outils/barre-de-filtre)**.
 Juste en dessous se trouve le tableau (2) de liste.
 Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
 la **[documentation](../outils/tableaux)** dédiée.
-![img alt](/img/bons-transfert-structure.png)
+![img alt](/img/bons-transfert-structure.webp)
 
 ## Créer un nouveau bon
 Pour ajouter un nouveau bon de transfert à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
 
-![img alt](/img/bons-reception-creation.png)
+![img alt](/img/bons-reception-creation.webp)
 
 Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est composé de plusieurs éléments :
 - **[Contexte](#contexte)** (1)
 - **[Détails de l'opération](#détails-de-lopération)** (2)
 - **[Les détails de la composition du bon](#composition)** (3)
 
-![img alt](/img/bons-transfert-creation-form.png)
+![img alt](/img/bons-transfert-creation-form.webp)
 
 ### **Contexte**
 Dans cette partie, vous pouvez définir :
 - la date d'émission du bon (1);
 - Le motif du transfert (2).
 
-![img alt](/img/bons-transfert-creation-form-source.png)
+![img alt](/img/bons-transfert-creation-form-source.webp)
 
 ### **Détails de l'opération**
 Cette partie offre simplement une description de l'opération.
@@ -63,7 +63,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/bons-transfert-creation-form-composition.png)
+![img alt](/img/bons-transfert-creation-form-composition.webp)
 
 Félicitation 🎊, vous avez créé votre bon de transfert dans  **THEMERYS Pro**!
 
@@ -90,7 +90,7 @@ Sur la page des bons, vous avez la possibilité d'effectuer un certain nombre d'
 
 Vous pouvez retrouvez ces options dans les boutons d'action (2) à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/bons-transfert-modifier.png)
+![img alt](/img/bons-transfert-modifier.webp)
 
 :::info
 

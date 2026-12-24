@@ -1,7 +1,7 @@
 # Historique des versions
 
-<!-- ![img alt](/img/illus-update.png) -->
-<img src="../../img/illus-update.png" alt="Historique des versions" width="400" style={{ borderRadius: '12px'}} />
+<!-- ![img alt](/img/illus-update.webp) -->
+<img src="../../img/illus-update.webp" alt="Historique des versions" width="400" style={{ borderRadius: '12px'}} />
 
 ## Version 0.2.4-beta
 
@@ -12,7 +12,7 @@
     - Survolez une ligne : une case apparaît à gauche. Cliquez dessus pour passer en mode sélection, puis cochez les autres lignes.
     — Vous pouvez aussi passer par le bouton d'options en haut à droite du tableau, puis « Actions groupées ».
 
-    ![Sélection multiple et actions groupées](/img/selection-multiple.png)
+    ![Sélection multiple et actions groupées](/img/selection-multiple.webp)
 
     - Choisissez l'action dans la barre qui s'affiche : exporter, supprimer, annuler, activer ou désactiver… selon le tableau.
     — Pour les articles, changez aussi la catégorie, la gestion de stock, ou retirez-les des stocks.
@@ -30,7 +30,7 @@
     - Pendant l'édition des factures, proforma, dépenses et bons, attrapez une ligne et déposez-la où vous voulez. Les autres lignes s'écartent pour lui faire de la place.
     — Prenez la ligne par sa poignée (la colonne du menu ⋮) ou, à la souris, par une zone vide de la ligne.
 
-    ![Glisser-déposer des lignes](/img/glisser-deposer.png)
+    ![Glisser-déposer des lignes](/img/glisser-deposer.webp)
 
     - Les valeurs déjà saisies sont conservées pendant le déplacement.
     — Un article en location reste attaché à son panneau de durée : ils bougent ensemble.
@@ -49,7 +49,7 @@
     - Cochez les modules à purger : Facturation, Ventes POS, Stocks, Trésorerie, Projets, Contacts, Catalogue, Équipe et structure.
     — Les modules liés sont inclus automatiquement, pour ne laisser aucune donnée orpheline.
 
-    ![Réinitialisation de l'espace par module](/img/purge-modules.png)
+    ![Réinitialisation de l'espace par module](/img/purge-modules.webp)
 
     - Pour confirmer, tapez **SUPPRIMER** puis cliquez sur « Purger la sélection ».
     — Tout cocher revient à une réinitialisation complète de l'espace, paramètres compris.
@@ -68,7 +68,7 @@
 
     Rendez-vous dans le menu principal, puis dans « Paramètres > FACTURATION ». Ouvrez la section « Modèle » et cliquez sur celui qui vous plaît. L'aperçu à droite se met à jour tout de suite.
 
-    ![image.png](/img/modeles-facture.jpg)
+    ![image.png](/img/modeles-facture.webp)
 
     :::note
     Cette fonctionnalité est en **bêta**. Elle peut encore évoluer. Si vous remarquez un souci, contactez notre support.
@@ -83,12 +83,12 @@
     - Activez le **déstockage automatique** lorsque vous créez vos factures.
     — Génération automatique des bons de sortie.
 
-    ![image.png](/img/destockage-auto.png)
+    ![image.png](/img/destockage-auto.webp)
 
     - Activez la **réception automatique des marchandises commandées** chez vos fournisseurs lorsque vous enregistrez vos dépenses.
     — Génération automatique des bons de réception.
 
-    ![image.png](/img/reception-auto.png)
+    ![image.png](/img/reception-auto.webp)
 
 - **Attribuez des rôles à vos entrepôts**
 
@@ -96,11 +96,11 @@
 
     Rendez-vous dans le menu principal, puis dans « Stocks > Entrepôts ». Cliquez sur l'entrepôt concerné dans la liste ou créez-en un nouveau.
 
-    ![image.png](/img/roles-entrepot.png)
+    ![image.png](/img/roles-entrepot.webp)
 
     Des icônes apparaissent pour indiquer le rôle de chaque entrepôt.
 
-    ![image.png](/img/roles-entrepot-icons.png)
+    ![image.png](/img/roles-entrepot-icons.webp)
 
 - **Purgez la file d'attente et reprenez une gestion saine**
 
@@ -110,47 +110,47 @@
 
     Rendez-vous dans le menu principal, puis dans « Inventaires > FILE D'ATTENTE ». Cliquez sur le bouton d'options situé en haut à droite du tableau.
 
-    ![image.png](/img/purge-attentes.png)
+    ![image.png](/img/purge-attentes.webp)
 
 - **Enregistrement des articles mis à jour**
 
     - Désactivez la gestion des stocks pour l'article.
 
-    ![image.png](/img/disable-gestion-stock.png)
+    ![image.png](/img/disable-gestion-stock.webp)
 
     - Ajoutez la photo de l'article.
     — Pour le moment, cette fonction est surtout utile pour les ventes POS.
 
-    ![image.png](/img/photo-article.png)
+    ![image.png](/img/photo-article.webp)
 
     - Modifiez les débouchés des articles.
     — Tant qu'ils n'ont pas encore enregistré de vente.
 
-    ![image.png](/img/debouches-article.png)
+    ![image.png](/img/debouches-article.webp)
 
 - **La création des devis, factures, dépenses et bons a été améliorée**
 
     - Ajoutez jusqu'à 10 lignes d'articles et/ou de prestations en un click.
 
-    ![image.png](/img/ajouter-multi-lignes.png)
+    ![image.png](/img/ajouter-multi-lignes.webp)
 
 - **La fonction de suppression des factures a été retirée**
 
     - Annulez les factures au lieu de les supprimer !
     — Sous réserve d'un accès administrateur.
 
-    ![image.png](/img/annuler-facture.png)
+    ![image.png](/img/annuler-facture.webp)
 
 - **L'enregistrement des dépenses a été amélioré**
 
     - Dupliquez une dépense.
 
-    ![image.png](/img/duplique-depense.png)
+    ![image.png](/img/duplique-depense.webp)
 
     - Utilisez des motifs ou des descriptions prédéfinis.
     — Cliquez pour remplir automatiquement.
 
-    ![image.png](/img/motifs-predefinis.png)
+    ![image.png](/img/motifs-predefinis.webp)
 
 ## Version 0.1.62-beta
 
@@ -158,12 +158,12 @@
     
     - Données générales et par période
     
-    ![image.png](/img/stats-page-caisses.png)
+    ![image.png](/img/stats-page-caisses.webp)
 
     - Retrouvez également les totaux des colonnes en bas des tableaux de mouvements.
     — cela peut vous être utile, quand vous manipuler les tableaux avec des tries. Par exemple : Totaux de toutes les sorties dans une interval de dates données.
 
-    ![image.png](/img/totaux-mouvements-caisses-banque.png)
+    ![image.png](/img/totaux-mouvements-caisses-banque.webp)
 
 - **Masquez les annulations** 
     
@@ -171,9 +171,9 @@
     — Par exemple : les paiements annulés.
     — Pour cela rendez-vous dans les **“Paramètres > AUTRES”** et défilez la page vers le bas. Vous y trouvez le bouton d’action.
     
-    ![image.png](/img/masquer-elements-annules.png)
+    ![image.png](/img/masquer-elements-annules.webp)
 
-    ![image.png](/img/ligne-element-annule.png)
+    ![image.png](/img/ligne-element-annule.webp)
 
 ## Version 0.1.56-beta
 
@@ -184,11 +184,11 @@
     Définissez le prix unitaire.
     — Vous serrez ensuite invité(e) à sélectionner la période de location à facturer.
     
-    ![image.png](/img/add-article-location.gif)
+    ![image.png](/img/add-article-location.webp)
 
     - Après l’enregistrement, une icone représentant la location apparaîtra sur la ligne de l’article à louer.
 
-    ![image.png](/img/liste-articles-location-icon.png)
+    ![image.png](/img/liste-articles-location-icon.webp)
 
 - **Ajoutez vos prestations périodiques** 
     
@@ -197,11 +197,11 @@
     Définissez le prix unitaire.
     — Vous serrez ensuite invité(e) à sélectionner la période de facturation.
     
-    ![image.png](/img/add-prestation-location.gif)
+    ![image.png](/img/add-prestation-location.webp)
 
     - Après l’enregistrement, une icone représentant la facturation par période apparaîtra sur la ligne de la prestation périodique.
 
-    ![image.png](/img/liste-prestation-location.png)
+    ![image.png](/img/liste-prestation-location.webp)
 
 - **Facturez vos Articles en location et des prestations périodiques**
 
@@ -209,17 +209,17 @@
     
     Définissez : la durée OU la date - heure de début et la date - heure de fin.
 
-    ![image.png](/img/edition-facture-article-location.gif)
+    ![image.png](/img/edition-facture-article-location.webp)
 
 - **Gérez la livraison aux clientx de vos Articles en location puis leur retour en stock**
 
     - Retrouvez dans la file d’attente les articles à livrer ou à retourner selon la date et générez des bons de sortie ou de retour en stock.
 
-    ![image.png](/img/fil-attente-location.png)
+    ![image.png](/img/fil-attente-location.webp)
 
     - Enregistrez un bon de retour [NOUVEAU]
 
-    ![image.png](/img/save-bon-retour-location.png)
+    ![image.png](/img/save-bon-retour-location.webp)
 
     
 
@@ -232,7 +232,7 @@
 
     Cela peut vous permettre d’envoyer rapidement le lien de téléchargement d’une facture par WhatsApp à un client, par exemple.
     
-    ![image.png](/img/bouton-lien-partage.png)
+    ![image.png](/img/bouton-lien-partage.webp)
 
 - **Colonne de l’auteur du document de facturation** 
     
@@ -240,7 +240,7 @@
 
     Un plus pour la transparence, dans le cadre d’une facturation gérée par plusieurs collaborateurs.
     
-    ![image.png](/img/colonne-creee-par.png)
+    ![image.png](/img/colonne-creee-par.webp)
 
 - **Affichage des articles disponibles par Entrepôts** 
     
@@ -248,7 +248,7 @@
 
     Pour cela, Rdv sur la page Stocks > Entrepôts. Cliquez ensuite sur l’option “Consulter les lots” dans les actions de n’importe quel entrepôt ou emplacement.
     
-    ![image.png](/img/list-articles-par-entrepot.png)
+    ![image.png](/img/list-articles-par-entrepot.webp)
 
 - **Corrections de bugs & quelques améliorations.** 
 
@@ -266,7 +266,7 @@
     - vous avez des doutes, contacter notre support.
     :::
     
-    ![image.png](/img/reinitialisation.png)
+    ![image.png](/img/reinitialisation.webp)
 
 ## Version 0.1.44-beta
 
@@ -274,11 +274,11 @@
     
     Le bouton de sélection de la période d’affichage, gagne en options et affiche désormais les totaux.
     
-    ![image.png](/img/barre-filtre-new.png)
+    ![image.png](/img/barre-filtre-new.webp)
     
     Définissez n’importe quelle période comme “Par défaut” pour l’affichage des données, en fonction des pages, si cela vous semble plus pertinent.
     
-    ![image.png](/img/barre-filtre-new-comme-defaut.png)
+    ![image.png](/img/barre-filtre-new-comme-defaut.webp)
 
 - **UI/UX** 
     
@@ -286,12 +286,12 @@
     
     — cela peut vous aider à vous retrouver, si vous avez plusieurs enregistrements à faire, par exemple.
     
-    ![image.png](/img/marque-new-ligne-datatable.png)
+    ![image.png](/img/marque-new-ligne-datatable.webp)
 
     - Les lignes de création rapide persistent, après enregistrement et rechargement du tableau, pour fluidifier les saisies de plusieurs lignes.
     - Numérotations discrètes sur les formulaires d’édition des factures, proforma, dépenses, … pour aider les nouveaux utilisateurs à savoir dans quelle ordre saisir les informations.
     
-    ![image.png](/img/numerotation-add-modal.png)
+    ![image.png](/img/numerotation-add-modal.webp)
 
 - **Groupe de Taxes applicables ou déductibles** 
     
@@ -299,7 +299,7 @@
     Les groupes peuvent être créés au même endroit que les taxes :
     **Menu > Paramètres > Autres**
     
-    ![image.png](/img/groupe-taxes.png)
+    ![image.png](/img/groupe-taxes.webp)
 
 ## Version 0.1.41-beta
 
@@ -308,31 +308,31 @@
     THEMERYS Pro prend désormais en charge la gestion de plusieurs taxes, à appliquer sur vos documents de facturation et de dépenses.
     Vous pourrez le faire dans **Paramètres > AUTRES**
     
-    ![image.png](/img/reglage-tva.png)
+    ![image.png](/img/reglage-tva.webp)
 
 - **Taxe par article et par prestations** 
     
     Vous avez la possibilité de prédéfinir les taxes à l'achat et à la vente de chaque article et prestation.
     
-    ![image.png](/img/taxe-par-article.png)
+    ![image.png](/img/taxe-par-article.webp)
 
 - **Taxe par ligne du tableau des documents de facturation** 
     
     En plus des taxes globaux, il est maintenant possible dans THEMERYS Pro de définir les taxes différentes ligne par ligne, sur les formulaires d'édition de facture, proforma et dépense.
     
-    ![image.png](/img/taxe-lignes-article.png)
+    ![image.png](/img/taxe-lignes-article.webp)
 
 - **Distinguez facilement les articles des prestations**
 
     Pendant l'édition dans la facturation, vous avez maintenant des codes couleurs pour vous aider à mieux distinguer les articles des prestations.
     
-    ![image.png](/img/code-couleur-edition-doc.png)
+    ![image.png](/img/code-couleur-edition-doc.webp)
 
 - **Analyse des mouvements d'article dans le journal** 
     
     Nouvelle option dans les boutons d'action des bons générés, pour retrouver leurs mouvements précis dans le journal des stocks.
     
-    ![image.png](/img/option-afficher-mvm.png)
+    ![image.png](/img/option-afficher-mvm.webp)
 
 - **Apparence des documents** 
     
@@ -340,11 +340,11 @@
     
     - Possibilité de **masquer le nom et l'adresse de l'entreprise**. Cela peut être utile, si ces informations se retrouvent déjà dans votre entête de page.
         
-        ![image.png](/img/reglage-masquer-nom-entreprise.png)
+        ![image.png](/img/reglage-masquer-nom-entreprise.webp)
 
     - Modifiez le **wording sur les documents**. Titres, noms des colonnes du tableau et autres intitulés : personnalisez les libellés par défaut sur vos documents.
         
-        ![image.png](/img/reglage-wording.png)
+        ![image.png](/img/reglage-wording.webp)
 
 
 ## Version 0.1.35-beta
@@ -352,36 +352,36 @@
 - **Formulaire de création rapide pour les dépenses diverses.** 
     Enregistrez plus rapidement vos dépenses qui ne sont pas liées aux articles dans vos stocks.
     
-    ![image.png](/img/depenses-add-rapide.png)
+    ![image.png](/img/depenses-add-rapide.webp)
     
     - **Possibilité d’enregistrer un paiement initial total ou partiel** pendant l'enregistrement.
         
-        ![image.png](/img/depenses-add-rapide-paiement-initial.png)
+        ![image.png](/img/depenses-add-rapide-paiement-initial.webp)
 
 - **Amélioration de l’expérience d’annulation** lors de la saisie sur les ligne d’”*Ajout rapide*”.
     
-    ![image.png](/img/bouton-annuler.png)
+    ![image.png](/img/bouton-annuler.webp)
     
 - **Bouton de filtre des tableaux par leurs entités parentes**
     Par exemple, vous pouvez afficher le tableau des factures selon le client, sans forcément passer par les filtres
     
-    ![image.png](/img/affichage-par.png)
+    ![image.png](/img/affichage-par.webp)
     
 - **Marquage de la ligne récemment cliquée dans les tableaux**, selon la pertinence. Afin de vous aider à vous retrouver plus facilement.
     
-    ![image.png](/img/ligne-marquee.png)
+    ![image.png](/img/ligne-marquee.webp)
     
 - **Insertion de la colonne des “coûts unitaires” pour la liste des Articles.**
 
-![image.png](/img/articles-cout-unitaire.png)
+![image.png](/img/articles-cout-unitaire.webp)
 
 - **Insertion de la colonne  “Articles commandés” pour la liste des Dépenses.**
 
-![image.png](/img/depenses-articles-commandes.png)
+![image.png](/img/depenses-articles-commandes.webp)
 
 - Nouveau réglage permettant d’**autoriser ou non le dépassement des quantités disponibles** pendant l’édition des factures.
 
-![image.png](/img/facturer-au-dela.png)
+![image.png](/img/facturer-au-dela.webp)
 
 - Mise en place de la **reprise à zéro du séquençage des numéros de dépense** à chaque changement d’année.
 Exemple : 
@@ -391,7 +391,7 @@ DEP/24/00**47** — DEP/24/00**48** — DEP/24/00**49** —(changement d’anné
 — Liberté d’enregistrer des articles commandés ou non
 — Une dépense contenant des articles commandés sera automatiquement de type “Achat d’article”.
 
-![image.png](/img/add-depense-changement.png)
+![image.png](/img/add-depense-changement.webp)
 
 ## Version 0.1.33-beta
 

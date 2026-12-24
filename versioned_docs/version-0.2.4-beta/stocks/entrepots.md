@@ -10,12 +10,12 @@ Chaque entrepôt dispose de ses emplacements qui à leur tour contiennent les st
 ## Accéder à la page
 Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Entrepôts`.
 
-![img alt](/img/entrepots-goto.png)
+![img alt](/img/entrepots-goto.webp)
 
 ## Structure de la page
 Une fois sur la page, un système d'onglets (1) vous permettra de basculer entre les Entrepôts et les Emplacements, grâce aux boutons de sélections (2).
 
-![img alt](/img/entrepots-structure.png)
+![img alt](/img/entrepots-structure.webp)
 
 ## Liste des entrepôts
 Dans l'onglet correspondant, vous avez un tableau (1) présentant la liste des entrepôts.
@@ -31,7 +31,7 @@ la **[documentation](../outils/tableaux)** dédiée.
 ### Créer un nouvel entrepôt
 Pour ajouter un nouvel entrepôt à la liste, veuillez cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
 
-![img alt](/img/entrepots-creation.png)
+![img alt](/img/entrepots-creation.webp)
 
 Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
 
@@ -49,7 +49,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/entrepots-creation-form.png)
+![img alt](/img/entrepots-creation-form.webp)
 
 Félicitation 🎊, vous avez ajouté votre entrepôt dans  **THEMERYS Pro**!
 
@@ -67,7 +67,7 @@ Vous avez 2 possibilités :
 - ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/entrepots-modifier.png)
+![img alt](/img/entrepots-modifier.webp)
 
 3. **Validation**
 
@@ -82,7 +82,7 @@ Dans cet onglet, vous avez la possibilité d'effectuer un certain nombre d'actio
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/entrepots-action-bouton.png)
+![img alt](/img/entrepots-action-bouton.webp)
 
 ## Liste des emplacements
 Dans l'onglet correspondant, vous avez un tableau (1) présentant la liste des emplacements.
@@ -96,7 +96,7 @@ Dans l'onglet correspondant, vous avez un tableau (1) présentant la liste des e
 ### Créer un nouvel emplacement
 Pour ajouter un nouvel emplacement à la liste, veuillez cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
 
-![img alt](/img/emplacements-creation.png)
+![img alt](/img/emplacements-creation.webp)
 
 Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
 
@@ -114,7 +114,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/emplacements-creation-form.png)
+![img alt](/img/emplacements-creation-form.webp)
 
 Félicitation 🎊, vous avez ajouté votre emplacement dans  **THEMERYS Pro**!
 
@@ -132,7 +132,7 @@ Vous avez 2 possibilités :
 - ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/emplacements-modifier.png)
+![img alt](/img/emplacements-modifier.webp)
 
 3. **Validation**
 
@@ -145,7 +145,7 @@ Dans cet onglet, vous avez la possibilité d'effectuer un certain nombre d'actio
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/emplacements-action-bouton.png)
+![img alt](/img/emplacements-action-bouton.webp)
 
 :::info
 

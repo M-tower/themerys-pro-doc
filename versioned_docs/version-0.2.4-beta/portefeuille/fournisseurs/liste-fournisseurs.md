@@ -9,7 +9,7 @@ Dans **THEMERYS Pro**, vous retrouverez la liste de vos fournisseurs dans la rub
 Depuis le **Tableau de bord** (ou n'importe quelle autre page), vous pouvez accéder à la liste des fournisseurs via le 
 menu de gauche, en cliquant sur `Portefeuille`(1) puis sur `fournisseurs` (2).
 
-![img alt](/img/fournisseurs-goto.png)
+![img alt](/img/fournisseurs-goto.webp)
 
 ### Créer un nouveau fournisseur
 Une fois sur la pages des `fournisseurs`, vous trouverez un tableau de liste (1).
@@ -18,7 +18,7 @@ la **[documentation](../../outils/tableaux)** dédiée.
 
 Pour ajouter un nouveau fournisseur à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
 
-![img alt](/img/fournisseurs-creation.png)
+![img alt](/img/fournisseurs-creation.webp)
 
 Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
 
@@ -28,7 +28,7 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 
 :::
 
-![img alt](/img/clients-creation-form.png)
+![img alt](/img/clients-creation-form.webp)
 
 Félicitation 🎊, vous avez créé votre premier fournisseur dans  **THEMERYS Pro**!
 
@@ -44,7 +44,7 @@ en y entrant une information qui lui est propre (la **raison sociale** de préf�
 Vous avez 2 possibilités : cliquer sur la ligne du fournisseur concerné (2) ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/fournisseurs-modifier.png)
+![img alt](/img/fournisseurs-modifier.webp)
 
 3. **Validation**
 
@@ -58,7 +58,7 @@ Sur la page des fournisseurs, vous avez la possibilité d'effectuer un certain n
 
 Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
 
-![img alt](/img/fournisseurs-action-bouton.png)
+![img alt](/img/fournisseurs-action-bouton.webp)
 
 :::info
 

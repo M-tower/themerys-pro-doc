@@ -13,18 +13,18 @@ Vous avez 2 possibilités :
 
 Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Paramètres`.
 
-![img alt](/img/parametres-goto.png)
+![img alt](/img/parametres-goto.webp)
 
 2. **Depuis la barre d'outils**
 
 Cliquez sur votre profile (1) puis sur `Réglages`.
 
-![img alt](/img/parametres-goto-infobar.png)
+![img alt](/img/parametres-goto-infobar.webp)
 
 ## Structure de la page
 Une fois sur la page, un système d'onglets (1) vous permettra de basculer entre plusieurs panneaux de configuration, grâce aux boutons de sélections (2).
 
-![img alt](/img/parametres-structure.png)
+![img alt](/img/parametres-structure.webp)
 
 :::warning
 
@@ -41,7 +41,7 @@ L'onglet est composé de 2 parties :
 - les détails sur `Votre formule` actuel (1),
 - la grille des `formules` disponibles pour un éventuel changement ou réabonnement (2).
 
-![img alt](/img/parametres-abonnements.png)
+![img alt](/img/parametres-abonnements.webp)
 
 ### Commandes & Paiements
 Il vous y sera présenté une liste de vos commandes effectuées sur THEMERYS Pro avec leur statut de paiement.
@@ -50,7 +50,7 @@ Par exemple : achat de formule, achat de stockages, ...
 Vous y aurez également la possibilité d'`Afficher` et de télécharger les factures générées grâce au bouton d'action
 situé à l'extrémité de chaque ligne ou en cliquant simplement sur les lignes du tableau.
 
-![img alt](/img/parametres-commandes.png)
+![img alt](/img/parametres-commandes.webp)
 
 ## Panneau "GÉNÉRAL"
 Organisé également en 2 sous-onglets, vous y trouverez des formulaires vous permettant d'entrer des informations sur vous (votre profile) 
@@ -60,12 +60,12 @@ et sur votre entreprise.
 Vous pourrez y entrer des informations (1) sur vous et importer votre photo de profil (2).
 Vous pouvez également procéder à un changement de mot de passe (3).
 
-![img alt](/img/parametres-profile.png)
+![img alt](/img/parametres-profile.webp)
 
 ### Informations sur l'entreprise
 Coordonnées de l'entreprise, logo, c'est ici que ça se passe.
 
-![img alt](/img/parametres-entreprise.png)
+![img alt](/img/parametres-entreprise.webp)
 
 ## Panneau "VOTRE ÉQUIPE"
 C'est dans cet onglet que vous gérer les collaborateurs de votre espace **THEMERYS Pro**.
@@ -74,7 +74,7 @@ Il dispose d'un tableau de liste dédié (1).
 ### Créer un collaborateur
 Pour se faire, il vous faut juste cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champs de recherche.
 
-![img alt](/img/parametres-equipe-creation.png)
+![img alt](/img/parametres-equipe-creation.webp)
 
 Vous vous trouverez face au formulaire d'édition de collaborateur.
 
@@ -99,7 +99,7 @@ Et dans la zone des accès, vous utiliserez des cases à cocher pour activer ou 
 
 Une fois que vous avez fini, cliquez sur `ENREGISTRER` (7) !
 
-![img alt](/img/parametres-equipe-creation-form.png).
+![img alt](/img/parametres-equipe-creation-form.webp).
 
 ### Modifier un collaborateur
 Si vous souhaitez modifier les informations et / ou les accès d'un collaborateur, il vous faudra :
@@ -113,7 +113,7 @@ en y entrant une information qui lui est propre (de préférence le **nom ou le 
 Vous devez ensuite utiliser le bouton d'action situé à l'extrémité droite de la ligne (2), puis cliquez sur l'option `Modifier` (3).
 Cela déclenchera l'ouverture du formulaire d'enregistrement.
 
-![img alt](/img/parametres-equipe-modifier.png)
+![img alt](/img/parametres-equipe-modifier.webp)
 
 3. **Validation**
 
@@ -127,14 +127,14 @@ Vous y trouverez également un bouton d'activation intitulé `Rapports hebdomada
 
 Cela peut être d'une grande utilité pour rester informer des mouvements financiers au sein de l'entreprise.
 
-![img alt](/img/parametres-notifiactions.png)
+![img alt](/img/parametres-notifiactions.webp)
 
 ## Panneau "FACTURATION"
 C'est ici que vous personnalisez vos documents qui seront générés par **THEMERYS Pro**.
 couleur principale (1), entête (2), signature électronique (3) et pied de page (4), tout y est pour que vos factures et autres documents soient aux couleurs de 
 votre entreprise.
 
-![img alt](/img/parametres-facturation.png)
+![img alt](/img/parametres-facturation.webp)
 
 Pour plus de détais sur le paramétrage des documents **[vous pouvez consulter ce lien](./premiers-pas/configuration/documents-generes)** !
 

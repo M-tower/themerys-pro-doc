@@ -13,16 +13,16 @@ ou validation d'éventuel paiement.
 
 :::
 
-![img alt](/img/wizard-utilisateur.png)
+![img alt](/img/wizard-utilisateur.webp)
 
 ## Votre photo de profil
 Vous pouvez importez votre photo ou une image en cliquant sur le bouton `CHOISIR L'IMAGE` (1)!
 Une fois l'image importée, vous pouvez le **recadrer** et l'**ajuster** à l'aide du panneau situé juste en dessous (2).
-![img alt](/img/wizard-utilisateur-photo.png)
+![img alt](/img/wizard-utilisateur-photo.webp)
 
 **Si vous n'avez pas d'image sous la main ou que vous n'êtes pas satisfait(e) du résultat**, vous pouvez laisser l'image par défaut 
 en cliquant sur le bouton `IMAGE PAR DÉFAUT`.
-![img alt](/img/wizard-utilisateur-photo-defaut.png)
+![img alt](/img/wizard-utilisateur-photo-defaut.webp)
 
 :::note
 
@@ -37,4 +37,4 @@ Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
 :::
 
 Une fois que vous avez fini, cliquez sur le bouton `SUIVANT` situé en bas à doite, pour accéder au prochain panneau de configuration.
-![img alt](/img/wizard-utilisateur-suivant.png)
+![img alt](/img/wizard-utilisateur-suivant.webp)

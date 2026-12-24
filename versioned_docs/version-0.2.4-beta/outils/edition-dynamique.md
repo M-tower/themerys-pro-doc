@@ -18,12 +18,12 @@ Dans le bouton de sélection, vous entrez le nom! (1)
 Au lieu de vous retrouver avec un message d'erreur comme par exemple `Aucun résultat`, **THEMERYS Pro** vous propose de l'ajouter directement (2) en cliquant 
 sur un bouton.
 
-![img alt](/img/edition-dynamique-ajout.png)
+![img alt](/img/edition-dynamique-ajout.webp)
 
 Dès que vous le ferez vous aurez le formulaire d'enregistrement du client que vous allez remplir et une fois enregistré, il sera prise en compte automatiquement dans votre 
 formaire d'édition de facture.
 
-![img alt](/img/edition-dynamique-ajout-resultat.png)
+![img alt](/img/edition-dynamique-ajout-resultat.webp)
 
 ### Modification dynamique
 
@@ -37,12 +37,12 @@ Dans **THEMERYS Pro** vous pouvez le modifier directement à partir du même for
 2. ensuite, dès que vous passez la sourie sur le bouton de sélection, un bouton de modification (2) apparaît.
 3. cliquez dessus et cela lancera le formulaire d'édition de client avec les information à modifier.
 
-![img alt](/img/edition-dynamique-modification.png)
+![img alt](/img/edition-dynamique-modification.webp)
 
 Appliquez votre correction puis cliquez sur `ENREGISTRER` sur le formulaire de modification.
 
 Une fois que c'est fait, la modification sera automatiquement appliquée au formulaire d'édition de la facture.
 
-![img alt](/img/edition-dynamique-modification-resultat.png)
+![img alt](/img/edition-dynamique-modification-resultat.webp)
 
 Et voilà comment vous pouvez gagnez du temps en créant des factures, proforma, dépenses ,... sans enregistrements au préalable! 

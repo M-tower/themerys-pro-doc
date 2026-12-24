@@ -5,7 +5,7 @@ import styles from './styles.module.css';
 const FeatureList = [
   {
     title: 'Facile à utiliser',
-    Svg: require('@site/static/img/utilisation-facile.svg').default,
+    image: require('@site/static/img/utilisation-facile.webp').default,
     description: (
       <>
         THEMERYS Pro a été pensé pour que vous puissiez l'utiliser sans aucune formation préalable.
@@ -16,7 +16,7 @@ const FeatureList = [
   },
   {
     title: 'Restez focus',
-    Svg: require('@site/static/img/focus.svg').default,
+    image: require('@site/static/img/focus.webp').default,
     description: (
       <>
         Avec sa gestion efficace de la facturation, des dépenses, des stocks et des relations externes, THEMERYS pro
@@ -26,7 +26,7 @@ const FeatureList = [
   },
   {
     title: 'Vos documents à votre image',
-    Svg: require('@site/static/img/a-votre-image.svg').default,
+    image: require('@site/static/img/a-votre-image.webp').default,
     description: (
       <>
         THEMERYS Pro dispose d'un module de personnalisation simple et intuitif pour les documments générés (factures, devis, et bons).
@@ -36,11 +36,18 @@ const FeatureList = [
   },
 ];
 
-function Feature({Svg, title, description}) {
+function Feature({image, title, description}) {
   return (
     <div className={clsx('col col--4')}>
       <div className="text--center">
-        <Svg className={styles.featureSvg} role="img" />
+        <img
+          className={styles.featureImg}
+          src={image}
+          alt=""
+          width="300"
+          height="207"
+          loading="lazy"
+        />
       </div>
       <div className="text--center padding-horiz--md">
         <Heading as="h3">{title}</Heading>
