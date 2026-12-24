@@ -62,8 +62,7 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      // Replace with your project's social card
-      image: 'img/docusaurus-social-card.jpg',
+      image: 'img/themerys-social-card.jpg',
       navbar: {
         title: 'THEMERYS Pro',
         logo: {
@@ -98,23 +97,6 @@ const config = {
               {
                 label: 'Tutoriel',
                 to: '/docs/intro',
-              },
-            ],
-          },
-          {
-            title: 'Communauté',
-            items: [
-              {
-                label: 'Facebook',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-              },
-              {
-                label: 'Instagram',
-                href: 'https://discordapp.com/invite/docusaurus',
-              },
-              {
-                label: 'Linkedin',
-                href: 'https://twitter.com/docusaurus',
               },
             ],
           },
