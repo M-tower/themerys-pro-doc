@@ -95,7 +95,7 @@ Une fois que c'est fait, vous vous retrouverez face au formulaire d'édition!
 Le formulaire d'édition de la facture est composé de plusieurs éléments :
 - **[Les informations de facturation](#les-informations-de-facturation)** (1) : Date, Client/prospect, Projet, ...
 - **[Les détails du solde](#les-détails-du-solde)** (2) : Montant HT, TTC, TVA, Remise, ...
-- **[Le bouton "Facture déjà soldée ?"](#le-bouton-facture-déjà-soldée)** (3),
+- **[Le bouton "Facture déjà soldée ?"](#le-bouton-facture-déjà-soldée-)** (3),
 - Les onglets (4) pour éditer le corps du document avec : 
 **[les détails de la commande](#les-détails-de-la-commande)**,
 **[les modalités de paiement](#les-modalités-de-paiement)**, 
