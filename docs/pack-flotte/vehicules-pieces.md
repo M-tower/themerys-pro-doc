@@ -75,7 +75,7 @@ Cliquez sur la flèche au bout de la ligne.
 - `Plan du véhicule` montre l'état de ses composants.
 - `Modifier` et `Dupliquer` rouvrent ou copient sa fiche.
 - `Mettre hors service` et `Retirer de la flotte` changent sa situation.
-- `Relevés kilométrage / horamètre`, `Cycles d'interventions` et `Interventions` ouvrent son suivi d'entretien dans un nouvel onglet.
+- `Relevés kilométrage / horamètre`, `Cycles d'interventions` et `Interventions` ouvrent son suivi d'entretien dans un nouvel onglet. Voir la page **[Maintenance](./maintenance.md)**.
 
 ### Hors service ou retiré de la flotte ?
 
