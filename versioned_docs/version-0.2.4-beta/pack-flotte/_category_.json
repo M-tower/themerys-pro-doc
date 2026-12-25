@@ -1,0 +1,8 @@
+{
+  "label": "Pack Flotte",
+  "position": 12,
+  "link": {
+    "type": "generated-index",
+    "description": "Suivez vos véhicules, leurs pièces et leur entretien dans THEMERYS Pro"
+  }
+}
