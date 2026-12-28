@@ -35,7 +35,7 @@
 
 - **Pack Flotte**
 
-    Suivez vos véhicules, leur entretien et vos conducteurs. Découvrez le **[Pack Flotte](../pack-flotte/vehicules-pieces.md)**.
+    Suivez vos véhicules, leur entretien et vos conducteurs. Découvrez le **[Pack Flotte](../pack-flotte/presentation.md)**.
 
 ## Version 0.2.4-beta
 
