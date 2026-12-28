@@ -17,7 +17,7 @@ Pour y revenir, cliquez sur `Tableau de bord` dans le menu de gauche.
 - `Chiffre d'affaires du mois` (2) donne le total TTC depuis le 1er du mois, puis les montants facturés, encaissés et dépensés aujourd'hui.
 - `À traiter` (3) liste ce qui attend une action de votre part.
 - `Afficher les statistiques` (4) ouvre la page `Statistiques`.
-- `Plus de chiffres` (5) déplie les chiffres détaillés, les courbes et les classements.
+- `Afficher plus de chiffres` (5) déplie les chiffres détaillés, les courbes et les classements.
 
 ## Les cartes de « L'essentiel »
 
@@ -75,7 +75,7 @@ Ces réglages vous sont propres. Ils ne changent rien pour vos collaborateurs.
 
 ## Plus de chiffres
 
-Cliquez sur `Plus de chiffres`, sous les cartes. Vous y trouvez :
+Cliquez sur `Afficher plus de chiffres`, sous les cartes. Vous y trouvez :
 
 - votre chiffre d'affaires, vos soldes en caisse et en banque, et la part de créances ;
 - `Ventes & Dépenses` : l'activité du jour, avec un menu pour voir la semaine, le mois ou l'année ;

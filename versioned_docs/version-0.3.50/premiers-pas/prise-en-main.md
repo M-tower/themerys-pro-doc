@@ -19,15 +19,15 @@ Pour relancer la visite d'une page :
 
 ![Panneau d'aide ouvert avec les astuces, la documentation et le bouton Visite guidée](/img/v350-prise-en-main-panneau-aide.webp)
 
-1. Cliquez sur le bouton rond `?` (1), en bas de l'écran.
-2. Cliquez sur `Visite guidée` (2).
+1. Cliquez sur le bouton rond `?`, en bas de l'écran.
+2. Cliquez sur `Visite guidée` (1).
 
 ## Panneau d'aide de la page
 
 Le même panneau, `Besoin d'aide ?`, propose aussi :
 
-- `Nos Astuces` (3) : des conseils pour gagner du temps ;
-- `Documentation` (4) : la page de cette documentation qui correspond à votre écran ;
+- `Nos Astuces` (2) : des conseils pour gagner du temps ;
+- `Documentation` (3) : la page de cette documentation qui correspond à votre écran ;
 - `Tutoriels vidéo` : des vidéos courtes, quand il en existe pour la page.
 
 `Nos Astuces` et `Documentation` ne sont pas proposés partout.
