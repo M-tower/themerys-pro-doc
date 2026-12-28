@@ -2,6 +2,7 @@
   "label": "Historique",
   "position": 20,
   "link": {
-    "type": "generated-index"
+    "type": "generated-index",
+    "slug": "/category/tutorial---extras"
   }
 }
