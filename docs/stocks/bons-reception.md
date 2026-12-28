@@ -1,127 +1,73 @@
 ---
 sidebar_position: 3
+description: Enregistrez les articles reçus de vos fournisseurs, en une ou plusieurs fois, et rangez-les dans le bon emplacement avec THEMERYS Pro.
 ---
 
 # Bons de réception
-Il s'agit des documents attestant les entrées en stocks des articles que vous avez commandées chez des fournisseurs ou que vous avez reçu dans le cadre d'un projet.
 
-À chaque enregistrement d'une nouvelle dépense de type `Achat de marchandise`, **THEMERYS Pro** vous suggère de créer un bon de réception. S'inscrivant ainsi, dans 
-la continuité logique des opérations.
+Enregistrez les articles livrés par vos fournisseurs : le stock augmente et vous savez ce qu'il reste à recevoir.
 
 ## Accéder à la liste
-Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Bons De Réception`.
 
-![img alt](/img/bons-reception-goto.webp)
+Dans le menu de gauche, cliquez sur `Stocks`, puis sur `Bons de réception`.
 
-## Présentation
-### Affichage par période
-Dans **THEMERYS Pro** vous avez la possibilité sur certaines pages d'y afficher les données par période. Cela se fait grâce à la barre de filtre (1) 
-présentes au dessus de l'espace réservée au tableau.
-Si vous voulez en savoir plus sur le fonctionnement de la `barre de filtre` de **THEMERYS Pro**, veuillez consulter
-la **[documentation de la barre de filtre](../outils/barre-de-filtre)**.
+![Liste des bons de réception avec la barre de filtre, le bouton Créer, la colonne État et le menu d'actions](/img/v350-bons-reception-liste.webp)
 
-### Les tableaux de données
-Juste en dessous se trouve le tableau (2) de liste.
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../outils/tableaux)** dédiée.
-![img alt](/img/bons-reception-structure.webp)
+- La barre de filtre (1) choisit la période. Voir **[La barre de filtre](../outils/barre-de-filtre.md)**.
+- `+ Créer` (2) prépare un nouveau bon.
+- `État` (3) distingue les bons valides des bons annulés.
+- La flèche (4) ouvre les actions du bon.
 
-## Créer un nouveau bon
-Pour ajouter un nouveau bon de réception à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
+Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](../outils/tableaux.md)** dédiée.
 
-![img alt](/img/bons-reception-creation.webp)
+## Créer un bon
 
-Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est composé de plusieurs éléments :
-- **[Source](#source)** (1)
-- **[Détails de la source](#détails-de-la-source)** (2)
-- **[Le bouton "Tout est reçu"](#le-bouton-tout-est-reçu)** (3)
-- **[Les détails de la composition du bon](#composition)** (4)
+Un bon de réception part toujours d'une **[dépense](../depenses.md)** de type `Achat de marchandise`. Après l'enregistrement de cette dépense, **THEMERYS Pro** vous propose de créer le bon. Vous pouvez aussi cliquer sur `+ Créer` dans la liste.
 
-![img alt](/img/bons-reception-creation-form.webp)
+![Formulaire d'un bon de réception avec la dépense, l'option Tout est reçu, la quantité, les lots et le reste à recevoir](/img/v350-bons-reception-creation.webp)
 
-### **Source**
-Dans cette partie, vous pouvez définir :
-- Si le bon est émis dans le cadre de l'exécution d'un projet, grâce au bouton `Lier à un projet` (1);
-- la date d'émission du bon (2);
-- Et, si le bon **n'est pas lié à un projet**, la dépense (3) de type `Achat de marchandise` à la source.
+1. Vérifiez la date et choisissez la dépense (1). La composition se remplit avec ce qu'il reste à recevoir.
+2. Corrigez la quantité (2) si vous n'avez pas tout reçu. Le `Reste à recev.` (3) se met à jour.
+3. Cliquez sur le nombre de lots (4) pour choisir l'emplacement, le numéro de lot et la date d'expiration.
+4. Cliquez sur `Enregistrer`.
 
-![img alt](/img/bons-reception-creation-form-source.webp)
+`Tout est reçu` (5) remplit de nouveau la composition avec toutes les quantités restantes. `Description` ajoute une ligne de texte au bon.
 
-:::info
-
-Dès que vous choisissez une dépense comme source, le tableau de **[COMPOSITION](#composition)** est automatiquement rempli en fonction
-des lignes de celle-ci.
-
-:::
-
-### **Détails de la source**
-Lorsque vous sélectionnez un projet ou une dépense comme souce, cette partie vous fourni quelques informations utiles sur la source.
-Le but est de vous confirmer que vous avez bien choisi la bonne source.
-
-![img alt](/img/bons-reception-creation-form-details.webp)
-
-### **Le bouton "Tout est reçu"**
-Ne fonctionnant uniquement que si la **[source](#source)** est déjà choisie, cette option située au dessus des `Détails`, une fois activée, va remplir automatiquement les champs `Qté` 
-des lignes de la partie **[COMPOSITION](#composition)** de sorte à ce qu'il n'y ait plus de **reste** `À recevoir`.
-
-**Cela peut être utile si tous les articles ont été livrées!**
-
-### **Composition**
-Dans cette partie du formulaire, vous pouvez `Ajouter` (1), déplacer (2) ou supprimer (3) des lignes de mouvements de réception.
-
-Chaque ligne est composée de plusieurs cellules :
-- L'`Article` (4) : que vous devez choisir avant le stockage,
-- Le `Stockage` (5) qui a été ravitaillé et que vous devez sélectionner,
-- `Reçu` (6) : le ratio total reçu / total commandé,
-- La `Qté` (7) : que vous déclarez,
-- La quantité qu'il reste `À recevoir` (8),
-- L' `Unité` (9).
-
-Après avoir rempli les champs, cliquez sur le bouton `ENREGISTRER` situé en bas du formulaire.
+Modifier les quantités pour une réception partielle est réservé aux formules payantes.
 
 :::note
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+Les articles sont rangés dans un entrepôt dont l'option `Utiliser pour recevoir les articles achetés` est activée. Voir **[Entrepôts](./entrepots.md)**.
 
 :::
 
-![img alt](/img/bons-reception-creation-form-composition.webp)
+## Recevoir automatiquement
 
-Félicitation 🎊, vous avez créé votre bon de réception dans  **THEMERYS Pro**!
+Vous recevez toujours vos achats en totalité ? Dans `Paramètres`, onglet `Autres`, activez `Réception automatique des articles achetés`. Le stock se met alors à jour après chaque dépense d'achat d'articles.
 
-## Modifier un bon
-Si vous souhaitez modifier les informations d'un bon de réception, il vous faudra :
-1. **Le trouver dans la liste** 
+## Consulter un bon
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (de préférence, le **numéro du bon**, le **numéro de la dépense**, le **nom du Fournisseur**, ...).*
+Cliquez sur la ligne pour afficher et imprimer le bon. Son menu permet aussi de :
 
-2. **Formulaire d'édition** 
+- `Consulter la dépense à l'origine` ;
+- `Retrouver dans le journal` les mouvements du bon.
 
-Vous devez utiliser le bouton d'action situé à l'extrémité droite de la ligne (2), puis cliquez sur l'option `Modifier` (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
+## Corriger ou annuler un bon
 
-3. **Validation**
+Un bon enregistré ne se modifie pas et ne se supprime pas. En cas d'erreur, annulez-le puis créez-en un autre.
 
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
+1. Dans le menu du bon, cliquez sur `Annuler`. Seuls un administrateur ou un responsable voient cette option.
+2. Indiquez le motif de l'annulation.
+3. Confirmez.
 
-## Autres actions
-Sur la page des bons, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- afficher le bon (cela peut se faire également en cliquant sur la ligne (4) du bon souhaité),
-- consulter la **[dépense](../depenses)** à l'origine,
-- consulter la **[fiche du projet](../activités/projets/fiche-projet)** correspondant,
-- supprimer le bon de réception
+:::warning
 
-Vous pouvez retrouvez ces options dans les boutons d'action (2) à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/bons-reception-modifier.webp)
-
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../outils/contact-support)**!
+L'annulation est **irréversible**. Les quantités reçues sont retirées du stock et redeviennent à recevoir. Elle est refusée si les articles du lot ont déjà été utilisés.
 
 :::
+
+Pour annuler plusieurs bons à la fois, ouvrez `Options`, puis `Actions groupées`.
+
+Pour revoir les bons annulés dans la liste, activez `Afficher les éléments annulés` dans `Paramètres`, onglet `Autres`.
+
+Vous rendez des articles à un fournisseur ? Voir **[Retours au fournisseur](./bons-renvoi.md)**.

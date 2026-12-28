@@ -1,71 +1,73 @@
 ---
 sidebar_position: 1
+description: Créez, modifiez et importez vos fournisseurs, enregistrez leurs dépenses et suivez ce que vous devez à chacun dans THEMERYS Pro.
 ---
 
-# Listes de fournisseurs
-Dans **THEMERYS Pro**, vous retrouverez la liste de vos fournisseurs dans la rubrique `Portefeuille`.
+# Liste des fournisseurs
+
+Retrouvez vos fournisseurs, le total de vos achats chez chacun et ce qu'il vous reste à leur payer.
 
 ## Accéder à la liste
-Depuis le **Tableau de bord** (ou n'importe quelle autre page), vous pouvez accéder à la liste des fournisseurs via le 
-menu de gauche, en cliquant sur `Portefeuille`(1) puis sur `fournisseurs` (2).
 
-![img alt](/img/fournisseurs-goto.webp)
+Dans le menu de gauche, cliquez sur `Portefeuille`, puis sur `Fournisseurs`.
 
-### Créer un nouveau fournisseur
-Une fois sur la pages des `fournisseurs`, vous trouverez un tableau de liste (1).
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../../outils/tableaux)** dédiée.
+![Liste des fournisseurs avec le bouton Créer, le CA, le reste à payer et le menu d'une ligne](/img/v350-fournisseurs-liste.webp)
 
-Pour ajouter un nouveau fournisseur à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
+- `+ Créer` (1) ajoute un fournisseur.
+- `CA` (2) : total des dépenses enregistrées chez ce fournisseur.
+- `Reste à payer` (3) : ce total, moins vos paiements.
+- La flèche (4) ouvre les actions du fournisseur.
 
-![img alt](/img/fournisseurs-creation.webp)
+Pour la recherche, le tri et l'affichage, consultez **[Les tableaux de liste](../../outils/tableaux.md)**.
 
-Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
+## Créer un fournisseur
 
-:::note
+1. Cliquez sur `+ Créer`.
+2. Saisissez la raison sociale, ou le nom et le prénom. Ce champ est obligatoire.
+3. Vérifiez la `Date d'entrée`, déjà remplie avec la date du jour.
+4. Complétez les autres informations si vous les avez : adresse, contacts, dirigeant, correspondant.
+5. Cliquez sur `Enregistrer`.
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+## Modifier un fournisseur
 
-:::
+Cliquez sur la ligne du fournisseur, ou ouvrez la flèche en bout de ligne et choisissez `Modifier`. Corrigez les informations, puis cliquez sur `Enregistrer`.
 
-![img alt](/img/clients-creation-form.webp)
+## Enregistrer une dépense
 
-Félicitation 🎊, vous avez créé votre premier fournisseur dans  **THEMERYS Pro**!
+Ouvrez la flèche en bout de ligne et cliquez sur `Ajouter une dépense`. La page des **[dépenses](../../depenses.md)** s'ouvre pour ce fournisseur.
 
-### Modifier un fournisseur
-Si vous souhaitez modifier les informations d'un fournisseur, il vous faudra :
-1. **Trouver le fournisseur dans la liste** 
+Dans le même menu, `Consulter la fiche` ouvre la **[fiche du fournisseur](./fiche-fournisseur.md)**.
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (la **raison sociale** de préférence).*
+## Importer des fournisseurs depuis Excel
 
-2. **Formulaire d'édition** 
+L'importation est réservée aux administrateurs.
 
-Vous avez 2 possibilités : cliquer sur la ligne du fournisseur concerné (2) ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
+1. Cliquez sur la petite flèche à côté de `+ Créer`, puis sur `Importer des données`.
+2. Cliquez sur `Télécharger les modèles` et remplissez le modèle des fournisseurs, sans changer l'ordre des colonnes.
+3. Cliquez sur `Choisir le fichier`. Il doit être au format .csv, .xls ou .xlsx et peser 1 Mo au maximum.
+4. Cliquez sur `Lancer l'importation`.
 
-![img alt](/img/fournisseurs-modifier.webp)
+Chaque fournisseur doit avoir une raison sociale. Un fichier qui contient deux fois la même est refusé.
 
-3. **Validation**
+## Exporter la liste
 
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
+Cliquez sur `Excel`, au-dessus du tableau. Le fichier contient les fournisseurs affichés, selon votre recherche en cours.
 
-### Autres actions
-Sur la page des fournisseurs, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- consulter la **[fiche d'un fournisseur](./fiche-fournisseur)**
-- créer une dépense
-- supprimer le fournisseur
+## Supprimer un fournisseur
 
-Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
+La suppression est réservée aux administrateurs et aux responsables.
 
-![img alt](/img/fournisseurs-action-bouton.webp)
+1. Ouvrez la flèche en bout de ligne et cliquez sur `Supprimer`.
+2. Confirmez avec `Oui supprimer`.
 
-:::info
+:::warning
 
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../../outils/contact-support)**!
+La suppression est **définitive**. Elle est refusée si le fournisseur est lié à d'autres enregistrements, comme des dépenses.
 
 :::
+
+## Agir sur plusieurs lignes
+
+Cliquez sur `Options`, puis sur `Actions groupées`. Cochez les lignes, puis choisissez `Exporter` ou `Supprimer`.
+
+`Supprimer` suit les mêmes règles : les lignes liées à d'autres enregistrements sont refusées, les autres sont supprimées.

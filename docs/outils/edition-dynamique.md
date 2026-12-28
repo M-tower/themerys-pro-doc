@@ -1,48 +1,30 @@
 ---
 sidebar_position: 3
+description: Ajoutez ou corrigez un client, un fournisseur ou un article sans quitter la facture ou la dépense en cours dans THEMERYS Pro.
 ---
 
 # L'édition dynamique
 
-Il s'agit de la fonctionnalité de **THEMERYS Pro** qui permet de `créer` ou de `modifier` une entité en dehors de la page dédiée.
+Créez ou corrigez un client, un fournisseur ou un article sans quitter le document en cours. Vous pouvez ainsi préparer une facture ou une dépense sans rien enregistrer au préalable.
 
-## Présentation
+L'exemple ci-dessous part du choix du client dans une **[facture](../facturation/factures/edition-facture.md)**. Le principe est le même dans les autres listes qui proposent l'ajout.
 
-Pour illustrer nous allons prendre l'exemple de l'édition d'une facture, plus précisément sur le **[formulaire d'édition](../facturation/factures/edition-facture#le-formulaire-dédition)**.
+## Ajout dynamique
 
-### Ajout dynamique
+![Recherche d'un client absent de la liste, avec le bouton d'ajout](/img/v350-edition-dynamique-ajout.webp)
 
-Supposons que la facture est destinée au client nommé **Edomus SARL**, mais que celui ci n'est pas dans notre base de donnée. 
-Dans le bouton de sélection, vous entrez le nom! (1)
+1. Ouvrez la liste `Client` et tapez le nom (1).
+2. Si le nom n'existe pas, le message `Pas de résultat! Ajouter le` s'affiche. Cliquez sur le bouton `+` (2).
+3. Remplissez le formulaire et enregistrez.
 
-Au lieu de vous retrouver avec un message d'erreur comme par exemple `Aucun résultat`, **THEMERYS Pro** vous propose de l'ajouter directement (2) en cliquant 
-sur un bouton.
+Le nouveau client est aussitôt choisi dans la facture.
 
-![img alt](/img/edition-dynamique-ajout.webp)
+## Modification dynamique
 
-Dès que vous le ferez vous aurez le formulaire d'enregistrement du client que vous allez remplir et une fois enregistré, il sera prise en compte automatiquement dans votre 
-formaire d'édition de facture.
+![Client choisi dans la facture avec le crayon de modification](/img/v350-edition-dynamique-modification.webp)
 
-![img alt](/img/edition-dynamique-ajout-resultat.webp)
+1. Choisissez le client dans la liste.
+2. Cliquez sur le crayon (1), à côté de la liste. Passez la souris dessus s'il n'est pas visible.
+3. Corrigez les informations et cliquez sur `Enregistrer`.
 
-### Modification dynamique
-
-Nous allons continuer avec le même exemple que ci-dessus!
-
-Maintenant supposons que nous avons fait une erreur dans le nom du Client car il s'agirait de **Edmos SARL** plutôt!
-
-Dans **THEMERYS Pro** vous pouvez le modifier directement à partir du même formulaire où vous êtes en procédant comme suit :
-
-1. choisissez le client que vous souhaitez modifier (dans notre cas : **Edomus SARL**)  dans la liste déroulante (1).
-2. ensuite, dès que vous passez la sourie sur le bouton de sélection, un bouton de modification (2) apparaît.
-3. cliquez dessus et cela lancera le formulaire d'édition de client avec les information à modifier.
-
-![img alt](/img/edition-dynamique-modification.webp)
-
-Appliquez votre correction puis cliquez sur `ENREGISTRER` sur le formulaire de modification.
-
-Une fois que c'est fait, la modification sera automatiquement appliquée au formulaire d'édition de la facture.
-
-![img alt](/img/edition-dynamique-modification-resultat.webp)
-
-Et voilà comment vous pouvez gagnez du temps en créant des factures, proforma, dépenses ,... sans enregistrements au préalable! 
+La correction s'applique à la fiche du client et au document en cours.

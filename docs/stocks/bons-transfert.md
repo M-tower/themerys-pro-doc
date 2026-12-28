@@ -1,103 +1,57 @@
 ---
 sidebar_position: 7
+description: Déplacez des articles d'un emplacement ou d'un entrepôt à un autre, sans changer la quantité totale, avec les bons de transfert de THEMERYS Pro.
 ---
 
-# Bons de tansfert inter Stockage
-Il s'agit des documents attestant les mouvements des articles. Par exemple d'un stockage A à un stockage B.
+# Bons de transfert
+
+Déplacez des articles d'un emplacement à un autre en gardant la trace de chaque mouvement. La quantité totale de l'article ne change pas.
 
 ## Accéder à la liste
-Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Transferts Inter Stockage`.
 
-![img alt](/img/bons-transfert-goto.webp)
+Dans le menu de gauche, cliquez sur `Stocks`, puis sur `Transferts internes`.
 
-## Présentation
-### Affichage par période
-Dans **THEMERYS Pro** vous avez la possibilité sur certaines pages d'y afficher les données par période. Cela se fait grâce à la barre de filtre (1) 
-présentes au dessus de l'espace réservée au tableau.
-Si vous voulez en savoir plus sur le fonctionnement de la `barre de filtre` de **THEMERYS Pro**, veuillez consulter
-la **[documentation de la barre de filtre](../outils/barre-de-filtre)**.
+La barre de filtre choisit la période. Voir **[La barre de filtre](../outils/barre-de-filtre.md)**. Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](../outils/tableaux.md)** dédiée.
 
-### Les tableaux de données
-Juste en dessous se trouve le tableau (2) de liste.
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../outils/tableaux)** dédiée.
-![img alt](/img/bons-transfert-structure.webp)
+## Créer un bon
 
-## Créer un nouveau bon
-Pour ajouter un nouveau bon de transfert à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
+Cliquez sur `+ Créer`.
 
-![img alt](/img/bons-reception-creation.webp)
+![Formulaire d'un bon de transfert avec le motif, la quantité, les lots de départ et de destination et le bouton Article](/img/v350-bons-transfert-creation.webp)
 
-Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est composé de plusieurs éléments :
-- **[Contexte](#contexte)** (1)
-- **[Détails de l'opération](#détails-de-lopération)** (2)
-- **[Les détails de la composition du bon](#composition)** (3)
+1. Vérifiez la date et décrivez l'opération. Vous pouvez cliquer sur un motif proposé (1) : `Réaménagement` ou `Mise à disposition`.
+2. Cliquez sur `Article` (2), choisissez le nombre de lignes et validez.
+3. Choisissez l'article et saisissez la quantité à déplacer (3).
+4. Cliquez sur les lots de la colonne `Départ → Destination` (4) pour indiquer où vont les articles.
 
-![img alt](/img/bons-transfert-creation-form.webp)
+![Fenêtre des lots d'un transfert avec les lots de départ et l'emplacement de destination](/img/v350-bons-transfert-lots.webp)
 
-### **Contexte**
-Dans cette partie, vous pouvez définir :
-- la date d'émission du bon (1);
-- Le motif du transfert (2).
-
-![img alt](/img/bons-transfert-creation-form-source.webp)
-
-### **Détails de l'opération**
-Cette partie offre simplement une description de l'opération.
-
-### **Composition**
-Dans cette partie du formulaire, vous pouvez `Ajouter` (1), déplacer (2) ou supprimer (3) des lignes de mouvements de transfert.
-
-Chaque ligne est composée de plusieurs cellules :
-- L'`Article` (4) : que vous devez choisir avant les stockages,
-- Le `Stockage de départ` (5) que vous devez sélectionner,
-- La `Qté` (6) : que vous déclarez,
-- Le `Stockage d'arrivée` (7) que vous devez sélectionner,
-- L' `Unité` (8).
-
-Après avoir rempli les champs, cliquez sur le bouton `ENREGISTRER` situé en bas du formulaire.
+5. Sous `Transfert depuis` (1), vérifiez le lot de départ et la quantité.
+6. Sous `Vers` (2), choisissez l'emplacement de destination (3). Un nouveau lot y sera créé.
+7. Fermez la fenêtre, puis cliquez sur `Enregistrer`.
 
 :::note
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+Le transfert est refusé si la quantité dépasse le stock disponible, ou si la quantité de départ est différente de celle d'arrivée.
 
 :::
 
-![img alt](/img/bons-transfert-creation-form-composition.webp)
+L'emplacement n'existe pas encore ? Créez-le dans **[Entrepôts](./entrepots.md#créer-un-emplacement)**.
 
-Félicitation 🎊, vous avez créé votre bon de transfert dans  **THEMERYS Pro**!
+## Consulter un bon
 
-## Modifier un bon
-Si vous souhaitez modifier les informations d'un bon de transfert, il vous faudra :
-1. **Le trouver dans la liste** 
+Cliquez sur la ligne pour afficher et imprimer le bon. `Retrouver dans le journal`, dans son menu, affiche ses mouvements.
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (de préférence, le **numéro du bon**, la **désignation des articles trensférés**, ...).*
+## Corriger ou annuler un bon
 
-2. **Formulaire d'édition** 
+Un bon enregistré ne se modifie pas et ne se supprime pas. En cas d'erreur, annulez-le puis créez-en un autre.
 
-Vous devez utiliser le bouton d'action situé à l'extrémité droite de la ligne (2), puis cliquez sur l'option `Modifier` (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
+1. Dans le menu du bon, cliquez sur `Annuler`. Seuls un administrateur ou un responsable voient cette option.
+2. Indiquez le motif de l'annulation.
+3. Confirmez.
 
-3. **Validation**
+:::warning
 
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
-
-## Autres actions
-Sur la page des bons, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- afficher le bon (cela peut se faire également en cliquant sur la ligne (4) du bon souhaité),
-- supprimer le bon de transfert
-
-Vous pouvez retrouvez ces options dans les boutons d'action (2) à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/bons-transfert-modifier.webp)
-
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../outils/contact-support)**!
+L'annulation est **irréversible**. Les quantités retournent dans les lots de départ. Les lots créés à la destination ne sont pas supprimés. L'annulation est refusée si les articles déplacés ont déjà été utilisés.
 
 :::

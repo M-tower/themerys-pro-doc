@@ -1,229 +1,155 @@
 ---
 sidebar_position: 8
+description: Enregistrez vos dépenses dans THEMERYS Pro, joignez la facture ou le reçu, suivez ce que vous devez à vos fournisseurs et annulez une dépense.
 ---
 
 # Dépenses
-Plus précisément les dépenses concédées, Il s'agit des enregistrements de vos factures fournisseur / perstataire.
 
-Dans **THEMERYS Pro** vous pouvez ajouter des dépenses et gérer leurs paiements de façon individuelle.
+Enregistrez vos achats et vos frais, gardez leurs justificatifs et suivez ce que vous devez encore à vos fournisseurs.
 
 ## Accéder à la liste
-Dans le menu de gauche, vous pouvez y accéder en cliquant  sur `Dépenses`.
 
-![img alt](/img/depenses-goto.webp)
+Dans le menu de gauche, cliquez sur `Trésorerie`, puis sur `Dépenses`.
 
-## Présentation
-### Affichage par période
-Dans **THEMERYS Pro** vous avez la possibilité sur certaines pages d'y afficher les données par période. Cela se fait grâce à la barre de filtre (1) 
-présente au dessus de l'espace réservée au tableau.
-Si vous voulez en savoir plus sur le fonctionnement de la `barre de filtre` de **THEMERYS Pro**, veuillez consulter
-la **[documentation de la barre de filtre](./outils/barre-de-filtre)**.
+## Structure de la page
 
-### Les stats
-Juste en dessous de la barre des filtres, vous pouvez apercevoir : 
-- le total de vos créancers (2),
-- le montant total de toutes vos dépenses enregistrées (3),
-- le montant total de ce que vous devez (montant dû) à vos créanciers (4),
-- le nombre total de dépenses de type `Achat d'article` qui ont été livrées mais qui n'ont pas été réglées (5).
+![Page Dépenses avec la période, les chiffres, les barres de progression, les onglets et le bouton Créer](/img/v350-depenses-structure.webp)
 
-### Les panneaux de rapports
-Avant le tableau de liste, vous avez des barres de progression illustrant :
-- le total des montants `payés` par rapport aux `total facturé` (des dépenses) (6),
-- les `commandes reçues` par rapport aux dépenses de type `Achat d'article` (7),
-- les `dépenses soldées` par rapport à tous les enregistrements (8).
+- `Affichage par période` (1) limite la page à la période choisie. Voir la **[barre de filtre](./outils/barre-de-filtre.md)**.
+- Les chiffres (2) : `Créanciers`, `Total`, `Dû` et `Réceptions non réglées`, c'est-à-dire les commandes reçues qui restent à payer.
+- Les barres (3) comparent le montant réglé au total, les commandes reçues aux dépenses avec livraison, et les dépenses soldées à toutes les dépenses.
+- Les onglets (4) : `Vos dépenses` et `Vos paiements fournisseurs`.
+- Le bouton `+ Créer` (5) ouvre le formulaire complet. Sa flèche propose `Importer des données`.
 
-### Les tableaux de données
-Juste en dessous se trouve le tableau (9) de liste.
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](./outils/tableaux)** dédiée.
-![img alt](/img/depenses-structure.webp)
+:::note
 
-Parmi les colonnes présentées dans le tableau, la colonne `État` vous permet de savoir en un coup d'oeil la situation de la dépense.
-Nous avons donc :
+Les chiffres et les barres ne sont visibles que par les administrateurs et les collaborateurs autorisés à voir les statistiques.
 
-- ![img alt](/img/factures-icone-soldee.webp) si la dépense est soldée,
-- ![img alt](/img/factures-icone-livree.webp) si les commandes liées à la dépense sont livrées (vous avez reçu tout ce que vous avez commandé),
-- ![img alt](/img/depenses-icone-document.webp) si la dépense a un `Document attaché` (facture fournisseur scannée).
+:::
+
+`Affichage par fournisseur` montre les dépenses d'un seul fournisseur. Pour les filtres, la recherche et l'export, consultez la page **[Les tableaux de liste](./outils/tableaux.md)**.
+
+### Choisir les colonnes affichées
+
+Ouvrez `Options`, au-dessus du tableau. Dans `Colonnes affichées`, activez ou masquez `Fournisseur`, `Articles commandés` et `Créé par`. Les colonnes marquées d'un cadenas restent toujours affichées. `Lignes par défaut` fixe le nombre de lignes. Ce réglage est personnel.
+
+### Lire la situation d'une dépense
+
+Dans la colonne `État` :
+
+- **pastille verte cochée** : la dépense est soldée ;
+- **camion vert** : les articles commandés sont reçus ;
+- **trombone** : une facture ou un reçu est joint ;
+- **croix rouge** : la dépense est annulée, sa ligne est grisée.
+
+## Ajouter rapidement une dépense
+
+Pour un frais simple du quotidien, saisissez la dépense directement dans le tableau.
+
+![Ligne de création rapide d'une dépense avec le motif, le total, le règlement et le bouton Enregistrer](/img/v350-depenses-creation-rapide.webp)
+
+1. Cliquez sur la première ligne, `Création rapide`.
+2. Indiquez la date, le motif (1) et le total (2).
+3. Choisissez le règlement (3) :
+   - `En espèces` : tout est payé le jour même. Choisissez la caisse ;
+   - `Personnalisé` : indiquez le montant réglé, la date, la référence, le mode et le compte ;
+   - `Non payée` : vous payerez plus tard.
+4. Choisissez le fournisseur (4), si besoin.
+5. Cliquez sur `Enregistrer` (5).
 
 ## Créer une nouvelle dépense
-Tout d'abord, vous devez savoir qu'il vous est possible de lancer la création d'une dépense depuis le `bouton d'ajout rapide` présent sur toutes les pages connectées.
-![img alt](/img/depenses-ajout-rapide.webp)
 
-Néanmoins, une fois sur la pages des `dépenses`, pour ajouter une nouvelle dépense à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
+Utilisez le formulaire complet pour détailler des articles, appliquer une taxe ou joindre un justificatif.
 
-![img alt](/img/bons-reception-creation.webp)
+Cliquez sur `+ Créer`. Depuis une autre page, cliquez sur le bouton `+` de la barre du haut, puis sur `Nouvelle dépense`.
 
-Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est composé de plusieurs éléments :
-- **[Les informations de facturation](#les-informations-de-facturation)** (1) : Lier à un projet, Date, Type de dépense, Fournisseur/Consultant/Sous-traitant, ...
-- **[Les détails du solde](#les-détails-du-solde)** (2) : Montant HT, TTC, TVA, ...
-- **[Le bouton "Dépense déjà soldée"](#le-bouton-dépense-déjà-soldée)** (3),
-- Les onglets (4) pour éditer le contenu avec : 
-**[les détails de la commande](#les-détails-de-la-commande)**,
-**[les détails des paiements](#les-détails-des-paiements)** 
-et **[le document attaché](#le-document-attaché)**.
+![Formulaire d'une dépense avec le fournisseur, le motif, le montant, le tableau de commandes et le reçu ou la facture](/img/v350-depenses-formulaire.webp)
 
-![img alt](/img/depenses-form-structure.webp)
+1. Indiquez la date et choisissez le `Fournisseur` (1). La liste réunit vos fournisseurs, vos consultants et vos sous-traitants. Laissez `N/A` si personne n'est concerné.
+2. Écrivez le `Motif` (2), ou cliquez sur l'un des motifs proposés, comme `Exploitation`.
+3. Saisissez le `Montant` (3), taxe comprise.
+4. Complétez le `Tableau de commandes` (4) et joignez le `Reçu ou Facture` (5), si besoin.
+5. Cliquez sur `Enregistrer`.
 
-### Les informations de facturation
-Dans cette partie, vous pouvez définir :
-- Si la dépense est liée à un projet, grâce au bouton `Lier à un projet` (1);
-- la date de la dépense (2);
-- le type de dépense (3);
-- le fournisseur (ou le consultant/sous-traitant si la dépense est de type `Consustance` ou `Sous-traitance`) (4);
-- le motif de la dépense (5)
-
-![img alt](/img/depenses-form-facturation.webp)
-
+Si le module des projets est actif, `Lier à un projet` rattache la dépense à un projet. Après l'enregistrement, ce choix est verrouillé.
 
 :::tip
 
-Si vous n'aviez pas encore enregistré les éléments demandés, vous pouvez le faire directement depuis ce formulaire, grâce à
-la fonctionnalité d'**édition dynamique** de **THEMERYS Pro**. Consultez la **[documentation de l'édition dynamique](./outils/edition-dynamique)** dédiée pour plus d'informations!
+Le fournisseur n'existe pas encore ? Créez-le depuis ce formulaire. Voir l'**[édition dynamique](./outils/edition-dynamique.md)**.
 
 :::
 
 ### Les détails du solde
-Cette rubrique, en plus de vous montrer les composants du solde de la dépense, vous permet également de gérer les taxes.
-Ainsi, vous y trouverez :
-- le bouton d'activation de la `TVA` (1) qui une fois activé vous donne sa valeur calculée (2);
-- les montant `TTC` (3) et `HT` (4);
-- le total `payé` (5)
-- le `solde` final (6)
 
-![img alt](/img/depenses-form-details.webp)
-
-### Le bouton "Dépense déjà soldée"
-Cette option située au dessus des `Détails`, une fois activée, va définir une ligne de paiement **"unique"** avec le même montant que le Total de la dépense.
-Ce qui changera automatiquement l'état de la dépense en `Soldée`.
-
-Cela peut être particulièrement utile si vous réglez la dépense en un coup.
-
-Dans **THEMERYS Pro**, sur le formulaire d'édition de la dépense, vous trouverez 3 onglets rétractables (en accordéon) juste en desous **[des détails du solde](#les-détails-du-solde)**.
+`TVA global déduite` calcule la taxe comprise dans le montant et affiche le `Total HT`. Pour des taxes différentes, laissez `N/A` et réglez la colonne `Taxe` de chaque ligne.
 
 ### Les détails de la commande
 
-:::warning
+Dans `Tableau de commandes`, ajoutez vos lignes avec `Article` ou `Prestation`, puis indiquez la quantité et le coût.
 
-Cet Onglet est utilisé uniquement pour les dépenses de type `Achat d'article`
-
-:::
-
-1. **Les lignes du tableau**
-
-Dans cet onglet, vous trouverez un bouton `+ AJOUTER UNE LIGNE` (1) situé juste en dessous du tableau. Comme son nom l'indique, il vous aidera à insérer des lignes dans le tableau.
-
-2. **Les boutons d'action**
-
-Vous pouvez effectuer un certains nombre d'actions sur chaque ligne. Le menu d'action est accessible en cliquant sur l'icone ![img alt](/img/edition-proforma-form-lignes-menu-icone.webp) (2) située à l'extrémité.
-
-Vous pouvez donc : 
-- **Déplacer la ligne** vers le Haut ou vers le Bas,
-- **Supprimer la ligne**.
-
-![img alt](/img/depenses-form-details-commande.webp)
-
-### Les détails des paiements
-Dans **THEMERYS Pro**, vos paiements sont enregistrés directement sur les dépenses. Et cela se passe dans l'onglet `DÉTAILS DES PAIEMENTS`.
-Il est composé de 2 blocs :
-- la liste des paiements enregistrés (1) où vous aurez un tableau de paiements et un bouton (2) pour en ajouter,
-- un panneau (3) qui résume le `total des paiements` et du `reste à payer`.
-
-![img alt](/img/edition-facture-form-paiements.webp)
-
-**Ajouter un paiement**
-
-Pour enregistrer un paiement, il faut cliquer sur le bouton `+ AJOUTER UN PAIEMENT` pour lancer le
-formulaire d'enregistrement.
-
-En suite vous devez remplir les champs :
-- `montant` (1),
-- `date` du paiement (2),
-- `référence` du moyen de paiement (3) : ex. numéro de chèque,
-- `le moyen de paiement` (4).
-
-Dès que vous avez fini, cliquez sur le bouton `ENREGISTRER` (5) et le tableau des paiements sera automatiquement mis à jour.
-
-![img alt](/img/edition-facture-form-paiements-ajouter.webp)
-
-**Modifier un paiement**
-
-Pour modifier un paiement, cela se passe également dans le même onglet `DÉTAILS DES PAIEMENTS`.
-
-Vous devez d'abord repérer le paiement en question dans le tableau qui s'y trouve et cliquer simplement dessus.
-Cela va vous ouvrir le formulaire avec les informations à modifier.
-
-:::warning
-
-Il est important de savoir que **tant que vous n'enregistez pas la dépense, les paiements que vous ajoutez ou modifiez ne seront pas pris en compte!**
-
-:::
+Ajoutez les articles si vous comptez les recevoir en stock : sans eux, aucune réception n'est possible. Si le sous-total dépasse le montant de la dépense, un message vous prévient.
 
 ### Le document attaché
-**THEMERYS Pro** vous donne la possibilité d'uploader vos factures fournisseurs scannées depuis votre ordinateur ou tablette, en les rattachant aux dépenses créées. 
-Cela se passe dans l'onglet `DOCUMENT ATTACHÉ` qui est divisé en 3 parties :
 
-- la zone de chargement (1),
-- la barre de progression de votre espace de stockage (2),
-- l'aperçu du document importé (3)
+Dans `Reçu ou Facture`, déposez le scan ou la photo du justificatif : un seul fichier, en PDF, JPG, PNG ou WEBP, de 2 Mo au maximum. L'`Espace de Stockage` indique la place utilisée.
 
-**Supprimer le document attaché**
+Pour retirer le fichier d'une dépense enregistrée, cliquez sur `Options`, sous le fichier, puis sur `Supprimer`. Il est supprimé définitivement.
 
-Vous avez également la possibilité de supprimer un document déjà attaché à une dépense. Pour ce faire, vous devez aller dans le même onglet, puis cliquer sur `Options` (4) puis sur `Supprimer` (5)
+## Après l'enregistrement
 
-![img alt](/img/depenses-form-document.webp)
+Une fenêtre propose la suite :
+
+- `Paiements` : enregistrer ce que vous avez payé ;
+- `Réception d'article` : déclarer les articles reçus dans un **[bon de réception](./stocks/bons-reception.md)** ;
+- `Nouvelle dépense`.
+
+Le stock peut aussi se mettre à jour seul après chaque achat d'articles : activez `Réception automatique des articles achetés` dans **[Paramètres](./parametres.md)**, onglet `Autres`.
+
+## Les détails des paiements
+
+Un paiement s'ajoute après l'enregistrement de la dépense.
+
+1. Dans le menu de la ligne, cliquez sur `Paiements`. L'onglet `Vos paiements fournisseurs` s'ouvre sur cette dépense.
+2. Cliquez sur la première ligne du tableau, `Ajouter un paiement`.
+3. Choisissez la dépense. Le montant reprend ce qui reste dû. Diminuez-le pour un paiement partiel.
+4. Choisissez le mode, puis d'où sort l'argent : une caisse pour `Espèce`, un compte bancaire pour `Chèque`, `Virement` ou `Carte B.`, un compte mobile money pour `Mobile money`.
+5. Cliquez sur `Enregistrer`.
+
+Pour annuler un paiement, un administrateur ou un responsable ouvre le menu de sa ligne, clique sur `Annuler` et indique le motif. L'annulation est définitive.
+
+## Modifier une dépense
+
+Retrouvez la dépense avec le champ de recherche. Dans le menu de la ligne, cliquez sur `Modifier`, faites vos changements, puis cliquez sur `Enregistrer`.
+
+Si le menu affiche `Modification impossible`, la dépense est liée à une intervention de maintenance déjà exécutée ou terminée. Son coût est verrouillé. Voir **[Maintenance](./pack-flotte/maintenance.md)**.
+
+## Annuler une dépense
+
+Une dépense ne se supprime pas : elle s'annule et reste dans la liste, grisée, avec une croix rouge.
 
 :::warning
 
-Il est important de savoir que **tant que vous n'enregistez pas la dépense, le chargement ou la suppression des documents attachés ne seront pas pris en compte!**
+L'annulation est **irréversible**. La dépense, ses paiements et ses mouvements associés sont marqués comme annulés, de façon définitive. Les justificatifs sont conservés.
 
 :::
 
-Félicitation 🎊, vous avez créé votre dépense dans  **THEMERYS Pro**!
+Seuls les **administrateurs** et les **responsables** voient cette option.
 
-## Assistance à la gestion de stock
+1. Dans le menu de la ligne, cliquez sur `Annuler`.
+2. Lisez le message et indiquez le `Motif de l'annulation`. Il est obligatoire.
+3. Cliquez sur `Oui je confirme`. Pour renoncer, cliquez sur `Abandonner`.
 
-À chaque enregistrement d'une nouvelle dépense de type `Achat de marchandise`, **THEMERYS Pro** vous suggère de créer un **[bon de réception](./stocks/bons-reception)**. S'inscrivant ainsi, dans la continuité logique des opérations.
+L'annulation est refusée si la dépense est liée à un projet bouclé, ou à une intervention exécutée ou terminée.
 
-Cela peut être pratique pour maintenir à jour vos stocks, si vous avez reçu partiellement ou totalement votre commande.
-
-![img alt](/img/depenses-save-suggestion.webp)
-
-## Modifier une dépense
-Si vous souhaitez modifier les informations et / ou ajouter un paiement à une dépense, il vous faudra :
-1. **La trouver dans la liste** 
-
-Si vous ne la voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (de préférence, le **numéro de la dépense**, le **nom du fournisseur** ou **Consultant** ou **Sous-traitant**, ...).
-
-2. **Formulaire d'édition** 
-
-Vous devez utiliser le bouton d'action situé à l'extrémité droite de la ligne (2), puis cliquez sur l'option `Modifier` (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
-
-![img alt](/img/depenses-modifier.webp)
-
-3. **Validation**
-
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
+Pour en annuler plusieurs, ouvrez `Options`, cliquez sur `Actions groupées`, cochez les dépenses, puis cliquez sur `Annuler`.
 
 ## Autres actions
-En plus de la modification, vous pouvez effectuer d'autres actions :
-- afficher la facture (si la dépense dispose d'un `Document attaché` comme facture fournisseur scannée),
-- consulter la **[fiche du projet](./activités/projets/fiche-projet)** (si liée),
-- consulter les **[bons de réception](./stocks/bons-reception)** créés (pour les dépenses concernées)
-- consulter les **[bons de renvoi](./stocks/bons-renvoi)** émis (pour les dépenses concernées)
-- supprimer la dépense
 
-Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
+![Menu d'une ligne de dépense avec les actions Modifier, Dupliquer, Paiements, Réceptions d'articles et Annuler](/img/v350-depenses-menu.webp)
 
-![img alt](/img/depenses-action-bouton.webp)
+Selon la dépense, le menu de la ligne propose aussi :
 
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](./outils/contact-support)**!
-
-:::
+- `Afficher la facture` : ouvre le justificatif joint ;
+- `Dupliquer` : prépare une copie ;
+- `Consulter la fiche du projet` : ouvre la **[fiche du projet](./activités/projets/fiche-projet.md)** lié ;
+- `Réceptions d'articles` : ouvre les **[bons de réception](./stocks/bons-reception.md)** de la dépense.

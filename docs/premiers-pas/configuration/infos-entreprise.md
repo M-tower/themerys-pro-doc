@@ -1,38 +1,46 @@
 ---
 sidebar_position: 1
+description: Lancez la configuration de votre espace THEMERYS Pro et renseignez l'identité, l'adresse, la devise et le logo de votre entreprise.
 ---
 
 # Informations de l'entreprise
 
-Une fois que vous avez **[défini votre mot de passe](../inscription#confirmation)**, vous serez invité(e) à
-configurer votre espace avant d'accéder au tableau de bord.
+Renseignez l'identité de votre entreprise une seule fois : elle pourra figurer sur vos documents.
 
-Pour cela, vous devez fournir quelques informations sur vous et votre entreprise :
+## Lancer la configuration
 
-Dans le premier panneau, vous devez renseigner quelques informations d'identification de votre entreprise :
-Logo, Raison sociale, ...
-![img alt](/img/wizard-entreprise.webp)
+Après l'**[activation de votre compte](../inscription.md#confirmation)**, le tableau de bord affiche la carte `Configurez votre compte`. Cliquez dessus.
+
+La configuration compte trois étapes : `Entreprise`, `Profil` et `Documents`. La carte reste affichée tant que la raison sociale n'est pas renseignée.
+
+## Remplir la première étape
+
+![Première étape de la configuration avec les trois étapes, les coordonnées, l'adresse et la devise](/img/v350-infos-entreprise-formulaire.webp)
+
+Les champs marqués d'un `*` sont obligatoires : `Raison sociale`, `Email`, `Ville` et `Devise`.
+
+1. Remplissez les `Coordonnées` (1).
+2. Indiquez l'adresse, la ville et le pays (2).
+3. Vérifiez la `Devise` (3), proposée d'après le pays.
+4. Ajoutez si besoin le `RCCM` et le `NIF` (4).
+5. Ajoutez votre logo.
+6. Cliquez sur `Suivant`.
+
+:::warning
+
+Vérifiez bien la devise. Elle ne peut plus être changée dès que l'espace contient des données.
+
+:::
 
 ## Logo de l'entreprise
-Vous pouvez importez votre Logo en cliquant sur le bouton `CHOISIR L'IMAGE` (1)!
-Une fois l'image importée, vous pouvez le **recadrer** et l'**ajuster** à l'aide du panneau situé à droite (2).
-![img alt](/img/wizard-entreprise-logo.webp)
 
-**Si vous n'avez pas votre logo sous la main ou que vous n'êtes pas satisfait(e) du résultat**, vous pouvez laisser l'image par défaut 
-en cliquant sur le bouton `IMAGE PAR DÉFAUT`.
-![img alt](/img/wizard-entreprise-logo-defaut.webp)
+1. Cliquez sur `Choisir l'image`. Le fichier doit être en JPG, JPEG ou PNG, et peser 1 Mo au plus.
+2. Recadrez l'image sous le bouton.
 
-:::note
+Pas de logo sous la main ? Gardez l'image proposée, ou revenez-y avec `Image par défaut`.
 
-Les informations fournises pourront être modifiées plus tard!
+## Modifier plus tard
 
-:::
+Ouvrez `Paramètres`, puis `Général` et `Informations sur l'entreprise`. Voir **[Paramètres](../../parametres.md)**.
 
-:::note
-
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
-
-:::
-
-Une fois que vous avez fini, cliquez sur le bouton `SUIVANT` situé en bas à doite, pour accéder au prochain panneau de configuration.
-![img alt](/img/wizard-entreprise-suivant.webp)
+Étape suivante : **[votre profil](./infos-utilisateur.md)**.

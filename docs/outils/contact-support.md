@@ -1,18 +1,16 @@
 ---
 sidebar_position: 5
+description: Écrivez au support technique de THEMERYS Pro depuis votre espace, avec les informations utiles pour obtenir une réponse adaptée.
 ---
 
 # Contacter le support
 
-Depuis votre espace **THEMERYS Pro**, vous avez la possibilité de contacter le support technique.
+Écrivez-nous depuis votre espace quand vous êtes bloqué.
 
-Pour ce faire, vous devez cliquer sur votre profile (1) dans la barre d'outils, située en haut des pages connectées, 
-puis cliquer sur `Support technique` (2).
+1. Cliquez sur votre nom, en haut à droite.
+2. Cliquez sur `Support technique`. Le formulaire de contact du site s'ouvre dans un nouvel onglet.
+3. Décrivez votre problème et envoyez le message.
 
-![img alt](/img/contact-support.webp)
+Pour nous aider à comprendre, précisez la page concernée, ce que vous faisiez et le message affiché à l'écran.
 
-Vous serrez en suite redirigé(e)s vers de site web officiel et plus précisément sur le formulaire de contact.
-
-![img alt](/img/contact-support-form.webp)
-
-Remplissez les informations et expliquez nous votre problème! Nous vous répondrons dans de brefs délais.
+Vous ne pouvez pas vous connecter ? Utilisez le lien `Contact`, en bas de la page de connexion, ou ouvrez **[le formulaire de contact](https://themeryspro.com/#contact)**.

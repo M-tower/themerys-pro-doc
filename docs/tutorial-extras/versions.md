@@ -3,6 +3,40 @@
 <!-- ![img alt](/img/illus-update.webp) -->
 <img src="../../img/illus-update.webp" alt="Historique des versions" width="400" style={{ borderRadius: '12px'}} />
 
+## Version 0.3.50-beta
+
+- **Mobile money**
+
+    Encaissez par Mobile money à la caisse et choisissez le compte. Chaque compte garde ses mouvements et sa ligne à la clôture.
+
+- **Documents à votre image**
+
+    Choisissez parmi dix modèles de factures et de proforma, et reprenez les couleurs de votre logo. Partagez ensuite le document par lien ou par code QR.
+
+- **Tableau de bord**
+
+    Retrouvez vos chiffres et ce qui reste à traiter dès l'ouverture. Cliquez sur « Personnaliser » pour déplacer ou masquer les cartes. En savoir plus sur le **[tableau de bord](../dashboard.md)**.
+
+- **Statistiques**
+
+    Comparez vos périodes et suivez vos créances selon leur retard, avec la balance âgée.
+
+- **Caisse**
+
+    Connectez un vendeur en scannant un code QR. La clôture détaille les ventes par banque et par compte Mobile money.
+
+- **Colonnes affichées**
+
+    Choisissez les colonnes visibles dans les tableaux des factures et des dépenses. En savoir plus sur les **[tableaux](../outils/tableaux.md)**.
+
+- **Pack Restauration**
+
+    Prenez les commandes à table, envoyez-les en cuisine et au bar, puis encaissez. Découvrez le **[Pack Restauration](../pack-restauration/presentation.md)**.
+
+- **Pack Flotte**
+
+    Suivez vos véhicules, leur entretien et vos conducteurs. Découvrez le **[Pack Flotte](../pack-flotte/vehicules-pieces.md)**.
+
 ## Version 0.2.4-beta
 
 - **Sélection multiple et actions groupées**

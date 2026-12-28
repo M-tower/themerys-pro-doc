@@ -1,51 +1,70 @@
 ---
 sidebar_position: 3
+description: Donnez à vos factures, proforma et bons les couleurs, le logo, la signature et les mentions de votre entreprise dans THEMERYS Pro.
 ---
 
 # Documents générés
 
-Le panneau nommé `DOCUMENTATION` vous permet de personnalisé l'apparence de vos documents que **THEMERYS Pro** pourra générer.
-Il est divisé en deux parties : la partie gauche (1) qui contient divers onglets pour les réglages et la partie droite(2) qui sert d'Aperçu!
+Donnez à vos factures, proforma et bons l'image de votre entreprise. C'est la troisième étape de la configuration.
 
-Comme document généré, on peut avoir par exemple : les factures, les devis, les bons de sortie de stock, ...
+Vous retrouvez les mêmes réglages à tout moment dans `Paramètres`, onglet `Facturation`.
 
-![img alt](/img/wizard-documentation.webp)
+![Réglages des documents à gauche, aperçu à droite avec le bouton Tester l'impression](/img/v350-documents-generes-reglages.webp)
+
+- À gauche, les réglages (1) se déplient l'un après l'autre.
+- À droite, l'aperçu (2) montre le résultat.
+- `Tester l'impression` (3) imprime cet aperçu.
+
+## Modèle
+
+Cliquez sur `Changer` et choisissez un modèle. Il s'applique aux nouvelles factures et aux nouveaux proforma. Les autres documents gardent le modèle `Mark 1`.
 
 ## Couleur principale
-Dans l'onglet du même nom, attibuez la couleur qui définie le plus votre entreprise à vos documents.
 
-Pour ce faire, cliquez dans le champs (1) pour choisir une couleur et valider (2) ou entrez directement le code hexadécimal de votre couleur principale.
-![img alt](/img/wizard-documentation-couleur.webp)
+Cliquez dans le champ pour choisir une couleur. Si vous avez importé un logo, ses couleurs sont proposées en dessous. La mention `Contraste insuffisant` signale une couleur difficile à lire.
+
+## Typographie
+
+Choisissez la `Police`, puis la taille et le style de chaque élément. `Réinitialiser` rétablit les valeurs de départ.
+
+## Wording
+
+Changez les textes imprimés sur vos documents : titres, en-tête, colonnes et totaux. Par exemple, remplacez `FACTURE PROFORMA` par « DEVIS ».
 
 ## Entête de page
-Dans cet onglet, plusieurs choix s'offrent à vous : 
-- `UTILISER LE LOGO` (choix par défaut) : **THEMERYS Pro** utilise le logo que vous avez défini dans **[le panneau](./infos-entreprise)** `VOTRE ENTREPRISE` 
-et le place au milieu de l'entête de votre document.
-- `IMPORTER VOTRE ENTÊTE` : Si vous disposez déjà d'une entête de page que vous utilisez régulièrement, vous pouvez l'importer en cliquant sur le bouton `CHOISIR L'IMAGE`.
-    - Pour un meilleur rendu, le format autorisé est le **PNG** et les dimensions recommandées sont **1288px * 170px**.
-- `LAISSEZ VIDE` : Vous pouvez également choisir le minimalisme, en laissant vos entêtes de page vierges dans **THEMERYS Pro**.
 
-![img alt](/img/wizard-documentation-entete.webp)
+Choisissez une option :
+
+- `Utiliser le logo` : le logo de votre entreprise ;
+- `Importer une image` : votre propre en-tête, au format 1288 × 120 px ;
+- `Laisser vide` : aucun en-tête ;
+- `Design` : un en-tête prêt à l'emploi, à choisir avec `Changer`.
+
+Au même endroit, vous pouvez masquer le nom ou l'adresse de l'entreprise.
 
 ## Signature
-Si vous le souhaitez, pour gagnez du temps, vous pouvez précharger votre signature et cachet (déjà scannée) pour qu'elles soient directement affichées sur les
-documents générés ou laissez vide.
 
-![img alt](/img/wizard-documentation-signature.webp)
+Choisissez `Importer une image` pour imprimer votre signature ou votre cachet scanné, au format 480 × 250 px, ou `Laisser vide`.
+
+## Infos bancaires et conditions
+
+- `Infos bancaires` : remplissez les champs utiles, comme l'`IBAN`. Seuls les champs remplis sont imprimés.
+- `Conditions` : saisissez vos conditions générales, 600 caractères au plus.
+
+Activez `Afficher sur les documents` dans chaque partie. Ces textes figurent sur les nouvelles factures et les nouveaux proforma.
 
 ## Pied de page
-Tout comme dans l'onglet **[Entête de page](#entête-de-page)** vous pouvez: 
-- `IMPORTER VOTRE FOOTER` : Si vous disposez déjà d'un pied de page, vous pouvez l'importer en cliquant sur le bouton `CHOISIR L'IMAGE`.
-    - Pour un meilleur rendu, le format autorisé est le **PNG**.
-- ou `LAISSEZ VIDE` tout simplement.
 
-![img alt](/img/wizard-documentation-footer.webp)
+Importez une image au format 1288 × 100 px, choisissez un `Design` ou laissez vide. Ce réglage n'est pas disponible avec la formule Gratuit.
 
-:::note
+:::tip
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+Les images importées sont en PNG ou JPG, 10 Mo au plus. Vous les recadrez après le choix du fichier.
 
 :::
 
-Une fois que vous avez fini, cliquez toujours sur le bouton `SUIVANT` situé en bas à doite, pour avancer.
-![img alt](/img/wizard-documentation-suivantpng.webp)
+## Terminer
+
+Cliquez sur `Démarrer`. Vos réglages sont enregistrés et le tableau de bord s'ouvre.
+
+Avant votre première facture, choisissez aussi votre **[numérotation](../../outils/sequencage.md)**.

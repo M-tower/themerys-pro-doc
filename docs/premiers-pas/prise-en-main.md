@@ -1,39 +1,56 @@
 ---
 sidebar_position: 3
+description: Suivez les premières étapes, relancez la visite guidée et trouvez l'aide de chaque page dans THEMERYS Pro.
 ---
 
 # Prise en main
-Pour vous aider à vous familiariser avec **THEMERYS Pro**, des outils d'aide sont présents un peu partout dans l'interface de l'application.
-On peut en distinguer quelques uns :
+
+Trouvez de l'aide sans quitter votre travail : visite guidée, premières étapes, astuces et documentation de la page.
 
 ## Visite guidée
-Dès votre arrivée sur le tableau de bord 
-pour la première fois, une visite guidée se déclenche automatiquement !
 
-Prenez le temps de lire les indications et n'hésitez pas à revernir en arrière s'il le faut!
+La visite guidée se lance d'elle-même à votre première venue sur le tableau de bord. Elle montre les boutons utiles un par un. Avancez avec `Suiv.`, revenez avec `Prec.`.
 
-![img alt](/img/dashboard-visite-guidee.webp)
+D'autres pages ont leur propre visite, comme les factures, les dépenses ou les paramètres.
 
 ### À volonté
-Toujours dans le but de vous accompagner dans l'appréhension de ce nouvel outil, la visite guidée est présente sur la plus part des pages 
-et peut être déclenchée à tout moment, via un bouton situé dans le panneau d'aide latéral.
 
-![img alt](/img/dashboard-visite-guidee-sidebar.webp)
+Pour relancer la visite d'une page :
+
+![Panneau d'aide ouvert avec les astuces, la documentation et le bouton Visite guidée](/img/v350-prise-en-main-panneau-aide.webp)
+
+1. Cliquez sur le bouton rond `?` (1), en bas de l'écran.
+2. Cliquez sur `Visite guidée` (2).
+
+## Panneau d'aide de la page
+
+Le même panneau, `Besoin d'aide ?`, propose aussi :
+
+- `Nos Astuces` (3) : des conseils pour gagner du temps ;
+- `Documentation` (4) : la page de cette documentation qui correspond à votre écran ;
+- `Tutoriels vidéo` : des vidéos courtes, quand il en existe pour la page.
+
+`Nos Astuces` et `Documentation` ne sont pas proposés partout.
 
 ## Panneau d'aide à la prise en main
-Sur la page d'accueil, pendant vos premières utilisations, vous trouverez un panneau de bienvenue vous proposant de créer votre premier 
-proforma, facture, dépense, etc.
 
-Ce panneau disparait dès que tous les objectifs on été atteints!
+Au début, la carte `Prise en main` du **[tableau de bord](../dashboard.md)** liste vos premières étapes : paramétrer votre compte, créer un premier proforma, une première facture, une première dépense.
 
-![img alt](/img/dashboard-bienvenue.webp)
+Chaque étape terminée est cochée. Une fois toutes les étapes faites, la carte est rangée dans les cartes masquées.
 
-## Les infosbulles
-Il s'agit des petites bulles de couleur sombre en général, contenant un point d'intérogation et sur le quel il faut cliquer pour afficher 
-des informations spécifiques.
+Pour être guidé vers la bonne page :
 
-Vous les trouverez un peu partout car ils contiennent des explications liées aux éléments auxquels ils sont rattachés.
+1. Sur le tableau de bord, cliquez sur `Plus de chiffres`.
+2. Dans le panneau de bienvenue, cliquez sur `Démarrer` à côté de l'étape.
 
-![img alt](/img/dashboard-infobulle.webp)
+`Masquer les panneaux de bienvenue` retire ce panneau. Vous pouvez le réafficher au même endroit.
 
-Au fil des versions, nous travaillerons d'avantage à vous apporter plus de confort dans l'utilisation de **THEMERYS Pro**.
+:::info
+
+La carte et les étapes sont visibles par l'administrateur et par les collaborateurs qui ont l'option `Vue sur les statistiques`.
+
+:::
+
+## Les infobulles
+
+Une petite pastille sombre avec un point d'interrogation accompagne certains titres. Cliquez dessus pour lire l'explication.

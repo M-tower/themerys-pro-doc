@@ -1,95 +1,103 @@
 ---
 sidebar_position: 3
+description: Lisez vos chiffres du jour, repérez ce qui attend une action et organisez les cartes du tableau de bord de THEMERYS Pro.
 ---
 
 # Tableau de bord
 
-C'est la page sur laquelle vous atterrissez à chaque connexion. 
+Voyez en un coup d'œil vos chiffres et ce qui attend une action. C'est la page qui s'ouvre à chaque connexion.
 
-Comme son nom l'indique, il rassemble toutes les données pertinentes (si vous avez les accès nécessaires) en temps réel de votre espace **THEMERYS Pro**.
-Il est composé de plusieurs parties :
+Pour y revenir, cliquez sur `Tableau de bord` dans le menu de gauche.
 
-## Les panneaux d'aide
+## Structure de la page
 
-Comme nous l'avons évoqué dans la rubrique **[Prise en main](./premiers-pas/prise-en-main#panneau-daide-à-la-prise-en-main)**, les panneaux d'aide et 
-d'astuces resteront visibles tant que vous n'aurez pas créé chaque élément de la check liste.
+![Tableau de bord avec les cartes de L'essentiel, le bouton Personnaliser et le bouton Afficher les statistiques](/img/v350-dashboard-essentiel.webp)
 
-:::warning
+- `Personnaliser` (1) change l'ordre, la largeur et le choix des cartes.
+- `Chiffre d'affaires du mois` (2) donne le total TTC depuis le 1er du mois, puis les montants facturés, encaissés et dépensés aujourd'hui.
+- `À traiter` (3) liste ce qui attend une action de votre part.
+- `Afficher les statistiques` (4) ouvre la page `Statistiques`.
+- `Plus de chiffres` (5) déplie les chiffres détaillés, les courbes et les classements.
 
-Si vous n'êtes pas un **administrateur** ou que vous avez des accès de type **standard** sans l'option `vue sur les stats` activée, 
-vous ne verrez que cette partie du tableau de bord!
+## Les cartes de « L'essentiel »
 
-:::
+| Carte | Ce qu'elle montre |
+| --- | --- |
+| `Chiffre d'affaires du mois` | Le total TTC du mois et l'activité du jour |
+| `Trésorerie disponible` | Les soldes de vos caisses, de vos banques et de vos comptes Mobile money |
+| `À traiter` | Les alertes et les livraisons à préparer |
+| `À encaisser` | Le reste à payer de vos factures non soldées et la part déjà encaissée |
+| `Véhicules et maintenance` | La disponibilité du parc et les prochains entretiens, avec le **[Pack Flotte](./pack-flotte/maintenance.md)** |
+| `Dépenses du mois` | Le total des dépenses depuis le 1er du mois |
+| `Projets en cours` | Les projets ouverts, les prestations à facturer et la marge, si le module Projets est actif |
+| `Prise en main` | Les premières étapes à terminer |
 
-![img alt](/img/dashboard-benvenue-astuces.webp)
-
-## Les chiffres
-Outre les panneaux d'aide, la première partie de tableau de bord rassembles des chiffres liés à vos activités commerciales enregistré dans **THEMERYS Pro**.
-Ainsi vous trouverez la **barre de filtre** (1) par période vous permettant d'afficher les chiffres pour **toutes les périodes**, **l'année en cours**, 
-ou une période que vous aurez définie vous même.
-Si vous voulez en savoir plus sur le fonctionnement de la `barre de filtre` de **THEMERYS Pro**, veuillez consulter
-la **[documentation de la barre de filtre](./outils/barre-de-filtre)**.
-
-Juste en dessous, vous pouvez apercevoir : 
-- le nombre total de clients de votre base de données (2),
-- le nombre total de partenaires (Fournisseurs, Consultants et Sous-traitants) (3),
-- le total de vos dépenses concédées (4),
-- le Chiffre d'affaire que vous avez réalisé. (5)
-
-Ensuite vous avez, à gauche, une représentation visuelle du rapport entre le total du montant **Dû** (ce qu'il vous reste à payer par rapport à vos dépenses) 
-et le **total des dépenses concédées** (6).
-
-Et à droite, le rapport entre le total des **restes à payer** et le **total des factures** (7).
-
-![img alt](/img/dashboard-chiffres.webp)
-
-## Les chiffres liés aux projets
+`Dépenses du mois` et `Projets en cours` sont masquées au départ. Affichez-les avec `Personnaliser`.
 
 :::info
 
-Cette partie vous concerne si vous utilisez le module `Projet` de **THEMERYS Pro**!
+Les cartes dépendent de vos droits et des modules actifs. Les cartes avec des montants sont visibles par l'administrateur et par les collaborateurs qui ont l'option `Vue sur les statistiques`. Voir **[Paramètres](./parametres.md)**.
 
 :::
 
-Situés dans un onglet rétractable sur lequel vous devez cliquez pour afficher, ils vous donnent des indications précieuses sur l'état et la valeur de vos projets. 
-Ainsi vous aurez une organisation similaire à la partie du dessus avec en premier :
-- le nombre total de clients associés aux projets (1),
-- le total de projets non facturés (2),
-- le total de vos dépenses concédées directement liées aux projets (3),
-- le chiffre d'affaire ne concernant que les projets (4).
+## Traiter les alertes
 
-En suite vous avez les panneaux de rapports liés : 
-- aux dépenses et factures, (5)
-- à l'exécution des projets. (6)
+Dans la carte `À traiter`, cliquez sur une ligne pour ouvrir l'écran concerné. Vous pouvez y trouver, selon vos droits :
 
-![img alt](/img/dashboard-chiffres-projets.webp)
+- `Stock bas`, `Lots périmés` et `Ordres en attente` ;
+- `Livraisons en attente` ;
+- `Chèques à déposer` ;
+- `Cycles dus` et `Permis de conduire`, avec le Pack Flotte ;
+- `Paramétrage incomplet`, pour l'administrateur.
 
-En bas de cet onglet, vous trouverez des tableaux de classement des Clients et des projets !
+Les lignes en rouge sont en tête : elles signalent un retard ou une expiration. Quand tout est à jour, la carte affiche `Rien à traiter pour le moment`.
 
-![img alt](/img/dashboard-classement-projets.webp)
+## Personnaliser les cartes
 
-## Les courbes de performances
+![Cartes du tableau de bord en mode personnalisation, avec leurs boutons et la zone des cartes masquées](/img/v350-dashboard-personnaliser.webp)
 
-Dans cette partie du tableau de bord, vous trouverez des courbes comparatives de l'année en cours par rapport à l'année précédente :
-- des **nouveaux clients** acquis, (1)
-- du **chiffre d'affaire réalisé**. (2)
+1. Cliquez sur `Personnaliser`.
+2. Faites glisser une carte avec `Déplacer` (1), ou utilisez les flèches (2).
+3. Changez sa largeur avec le bouton à double flèche (3).
+4. Masquez-la avec l'œil barré (4).
+5. Pour la remettre, cliquez dessus dans `Cartes masquées` (5), sous les autres cartes.
+6. Cliquez sur `Terminé`.
 
-![img alt](/img/dashboard-courbe-performance.webp)
+Dans ce mode, `Décor` change aussi l'image d'accueil : `Hiver`, `Montagnes`, `Ville`, `Savane` ou `Aucun`.
 
-## Les tableaux de classement
-Retrouvez dans cette section, vous trouverez des classements basés sur des totaux :
-- des clients en fonction des CA, (1)
-- des factures en fonction des Totaux, (2)
-- des fournisseurs en fonction des Totaux des dépenses enregistrées, (3)
-- des dépenses en fonction des totaux. (4)
+`Réinitialiser` rétablit la disposition de départ.
 
-![img alt](/img/dashboard-classement.webp)
+:::note
 
-:::tip
-
-1. Dans les tableaux de classement, cliquez sur les icones d'ouverture ![img alt](/img/dashboard-icon-open.webp) pour accéder à l'entité évoquée sur la ligne.
-2. Toujours dans les tableaux de classement, vous pouvez afficher les données de l'année courante ou de toutes les périodes grâce à des boutons prévus à cet effet, 
-situés en haut des tableaux.
+Ces réglages vous sont propres. Ils ne changent rien pour vos collaborateurs.
 
 :::
-  
+
+## Plus de chiffres
+
+Cliquez sur `Plus de chiffres`, sous les cartes. Vous y trouvez :
+
+- votre chiffre d'affaires, vos soldes en caisse et en banque, et la part de créances ;
+- `Ventes & Dépenses` : l'activité du jour, avec un menu pour voir la semaine, le mois ou l'année ;
+- `Stocks` : les arrivages, les sorties du jour et les livraisons en attente ;
+- `Vue d'ensemble` : clients, partenaires, dépenses et chiffre d'affaires sur la période de votre choix, avec la **[barre de filtre](./outils/barre-de-filtre.md)** ;
+- `les stats de vos projets`, à déplier, si vous utilisez les projets ;
+- deux courbes : les nouveaux clients et le chiffre d'affaires, comparés à l'année passée ;
+- les Top 5 : clients, factures, fournisseurs et dépenses concédées.
+
+![Courbes de l'année et tableaux Top 5 dans la zone Plus de chiffres](/img/v350-dashboard-plus-de-chiffres.webp)
+
+Dans un Top 5, choisissez `Cette année` ou `Toutes périodes`. L'icône au bout d'une ligne ouvre la fiche ou le document dans un nouvel onglet.
+
+## Consulter les statistiques
+
+Pour analyser une période, cliquez sur `Afficher les statistiques`.
+
+![Page Statistiques avec le choix de la période, la comparaison, le niveau d'affichage et les trois mesures](/img/v350-dashboard-statistiques.webp)
+
+1. Choisissez la période (1) : `Aujourd'hui`, `7 jours`, `30 jours`, `Trimestre` ou `12 mois`.
+2. Activez `Comparer` (2) pour voir l'écart avec la période précédente.
+3. Choisissez le niveau d'affichage (3) : `Épurée`, `Standard` ou `Complète`.
+4. Cliquez sur une mesure (4) pour afficher sa courbe : chiffre d'affaires, encaissements ou dépenses.
+
+Plus bas, les chiffres sont rangés par thème : `Ventes`, `Trésorerie` et `Clients`. L'affichage `Complète` ajoute par exemple les échéances et les meilleurs clients.

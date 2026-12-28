@@ -1,69 +1,62 @@
 ---
 sidebar_position: 2
+description: Suivez un projet client sur une seule page dans THEMERYS Pro, avec ses finances, ses factures, ses prestations, ses dépenses et son lieu.
 ---
 
 # Fiche du projet
-**THEMERYS Pro**, vous donne la possibilité d'avoir une vue globale sur chaque projet client. De la facturation jusqu'aux dépenses, en passant par la planification des prestations et la gestion de fichier, les fiches de projet ont été pensées pour vous donner toutes les informations dont vous avez besoin pour une gestion éfficace.
+
+Retrouvez sur une seule page tout ce qui concerne un projet : informations, finances, factures, prestations et dépenses.
 
 ## Accéder à la fiche
-Pour accéder à la fiche d'un projet, il faudrait d'abord le retrouver dans la **[liste des projets](./liste-projets#accéder-à-la-liste)**.
-Puis utiliser le bouton d'action à l'extrémité de la ligne et choisir l'option `Consulter la fiche`.
 
-![img alt](/img/fiche-projet-goto.webp)
+Dans la **[liste des projets](./liste-projets.md#accéder-à-la-liste)**, ouvrez le menu de la ligne et cliquez sur `Consulter la fiche`.
 
-## Présentation
-Les fiches sont constituées de 3 parties :
+## Structure de la fiche
 
-### Le bloc d'information
-Il résume les informations liées au projet. Comme par exemple : La raison sociale du client/prospect, le code du projet, date de début, ...
+![Fiche d'un projet avec ses informations, les boutons Editer et Boucler, les finances et les onglets](/img/v350-fiche-projet-structure.webp)
 
-![img alt](/img/fiche-projet-bloc-info.webp)
+- Le bloc `Détails` (1) rappelle l'état, le client, le code, la saison et les dates du projet.
+- `Editer` (2) modifie le projet. Le bouton rouge voisin le supprime.
+- L'interrupteur `Boucler le projet` (3) le verrouille ou le rouvre. Voir **[Boucler un projet](./liste-projets.md#boucler-un-projet)**.
+- Le bloc `Finances` (4) fait le bilan du projet.
+- Les onglets (5) donnent le détail.
 
-### Quelques stats sur les finances
-Vous y trouverez des barres de chargement illustrant :
-- le total des `Restes à payer` par rapport au `Total facturé` (1),
-- le `Reste` (après vos paiements aux éventuels Fournisseurs/Consultants/Sous-traitants) sur le `Total encaissé` (les paiements du client) (2),
-- le total des montants `dûs` par rapport aux `Total des dépenses concédés` (3),
-- la `Marge` calculée par rapport au `Total facturé` (4),
-- la `Marge prévisionnelle` en fonction du pourcentage que vous avez défini par rapport au `Total facturé` (5),
-- les `Prestations terminées` par rapport à `Toutes les prestations facturées` (6)
+## Lire les finances
 
-![img alt](/img/fiche-projet-bloc-finances.webp)
+- `Reste à payer` : ce que le client vous doit encore, sur le `Total facturé`.
+- `Reste` : ce qui reste du `Total encaissé` après vos paiements aux fournisseurs.
+- `Dû` : ce que vous devez encore, sur le `Total dépenses concédées`.
+- `Marge` : le total facturé moins les dépenses.
+- `Marge prévisionnelle` : la marge visée, selon le taux saisi dans le projet.
+- `Prestations terminées` : l'avancement du travail.
 
-### Le bloc des activités
-Vous y trouverez 5 onglets principaux: 
+:::note
 
-1. `FACTURATION` : liste de toutes les factures et proforma (devis) liés au projet,
-2. `PRESTATIONS` : liste de toutes les **prestations facturées** avec la possibilité de les planifier et de les marquer comme `Terminée` ou `Non terminée`,
-3. `DÉPENSES` : liste de toutes les dépenses liées au projet,
-4. `LOCALISATION` : carte interactive avec la localisation du site (lieu d'intervention) (si les coordonnées ont été renseignées parmi les informations du projet)
-5. `DOCUMENTS` : fichiers importés `entrants` (ex. documents administratifs, documents fournis par le client, ...) et `sortants` (ex. Rapport de fin de projet, livrables, ...)
-
-![img alt](/img/fiche-projet-bloc-activite.webp)
-
-## Actions possibles
-Vous pouvez effectuer pas mal d'actions depuis la fiche d'un projet.
-
-### Modifier le projet
-Grâce au bouton `EDITER` (1) présent dans le **[bloc d'information](#le-bloc-dinformation)** vous pouvez rapidement modifier les informations du projet.
-Notez également qu'il vous est possible de supprimer le projet grace au bouton (2) de couleur rouge situé juste à côté.
-
-### Boucler le projet
-Une fois que toutes les factures liées ont été soldée et les dépenses réglées, vous pouvez `boucler de projet` grâce au bouton (3) prévu à cet effet!
-
-![img alt](/img/fiche-projet-editer.webp)
-
-:::warning
-
-**Un projet bouclé** a sa facturation et ses dépenses **gelées**! c'est à dire qu'aucune opération (modification, suppression ou action sur les paiements) ne sera possible tant qu'il ne sera pas **débouclé**.
+Les factures annulées ne comptent pas dans ces montants.
 
 :::
 
-### Factures et proforma
-Vous pouvez cliquer sur les lignes dans les tableaux de factures ou de proforma pour les **afficher** et les **télécharger**.
+## Consulter les factures et les proforma
 
-### Dépenses
-1. Vous pouvez **afficher et télécharger les factures fournisseur/consultant/sous-traitant** qui sont importées et rattachées aux dépenses en cliquant simplement sur les lignes du tableau ou dans les options situées à l'extrémité de ces lignes.
+L'onglet `Facturation` contient deux listes : `Factures` et `Proforma`. Cliquez sur une ligne pour afficher le document.
 
-2. **Retrouver une dépense dans la liste principale des dépenses** pour plus d'options (modification, paiements, ...) toujours dans les options situées à l'extrémité des lignes.
+## Suivre les prestations
 
+L'onglet `Prestations` reprend les prestations des factures du projet.
+
+![Onglet Prestations avec les dates, l'état et le menu d'une prestation](/img/v350-fiche-projet-prestations.webp)
+
+- Les dates de début et de fin (1) situent le travail.
+- L'état (2) montre son avancement.
+- Dans le menu (3), `Planifier` fixe les dates. `Marquer comme terminée` indique que le travail est fait. Une erreur ? Cliquez sur `Marquer comme non terminée`.
+
+## Consulter les dépenses
+
+L'onglet `Vos dépenses` liste les dépenses du projet. Dans le menu d'une ligne :
+
+- `Afficher la facture` ouvre la facture jointe, s'il y en a une.
+- `Retrouver dans la liste des dépenses` ouvre la page **[Dépenses](../../depenses.md)**, où vous pouvez la modifier ou la régler.
+
+## Voir le lieu
+
+L'onglet `Localisation` place le projet sur une carte, d'après la latitude et la longitude saisies dans le projet.

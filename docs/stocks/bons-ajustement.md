@@ -1,103 +1,60 @@
 ---
 sidebar_position: 9
+description: Corrigez vos quantités en stock après un comptage, une casse ou une erreur, et gardez le motif de chaque correction dans THEMERYS Pro.
 ---
 
 # Bons d'ajustement
-Parfois des quelques ajustements sont nécessaires pour régulariser les stockages dans **THEMERYS Pro** par rapport aux stockages réels.
+
+Mettez les quantités de **THEMERYS Pro** en accord avec ce que vous avez réellement en stock.
 
 ## Accéder à la liste
-Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Ajustements`.
 
-![img alt](/img/bons-ajustement-goto.webp)
+Dans le menu de gauche, cliquez sur `Stocks`, puis sur `Ajustements`.
 
-## Présentation
-### Affichage par période
-Dans **THEMERYS Pro** vous avez la possibilité sur certaines pages d'y afficher les données par période. Cela se fait grâce à la barre de filtre (1) 
-présentes au dessus de l'espace réservée au tableau.
-Si vous voulez en savoir plus sur le fonctionnement de la `barre de filtre` de **THEMERYS Pro**, veuillez consulter
-la **[documentation de la barre de filtre](../outils/barre-de-filtre)**.
+La barre de filtre choisit la période. Voir **[La barre de filtre](../outils/barre-de-filtre.md)**. Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](../outils/tableaux.md)** dédiée.
 
-### Les tableaux de données
-Juste en dessous se trouve le tableau (2) de liste.
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../outils/tableaux)** dédiée.
-![img alt](/img/bons-ajustement-structure.webp)
+## Créer un bon
 
-## Créer un nouveau bon
-Pour ajouter un nouveau bon d'ajustement à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
+Cliquez sur `+ Créer`.
 
-![img alt](/img/bons-reception-creation.webp)
+![Formulaire d'un bon d'ajustement avec les motifs proposés, le bouton Article, la quantité comptée, les lots et la différence](/img/v350-bons-ajustement-creation.webp)
 
-Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est composé de plusieurs éléments :
-- **[Contexte](#contexte)** (1)
-- **[Détails de l'opération](#détails-de-lopération)** (2)
-- **[Les détails de la composition du bon](#composition)** (3)
+1. Vérifiez la date et décrivez l'opération. Vous pouvez cliquer sur un motif proposé (1) : `Inventaire physique`, `Avarie ou casse` ou `Correction`.
+2. Cliquez sur `Article` (2), choisissez le nombre de lignes et validez.
+3. Choisissez l'article et saisissez la `Qté actuelle en stock` (3) : la quantité que vous avez comptée, pas la différence.
+4. Si l'article a plusieurs lots, cliquez sur leur nombre (4) et indiquez la quantité comptée dans chacun.
+5. Vérifiez la différence (5), puis cliquez sur `Enregistrer`.
 
-![img alt](/img/bons-ajustement-creation-form.webp)
+:::tip
 
-### **Contexte**
-Dans cette partie, vous pouvez définir :
-- la date d'émission du bon (1);
-- Le motif de l'ajustement (2).
-
-![img alt](/img/bons-ajustement-creation-form-source.webp)
-
-### **Détails de l'opération**
-Cette partie offre simplement une description de l'opération.
-
-### **Composition**
-Dans cette partie du formulaire, vous pouvez `Ajouter` (1), déplacer (2) ou supprimer (3) des lignes de mouvements d'ajustement.
-
-Chaque ligne est composée de plusieurs cellules :
-- Le `Stockage` (4) concerné,
-- Le `Stock initial` (5) : quantité avant la déclaration,
-- Le `Stock final` (6) : quantité actuelle que vous devez définir,
-- La `Différence` (7) : entre la qunatité initiale et la quantité finale,
-- L' `Unité` (8).
-
-Après avoir rempli les champs, cliquez sur le bouton `ENREGISTRER` situé en bas du formulaire.
-
-:::note
-
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+Vous partez d'un article précis ? Dans **[Inventaires](./inventaires.md#etat-des-stocks)**, ouvrez le menu de l'article et choisissez `Ajuster le stock final`. Le bon s'ouvre avec l'article déjà choisi.
 
 :::
 
-![img alt](/img/bons-ajustement-creation-form-composition.webp)
+## Quand utiliser un ajustement ?
 
-Félicitation 🎊, vous avez créé votre bon d'ajustement dans  **THEMERYS Pro**!
+- Après un comptage de votre stock.
+- Pour une perte ou une casse. Voir **[Avaries et casse](./bons-avarie.md)**.
+- Pour corriger un écart trouvé avec **[Vérifier le stock](./inventaires.md#vérifier-le-stock)**.
 
-## Modifier un bon
-Si vous souhaitez modifier les informations d'un bon d'ajustement, il vous faudra :
-1. **Le trouver dans la liste** 
+Pour une livraison ou un achat, utilisez plutôt un **[bon de sortie](./bons-sortie.md)** ou un **[bon de réception](./bons-reception.md)**.
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (de préférence, le **numéro du bon**, la **désignation des articles**, ...).*
+## Consulter un bon
 
-2. **Formulaire d'édition** 
+Cliquez sur la ligne pour afficher et imprimer le bon. `Retrouver dans le journal`, dans son menu, affiche ses mouvements.
 
-Vous devez utiliser le bouton d'action situé à l'extrémité droite de la ligne (2), puis cliquez sur l'option `Modifier` (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
+## Corriger ou annuler un bon
 
-3. **Validation**
+Un bon enregistré ne se modifie pas et ne se supprime pas. En cas d'erreur, annulez-le puis créez-en un autre.
 
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
+1. Dans le menu du bon, cliquez sur `Annuler`. Seuls un administrateur ou un responsable voient cette option.
+2. Indiquez le motif de l'annulation.
+3. Confirmez.
 
-## Autres actions
-Sur la page des bons, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- afficher le bon (cela peut se faire également en cliquant sur la ligne (4) du bon souhaité),
-- supprimer le bon d'ajustement
+:::warning
 
-Vous pouvez retrouvez ces options dans les boutons d'action (2) à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/bons-ajustement-modifier.webp)
-
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../outils/contact-support)**!
+L'annulation est **irréversible**. La correction est retirée du stock : ce qui avait été ajouté est enlevé, ce qui avait été enlevé revient. Elle est refusée si des articles ajoutés par ce bon ont déjà été utilisés.
 
 :::
+
+Pour annuler plusieurs bons à la fois, ouvrez `Options`, puis `Actions groupées`.

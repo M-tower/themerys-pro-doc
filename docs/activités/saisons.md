@@ -1,77 +1,49 @@
 ---
 sidebar_position: 2
+description: Regroupez vos projets clients par saison, consultez leur total et fermez une saison terminée dans THEMERYS Pro.
 ---
 
 # Saisons
-Dans **THEMERYS Pro**, il est possible de regrouper les projets client par saison.
 
-Dès la création de votre espace, une saison par défaut est automatiquement créée. Elle est sobrement nommée `Par défaut` (Vous pourrez la renommer à votre guise).
+Regroupez vos projets par période ou par campagne pour en suivre le nombre et le montant total.
+
+Un projet appartient à une seule saison à la fois.
 
 ## Accéder à la page
-Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Activités` (1) puis sur `Saisons` (2).
 
-![img alt](/img/saisons-goto.webp)
+Dans le menu de gauche, cliquez sur `Activités`, puis sur `Saisons`.
 
-## Présentation
-La page des saisons est composée principalement du tableau de liste (1).
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../outils/tableaux)** dédiée.
+Le menu `Activités` dépend du module des projets. Voir **[Liste des projets](./projets/liste-projets.md)**.
 
-## Créer une nouvelle saison
-Pour ajouter une nouvelle saison à la liste, veuillez cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
+![Page des saisons avec le bouton Créer, la liste et le menu d'une saison](/img/v350-saisons-liste.webp)
 
-![img alt](/img/saisons-creation.webp)
+- `+ Créer` (1) ajoute une saison.
+- La liste (2) donne les dates, le nombre de projets et le coût total de chaque saison. Cliquez sur une ligne pour voir ses projets.
+- La flèche (3) ouvre les actions de la saison.
 
-Une fois sur le formulaire, vous devez définir le `nom` et la `date de début` de la saison.
+Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](../outils/tableaux.md)** dédiée.
 
-Après avoir rempli les informations souhaitées cliquez sur le bouton `ENREGISTRER`.
+## Créer une saison
+
+1. Cliquez sur `+ Créer`.
+2. Saisissez le nom et la date de début.
+3. Cliquez sur `Enregistrer`.
+
+## Ajouter un projet
+
+Dans le menu de la saison, cliquez sur `Ajouter un nouveau projet`. Le formulaire s'ouvre avec la saison déjà choisie.
+
+## Fermer ou rouvrir une saison
+
+- `Fermer la saison` la marque comme terminée. Vous ne pouvez plus y ajouter de projets.
+- `Rouvrir la saison` la rend de nouveau disponible.
+
+## Modifier ou supprimer une saison
+
+Dans le menu de la ligne, cliquez sur `Modifier` ou sur `Supprimer`.
 
 :::note
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
-
-:::
-
-![img alt](/img/saisons-creation-form.webp)
-
-Félicitation 🎊, vous avez créé une saison dans **THEMERYS Pro**!
-
-### Modifier une saison
-Si vous souhaitez modifier les informations d'une saison, il vous faudra :
-1. **La trouver dans la liste** 
-
-Si vous ne la voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (le **Nom** de préférence).
-
-2. **Formulaire d'édition** 
-
-Utilisez ensuite le bouton d'action (2) situé à l'extrémité droite de la ligne puis cliquez sur `Modifier` (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
-
-![img alt](/img/saisons-modifier.webp)
-
-3. **Validation**
-
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
-
-### Autres actions
-Vous avez la possibilité d'effectuer un certain nombre d'actions sur les lignes du tableau, comme par exemple : 
-- `fermer la saison` : il ne sera plus possible de la choisir pour des projets et elle sera marquée comme `TERMINÉE`;
-- `rouvrir la saison` si fermée (terminée);
-- y `ajouter un nouveau projet`;
-- `consulter` la liste des projets qui le composent (cet action se déclenche également quand on clique sur la ligne de la saison dans le tableau);
-- supprimer le saison.
-
-Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/saisons-action-bouton.webp)
-
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../outils/contact-support)**!
+Une saison qui contient des projets ne peut pas être supprimée. La saison créée avec votre espace ne peut être ni fermée, ni supprimée, mais vous pouvez la renommer.
 
 :::

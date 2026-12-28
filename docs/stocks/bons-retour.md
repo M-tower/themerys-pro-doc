@@ -1,126 +1,67 @@
 ---
 sidebar_position: 5
+description: Enregistrez le retour des articles loués, en une ou plusieurs fois, et remettez-les en stock avec les bons de retour de THEMERYS Pro.
 ---
 
-# Bons de retour en stock
-Il s'agit des documents attestant les articles retournés par vos clients ou retournés après utilisation dans le cadre d'un projet.
+# Retours de location
 
-## Accéder à la liste
-Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Retours En Stock`.
-
-![img alt](/img/bons-retour-goto.webp)
-
-## Présentation
-### Affichage par période
-Dans **THEMERYS Pro** vous avez la possibilité sur certaines pages d'y afficher les données par période. Cela se fait grâce à la barre de filtre (1) 
-présentes au dessus de l'espace réservée au tableau.
-Si vous voulez en savoir plus sur le fonctionnement de la `barre de filtre` de **THEMERYS Pro**, veuillez consulter
-la **[documentation de la barre de filtre](../outils/barre-de-filtre)**.
-
-### Les tableaux de données
-Juste en dessous se trouve le tableau (2) de liste.
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../outils/tableaux)** dédiée.
-![img alt](/img/bons-retour-structure.webp)
-
-## Créer un nouveau bon
-Pour ajouter un nouveau bon de retour à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
-
-![img alt](/img/bons-reception-creation.webp)
-
-Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est composé de plusieurs éléments :
-- **[Source](#source)** (1)
-- **[Détails de la source](#détails-de-la-source)** (2)
-- **[Le bouton "Tout est retourné"](#le-bouton-tout-est-retourné)** (3)
-- **[Les détails de la composition du bon](#composition)** (4)
-
-![img alt](/img/bons-retour-creation-form.webp)
-
-### **Source**
-Dans cette partie, vous pouvez définir :
-- Si le bon est émis dans le cadre de l'exécution d'un projet, grâce au bouton `Lier à un projet` (1);
-- la date d'émission du bon (2);
-- Si le bon **n'est pas lié à un projet**, la facture (3) à la source;
-- Le motif du retour (4).
-
-![img alt](/img/bons-retour-creation-form-source.webp)
+Enregistrez les articles loués que vos clients vous rendent : ils reviennent en stock et vous savez ce qu'il reste à récupérer.
 
 :::info
 
-Dès que vous choisissez une facture comme source, le tableau de **[COMPOSITION](#composition)** est automatiquement rempli en fonction
-des lignes de celle-ci.
+Cette page concerne uniquement les **locations**. Pour un article vendu puis rendu par un client, voir **[Remettre en stock un article vendu](#remettre-en-stock-un-article-vendu)**.
 
 :::
 
-### **Détails de la source**
-Lorsque vous sélectionnez un projet ou une facture comme souce, cette partie vous fourni quelques informations utiles sur la source.
-Le but est de vous confirmer que vous avez bien choisi la bonne source.
+## Accéder à la liste
 
-![img alt](/img/bons-retour-creation-form-details.webp)
+Dans le menu de gauche, cliquez sur `Stocks`, puis sur `Retour de location`.
 
-### **Le bouton "Tout est retourné"**
-Ne fonctionnant uniquement que si la **[source](#source)** est déjà choisie, cette option située au dessus des `Détails`, une fois activée, va remplir automatiquement les champs `Qté` 
-des lignes de la partie **[COMPOSITION](#composition)** de sorte à ce que le **reste** `À livrer` soit équivalent à la totalité commandée.
-En résumé la quantité livrée = 0.
+La barre de filtre choisit la période. Voir **[La barre de filtre](../outils/barre-de-filtre.md)**. Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](../outils/tableaux.md)** dédiée.
 
-**Cela peut être utile si tous les articles ont été retournées par le client!**
+## Créer un bon de retour
 
-### **Composition**
-Dans cette partie du formulaire, vous pouvez `Ajouter` (1), déplacer (2) ou supprimer (3) des lignes de mouvements de retour.
+La location doit d'abord avoir un **[bon de sortie](./bons-sortie.md)**. Cliquez ensuite sur `+ Créer`.
 
-Chaque ligne est composée de plusieurs cellules :
-- L'`Article` (4) : que vous devez choisir avant le stockage,
-- Le `Stockage` (5) où la marchandise est retournée et que vous devez sélectionner,
-- `Livré` (6) : le ratio total livré / total commandé,
-- La `Qté` (7) : que vous déclarez,
-- La quantité qu'il reste `À livrer` (8),
-- L' `Unité` (9).
+![Formulaire d'un bon de retour avec le bon de sortie de la location, la quantité, les lots et le reste à retourner](/img/v350-bons-retour-creation.webp)
 
-Après avoir rempli les champs, cliquez sur le bouton `ENREGISTRER` situé en bas du formulaire.
+1. Vérifiez la date et choisissez le bon de sortie de la location (1). La composition se remplit avec ce qu'il reste à retourner.
+2. Corrigez la quantité (2) si le client n'a pas tout rendu. Le `Reste à retourner` (3) se met à jour.
+3. Cliquez sur le nombre de lots (4) pour voir dans quels lots les articles reviennent.
+4. Cliquez sur `Enregistrer`.
+
+Modifier les quantités pour un retour partiel est réservé aux formules payantes.
 
 :::note
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+Le retour est refusé s'il dépasse ce qui est sorti avec ce bon et n'a pas encore été rendu.
 
 :::
 
-![img alt](/img/bons-retour-creation-form-composition.webp)
+## Suivre les retours attendus
 
-Félicitation 🎊, vous avez créé votre bon de retour dans  **THEMERYS Pro**!
+Dans **[Inventaires](./inventaires.md#fil-dattente)**, l'onglet `Fil d'attente` liste les retours attendus avec leur date. Un point rouge signale un retard.
 
-## Modifier un bon
-Si vous souhaitez modifier les informations d'un bon de retour, il vous faudra :
-1. **Le trouver dans la liste** 
+## Consulter un bon
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (de préférence, le **numéro du bon**, le **numéro de la facture**, l' **expééditeur**, ...).*
+Cliquez sur la ligne pour afficher et imprimer le bon. Son menu permet aussi de `Consulter la facture à l'origine` et de `Retrouver dans le journal` les mouvements du bon.
 
-2. **Formulaire d'édition** 
+## Corriger ou annuler un bon
 
-Vous devez utiliser le bouton d'action situé à l'extrémité droite de la ligne (2), puis cliquez sur l'option `Modifier` (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
+Un bon enregistré ne se modifie pas et ne se supprime pas. En cas d'erreur, annulez-le puis créez-en un autre.
 
-3. **Validation**
+1. Dans le menu du bon, cliquez sur `Annuler`. Seuls un administrateur ou un responsable voient cette option.
+2. Indiquez le motif de l'annulation.
+3. Confirmez.
 
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
+:::warning
 
-## Autres actions
-Sur la page des bons, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- afficher le bon (cela peut se faire également en cliquant sur la ligne (4) du bon souhaité),
-- consulter la **[facture](../facturation/factures/liste-factures)** à l'origine,
-- consulter la **[fiche du projet](../activités/projets/fiche-projet)** correspondant,
-- supprimer le bon de retour
-
-Vous pouvez retrouvez ces options dans les boutons d'action (2) à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/bons-retour-modifier.webp)
-
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../outils/contact-support)**!
+L'annulation est **irréversible**. Les quantités sont retirées du stock et redeviennent à retourner. Elle est refusée si les articles rendus ont déjà été utilisés.
 
 :::
+
+## Remettre en stock un article vendu
+
+Un client vous rend un article acheté ? Vous pouvez enregistrer une entrée libre avec `Stocks`, puis `Entrées & Sorties libres`. Voir **[Entrées et sorties libres](./mouvements-libres.md)**.
+
+Cette entrée corrige le stock, mais ne change pas la facture.

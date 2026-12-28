@@ -1,159 +1,83 @@
 ---
 sidebar_position: 1
+description: Créez vos entrepôts et leurs emplacements, choisissez ceux qui servent à livrer ou à recevoir, et retrouvez les lots rangés dans THEMERYS Pro.
 ---
 
 # Entrepôts
 
-Le module de **Gestion de stocks** de **THEMERYS Pro** vous donne la possibilité de gérer vos entrepôts et leurs emplacements. 
-Chaque entrepôt dispose de ses emplacements qui à leur tour contiennent les stockages d'articles.
+Organisez vos lieux de stockage : chaque entrepôt contient des emplacements, et chaque emplacement contient des lots d'articles.
 
 ## Accéder à la page
-Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Entrepôts`.
 
-![img alt](/img/entrepots-goto.webp)
+Dans le menu de gauche, cliquez sur `Stocks`, puis sur `Entrepôts`.
 
 ## Structure de la page
-Une fois sur la page, un système d'onglets (1) vous permettra de basculer entre les Entrepôts et les Emplacements, grâce aux boutons de sélections (2).
 
-![img alt](/img/entrepots-structure.webp)
+![Page Entrepôts avec les onglets Entrepôts et Emplacements, le bouton Créer, la colonne État et le menu d'actions](/img/v350-entrepots-liste.webp)
 
-## Liste des entrepôts
-Dans l'onglet correspondant, vous avez un tableau (1) présentant la liste des entrepôts.
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../outils/tableaux)** dédiée.
+- Les onglets (1) affichent les `Entrepôts` ou les `Emplacements`.
+- `+ Créer` (2) ajoute un entrepôt ou un emplacement, selon l'onglet ouvert.
+- La colonne `État` (3) porte un camion si l'entrepôt sert à livrer, et un chariot s'il sert à recevoir.
+- La flèche (4) ouvre les actions de la ligne.
 
-:::info
-
-À la création de votre espace, un entrepôt par défaut au nom de `Entrepot 1` est créé!
-
-:::
-
-### Créer un nouvel entrepôt
-Pour ajouter un nouvel entrepôt à la liste, veuillez cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
-
-![img alt](/img/entrepots-creation.webp)
-
-Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
+Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](../outils/tableaux.md)** dédiée.
 
 :::info
 
-La mentions `::auto::` dans le champs `Code` permet à  **THEMERYS Pro** de le générer automatiquement **(Recommandé)**.
-
-Donc si vous n'avez pas vos propres références pour les entrepôts, laissez le champs tel quel.
+Votre espace contient déjà un entrepôt et un emplacement de départ. Vous pouvez les modifier, mais pas les supprimer.
 
 :::
 
-:::note
+## Créer un entrepôt
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+Dans l'onglet `Entrepôts`, cliquez sur `+ Créer`.
 
-:::
+![Formulaire de création d'un entrepôt avec le code et les options de livraison et de réception](/img/v350-entrepots-creation.webp)
 
-![img alt](/img/entrepots-creation-form.webp)
+1. Saisissez le nom.
+2. Gardez `::auto::` dans le champ `Code` (1) pour que **THEMERYS Pro** le génère, ou saisissez votre propre code, de 10 caractères au maximum.
+3. Laissez activé `Utiliser pour livrer les clients` (2) si les bons de sortie peuvent prendre des articles dans cet entrepôt.
+4. Laissez activé `Utiliser pour recevoir les articles achetés` (3) si les bons de réception peuvent y ranger des articles.
+5. Cliquez sur `Enregistrer`.
 
-Félicitation 🎊, vous avez ajouté votre entrepôt dans  **THEMERYS Pro**!
+:::tip
 
-### Modifier un entrepôt
-Si vous souhaitez modifier les informations d'un entrepôt, il vous faudra :
-1. **Le trouver dans la liste** 
-
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (le **Nom** ou le **Code** de préférence).*
-
-2. **Formulaire d'édition** 
-
-Vous avez 2 possibilités : 
-- cliquer sur la ligne de l'entrepôt concerné (2),
-- ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
-
-![img alt](/img/entrepots-modifier.webp)
-
-3. **Validation**
-
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
-
-### Autres actions
-Dans cet onglet, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- ajouter un nouvel emplacement
-- consulter la [liste des emplacements](#liste-des-emplacements)
-- consulter la liste des stockages
-- supprimer l'entrepôt
-
-Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/entrepots-action-bouton.webp)
-
-## Liste des emplacements
-Dans l'onglet correspondant, vous avez un tableau (1) présentant la liste des emplacements.
-
-:::info
-
-À la création de votre espace, un emplacement par défaut avec le code `EMP-A` est créé!
+Un dépôt de produits abîmés ou réservés ? Désactivez `Utiliser pour livrer les clients`. Ses articles ne seront pas proposés dans les bons de sortie.
 
 :::
 
-### Créer un nouvel emplacement
-Pour ajouter un nouvel emplacement à la liste, veuillez cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
+Selon votre formule, le nombre d'entrepôts peut être limité.
 
-![img alt](/img/emplacements-creation.webp)
+## Créer un emplacement
 
-Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
+Un emplacement est une zone de l'entrepôt : un rayon, une étagère, une pièce.
 
-:::info
+1. Ouvrez l'onglet `Emplacements` et cliquez sur `+ Créer`. Vous pouvez aussi utiliser `Ajouter un emplacement` dans le menu d'un entrepôt.
+2. Choisissez l'entrepôt.
+3. Gardez `::auto::` ou saisissez votre code.
+4. Cliquez sur `Enregistrer`.
 
-La mentions `::auto::` dans le champs `Code` permet à  **THEMERYS Pro** de le générer automatiquement **(Recommandé)**.
+## Modifier un entrepôt ou un emplacement
 
-Donc si vous n'avez pas vos propres références pour les emplacements, laissez le champs tel quel.
+Cliquez sur la ligne, ou choisissez `Modifier` dans son menu. Corrigez les informations, puis cliquez sur `Enregistrer`.
 
-:::
+## Retrouver ce qui est rangé
 
-:::note
+Dans le menu d'un entrepôt :
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+- `Consulter les emplacements` affiche ses emplacements ;
+- `Consulter les lots` affiche les lots d'articles qu'il contient.
 
-:::
+`Consulter les lots` existe aussi dans le menu d'un emplacement. Pour voir les quantités de tous vos articles, ouvrez les **[Inventaires](./inventaires.md)**.
 
-![img alt](/img/emplacements-creation-form.webp)
+## Supprimer
 
-Félicitation 🎊, vous avez ajouté votre emplacement dans  **THEMERYS Pro**!
+`Supprimer` se trouve dans le menu de la ligne. Seuls un administrateur ou un responsable voient cette option.
 
-### Modifier un emplacement
-Si vous souhaitez modifier les informations d'un emplacement, il vous faudra :
-1. **Le trouver dans la liste** 
+:::warning
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (le **Code** ou le **Nom de l'entrepôt**  de préférence).*
-
-2. **Formulaire d'édition** 
-
-Vous avez 2 possibilités : 
-- cliquer sur la ligne de l'emplacement concerné (2),
-- ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
-
-![img alt](/img/emplacements-modifier.webp)
-
-3. **Validation**
-
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
-
-### Autres actions
-Dans cet onglet, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- consulter la liste des stockages
-- supprimer l'emplacement
-
-Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/emplacements-action-bouton.webp)
-
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../outils/contact-support)**!
+La suppression est définitive. Supprimer un entrepôt supprime aussi ses emplacements. Elle est refusée si l'un d'eux contient des lots.
 
 :::
 
+Pour déplacer des articles vers un autre emplacement, créez un **[bon de transfert](./bons-transfert.md)**.

@@ -1,40 +1,32 @@
 ---
 sidebar_position: 2
+description: Renseignez votre pseudo, votre nom, votre téléphone et votre photo pendant la configuration de votre espace THEMERYS Pro.
 ---
 
 # Votre profil
 
-Dans le deuxième panneau, vous devez fournir à **THEMERYS Pro** quelques informations à votre sujet :
+Indiquez qui vous êtes : c'est la deuxième étape de la configuration. Ces informations servent aussi à vous joindre pour un abonnement ou une assistance.
 
-:::warning
+![Deuxième étape de la configuration avec le profil, la photo et les boutons Précédent et Suivant](/img/v350-infos-utilisateur-formulaire.webp)
 
-Il est important de fournir des informations de `Contacts` correcte! Car sela pourra nous permettre de vous joindre pour assistance
-ou validation d'éventuel paiement.
+1. Choisissez un `Pseudo` (1) de 7 caractères au plus. Il s'affiche en haut de l'écran.
+2. Vérifiez votre `Nom & Prénom` et indiquez votre `Téléphone` (2).
+3. Ajoutez une photo si vous le souhaitez (3).
+4. Cliquez sur `Suivant` (4).
 
-:::
+`Précédent` revient à l'étape de l'entreprise.
 
-![img alt](/img/wizard-utilisateur.webp)
+Votre adresse e-mail est affichée, mais elle ne se modifie pas ici.
 
 ## Votre photo de profil
-Vous pouvez importez votre photo ou une image en cliquant sur le bouton `CHOISIR L'IMAGE` (1)!
-Une fois l'image importée, vous pouvez le **recadrer** et l'**ajuster** à l'aide du panneau situé juste en dessous (2).
-![img alt](/img/wizard-utilisateur-photo.webp)
 
-**Si vous n'avez pas d'image sous la main ou que vous n'êtes pas satisfait(e) du résultat**, vous pouvez laisser l'image par défaut 
-en cliquant sur le bouton `IMAGE PAR DÉFAUT`.
-![img alt](/img/wizard-utilisateur-photo-defaut.webp)
+1. Cliquez sur `Choisir l'image`. Le fichier doit être en JPG, JPEG ou PNG, et peser 1 Mo au plus.
+2. Recadrez l'image sous le bouton.
 
-:::note
+`Image par défaut` remet l'image de départ.
 
-À part votre adresse email, les informations fournises pourront être modifiées plus tard!
+## Modifier plus tard
 
-:::
+Ouvrez `Paramètres`, puis `Général` et `Détails personnels`. Voir **[Paramètres](../../parametres.md)**.
 
-:::note
-
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
-
-:::
-
-Une fois que vous avez fini, cliquez sur le bouton `SUIVANT` situé en bas à doite, pour accéder au prochain panneau de configuration.
-![img alt](/img/wizard-utilisateur-suivant.webp)
+Étape suivante : **[l'apparence de vos documents](./documents-generes.md)**.

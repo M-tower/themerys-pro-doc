@@ -1,38 +1,38 @@
 ---
 sidebar_position: 4
+description: Choisissez la numérotation de vos factures et de vos proforma, préfixe, suffixe et numéro de départ, avant le premier document dans THEMERYS Pro.
 ---
 
 # Modification du séquençage
 
-Dans **THEMERYS Pro**, vous avez la possibilité de configurer le séquençage des factures et des proforma à la seule condition qu'aucun enregistrement n'ait encore été fait.
+Le séquençage définit le numéro de vos factures et de vos proforma, par exemple `FAC/001/26`. Réglez-le avant votre premier document.
 
-Donc il est préférable de le faire dès le début.
+:::warning
 
-## le formulaire d'édition
+Une fois des factures enregistrées, la partie `Pour les factures` est verrouillée. Il en va de même de `Pour les devis` après vos premiers proforma.
 
-Pour lancer le formulaire d'édition, il faut : 
+:::
 
-1. aller sur la page d'**[édition de facture](../facturation/factures/edition-facture)** ou **[proforma](../facturation/proforma/edition-proforma)**,
-2. cliquer sur le bouton d'actions sur le séquençage (1) dans la partie droite de la page,
-3. puis sur `Modifier le séquençage` (2).
+## Ouvrir le réglage
 
-![img alt](/img/sequencage-modifier.webp)
+1. Ouvrez l'édition d'une **[facture](../facturation/factures/edition-facture.md)** ou d'un **[proforma](../facturation/proforma/edition-proforma.md)**.
+2. À droite, à côté du numéro, cliquez sur le crayon.
+3. Cliquez sur `Modifier le séquençage`.
 
-Vous vous trouverez face au formulaire d'édition.
+Les factures et les proforma se règlent séparément, chacun depuis son propre document.
 
-Il est composé de plusieurs éléments :
+## Régler la numérotation
 
-- le `nom` du séquençage (1);
-- la `longueur des numeros` (2) : par exemple la valeur 3 peut correspondre à 001, 4 à 0001, ...;
-- l'aperçu du résultat (3);
-- le bouton de sélection des formats (4) : vous aurez le choix entre des formats prédéfinis ou vous pouvez personnaliser;
-- Vous pouvez choisir de ne pas `commencer la séquence` (5) par 1 et entrer le nombre que vous souhaitez. 
-Cela peut être utile si vous utilisiez une facturation manuelle ou externe (manuscrite ou dans Microsoft EXCEL);
-- le `Préfixe` (6) et le `Sufixe` (7) : **THEMERYS Pro** utilise des balises (8) pour les formater.
-- l' activation ou la désactivation du séquençage (9) : utile si vous en avez plusieurs.
+![Fenêtre Séquençage de facturation avec l'aperçu, le format, le numéro de départ, le préfixe et le suffixe](/img/v350-sequencage-formulaire.webp)
 
-Et dès que vous avez consulter l'`Aperçu` et que tout est bon, cliquez sur `ENREGISTRER` (10).
+1. Choisissez un format prêt à l'emploi (1), ou gardez `Personnalisé`.
+2. Ajustez le `Préfixe` et le `Sufixe` (2). Les boutons `Le jour`, `Le mois`, `Année courte`, `Année longue` et `Code projet` (3) ajoutent ces éléments au numéro.
+3. Dans `Commencer la séquence à partir de` (4), indiquez le premier numéro. C'est utile si vous avez déjà des factures faites ailleurs.
+4. Dans `Longueur des chiffres`, indiquez le nombre de chiffres : 3 donne 001, 4 donne 0001.
+5. Vérifiez l'`Aperçu` (5), puis cliquez sur `Enregistrer`.
 
-![img alt](/img/sequencage-modifier-form.webp)
+`Recommencer chaque année` repart au début de la séquence à chaque nouvelle année. L'option demande l'année dans le `Préfixe` ou le `Sufixe`.
 
-Et voilà! Votre séquençage est prêt, vous pouvez démarrez vos créations de documents de facturation!
+## Désactiver un séquençage
+
+Dans le menu du crayon, cliquez sur `Désactiver le séquençage`. Il ne peut plus être utilisé pour de nouveaux documents, jusqu'à ce que vous choisissiez `Activer le séquençage`.

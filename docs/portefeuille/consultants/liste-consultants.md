@@ -1,71 +1,64 @@
 ---
 sidebar_position: 1
+description: Créez et modifiez vos consultants, enregistrez leurs dépenses et suivez ce que vous devez à chacun dans THEMERYS Pro.
 ---
 
-# Listes de consultants
-Dans **THEMERYS Pro**, vous retrouverez la liste de vos consultants dans la rubrique `Portefeuille`.
+# Liste des consultants
+
+Retrouvez les consultants qui travaillent pour vous, leurs missions et ce qu'il vous reste à leur payer.
 
 ## Accéder à la liste
-Depuis le **Tableau de bord** (ou n'importe quelle autre page), vous pouvez accéder à la liste des consultants via le 
-menu de gauche, en cliquant sur `Portefeuille`(1) puis sur `consultants` (2).
 
-![img alt](/img/consultants-goto.webp)
+Dans le menu de gauche, cliquez sur `Portefeuille`, puis sur `Consultants`.
 
-### Créer un nouveau consultant
-Une fois sur la pages des `consultants`, vous trouverez un tableau de liste (1).
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../../outils/tableaux)** dédiée.
+![Liste des consultants avec le bouton Créer, le nombre de missions, les montants et le menu d'une ligne](/img/v350-consultants-liste.webp)
 
-Pour ajouter un nouveau consultant à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
+- `+ Créer` (1) ajoute un consultant.
+- `Nbre. Missions` (2) : nombre de dépenses enregistrées pour ce consultant.
+- `CA` et `Reste à payer` (3) : total de ces dépenses, puis ce qu'il vous reste à payer.
+- La flèche (4) ouvre les actions du consultant.
 
-![img alt](/img/consultants-creation.webp)
+Pour la recherche, le tri et l'affichage, consultez **[Les tableaux de liste](../../outils/tableaux.md)**.
 
-Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
+## Créer un consultant
 
-:::note
+1. Cliquez sur `+ Créer`.
+2. Saisissez la raison sociale, ou le nom et le prénom. Ce champ est obligatoire.
+3. Vérifiez la `Date d'entrée`, déjà remplie avec la date du jour.
+4. Indiquez son `Titre`, par exemple son métier. Il s'affiche dans la liste.
+5. Complétez les autres informations si vous les avez, puis cliquez sur `Enregistrer`.
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+Les consultants se créent un par un : l'importation depuis Excel n'est pas proposée sur cette page.
 
-:::
+## Modifier un consultant
 
-![img alt](/img/consultants-creation-form.webp)
+Cliquez sur la ligne du consultant, ou ouvrez la flèche en bout de ligne et choisissez `Modifier`. Corrigez les informations, puis cliquez sur `Enregistrer`.
 
-Félicitation 🎊, vous avez créé votre premier consultant dans  **THEMERYS Pro**!
+## Enregistrer une dépense
 
-### Modifier un consultant
-Si vous souhaitez modifier les informations d'un consultant, il vous faudra :
-1. **Trouver le consultant dans la liste** 
+Ouvrez la flèche en bout de ligne et cliquez sur `Ajouter une dépense`. La page des **[dépenses](../../depenses.md)** s'ouvre pour ce consultant.
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (la **raison sociale** de préférence).*
+Dans le même menu, `Consulter la fiche` ouvre la **[fiche du consultant](./fiche-consultant.md)**.
 
-2. **Formulaire d'édition** 
+## Exporter la liste
 
-Vous avez 2 possibilités : cliquer sur la ligne du consultant concerné (2) ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
+Cliquez sur `Excel`, au-dessus du tableau. Le fichier contient les consultants affichés, selon votre recherche en cours.
 
-![img alt](/img/consultants-modifier.webp)
+## Supprimer un consultant
 
-3. **Validation**
+La suppression est réservée aux administrateurs et aux responsables.
 
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
+1. Ouvrez la flèche en bout de ligne et cliquez sur `Supprimer`.
+2. Confirmez avec `Oui supprimer`.
 
-### Autres actions
-Sur la page des consultants, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- consulter la **[fiche d'un consultant](./fiche-consultant)**
-- créer une dépense
-- supprimer le consultant
+:::warning
 
-Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/consultants-action-bouton.webp)
-
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../../outils/contact-support)**!
+La suppression est **définitive**. Elle est refusée si le consultant est lié à d'autres enregistrements : missions ou dépenses.
 
 :::
+
+## Agir sur plusieurs lignes
+
+Cliquez sur `Options`, puis sur `Actions groupées`. Cochez les lignes, puis choisissez `Exporter` ou `Supprimer`.
+
+`Supprimer` suit les mêmes règles : les lignes liées à d'autres enregistrements sont refusées, les autres sont supprimées.

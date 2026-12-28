@@ -1,127 +1,81 @@
 ---
 sidebar_position: 4
+description: Enregistrez les articles livrés à vos clients, en une ou plusieurs fois, et gardez un stock juste avec les bons de sortie de THEMERYS Pro.
 ---
 
 # Bons de sortie
-Il s'agit des documents attestant les sorties de vos stocks d'articles que vous avez facturé à vos clients ou que vous utilisez ou retirez dans le cadre d'un projet.
 
-À chaque enregistrement d'une nouvelle facture contenant des lignes d'articles, **THEMERYS Pro** vous suggère de créer un bon de sortie. S'inscrivant ainsi, dans 
-la continuité logique des opérations.
+Enregistrez ce que vous livrez à vos clients : le stock diminue et vous savez ce qu'il reste à livrer.
 
 ## Accéder à la liste
-Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Stocks` puis sur `Bons De Sortie`.
 
-![img alt](/img/bons-sortie-goto.webp)
+Dans le menu de gauche, cliquez sur `Stocks`, puis sur `Bons de sortie`.
 
-## Présentation
-### Affichage par période
-Dans **THEMERYS Pro** vous avez la possibilité sur certaines pages d'y afficher les données par période. Cela se fait grâce à la barre de filtre (1) 
-présente au dessus de l'espace réservée au tableau.
-Si vous voulez en savoir plus sur le fonctionnement de la `barre de filtre` de **THEMERYS Pro**, veuillez consulter
-la **[documentation de la barre de filtre](../outils/barre-de-filtre)**.
+La barre de filtre choisit la période. Voir **[La barre de filtre](../outils/barre-de-filtre.md)**. Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](../outils/tableaux.md)** dédiée.
 
-### Les tableaux de données
-Juste en dessous se trouve le tableau (2) de liste.
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../outils/tableaux)** dédiée.
-![img alt](/img/bons-sortie-structure.webp)
+## Créer un bon
 
-## Créer un nouveau bon
-Pour ajouter un nouveau bon de sortie à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` situé juste au dessus du champ de recherche.
+Un bon de sortie part toujours d'une **[facture](../facturation/factures/liste-factures.md)** qui contient des articles. Cliquez sur `+ Créer`.
 
-![img alt](/img/bons-reception-creation.webp)
+![Formulaire d'un bon de sortie avec la facture, l'option Tout est livré, la quantité, les lots et le reste à livrer](/img/v350-bons-sortie-creation.webp)
 
-Vous vous trouverez ensuite face à un formulaire d'enregistrement qui est composé de plusieurs éléments :
-- **[Source](#source)** (1)
-- **[Détails de la source](#détails-de-la-source)** (2)
-- **[Le bouton "Tout est livré"](#le-bouton-tout-est-livré)** (3)
-- **[Les détails de la composition du bon](#composition)** (4)
+1. Vérifiez la date et choisissez la facture (1). La composition se remplit avec ce qu'il reste à livrer.
+2. Corrigez la quantité (2) si vous ne livrez pas tout. Le `Reste à livrer` (3) se met à jour.
+3. Cliquez sur le nombre de lots (4) si vous voulez choisir les lots à utiliser. Par défaut, **THEMERYS Pro** prend les lots les plus anciens.
+4. Cliquez sur `Enregistrer`.
 
-![img alt](/img/bons-sortie-creation-form.webp)
+`Tout est livré` (5) remplit de nouveau la composition avec toutes les quantités restantes. `Description` ajoute une ligne de texte au bon.
 
-### **Source**
-Dans cette partie, vous pouvez définir :
-- Si le bon est émis dans le cadre de l'exécution d'un projet, grâce au bouton `Lier à un projet` (1);
-- la date d'émission du bon (2);
-- Et, si le bon **n'est pas lié à un projet**, la facture (3) à la source.
-
-![img alt](/img/bons-sortie-creation-form-source.webp)
-
-:::info
-
-Dès que vous choisissez une facture comme source, le tableau de **[COMPOSITION](#composition)** est automatiquement rempli en fonction
-des lignes de celle-ci.
-
-:::
-
-### **Détails de la source**
-Lorsque vous sélectionnez un projet ou une facture comme souce, cette partie vous fourni quelques informations utiles sur la source.
-Le but est de vous confirmer que vous avez bien choisi la bonne source.
-
-![img alt](/img/bons-sortie-creation-form-details.webp)
-
-### **Le bouton "Tout est livré"**
-Ne fonctionnant uniquement que si la **[source](#source)** est déjà choisie, cette option située au dessus des `Détails`, une fois activée, va remplir automatiquement les champs `Qté` 
-des lignes de la partie **[COMPOSITION](#composition)** de sorte à ce qu'il n'y ait plus de **reste** `À livrer`.
-
-**Cela peut être utile si tous les articles ont été livrées!**
-
-### **Composition**
-Dans cette partie du formulaire, vous pouvez `Ajouter` (1), déplacer (2) ou supprimer (3) des lignes de mouvements de sortie.
-
-Chaque ligne est composée de plusieurs cellules :
-- L'`Article` (4) : que vous devez choisir avant le stockage,
-- Le `Stockage` (5) qui a été sollicité et que vous devez sélectionner,
-- `Livré` (6) : le ratio total livré / total commandé,
-- La `Qté` (7) : que vous déclarez,
-- La quantité qu'il reste `À livrer` (8),
-- L' `Unité` (9).
-
-Après avoir rempli les champs, cliquez sur le bouton `ENREGISTRER` situé en bas du formulaire.
+Modifier les quantités pour une livraison partielle est réservé aux formules payantes.
 
 :::note
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+Les articles sont pris dans les entrepôts dont l'option `Utiliser pour livrer les clients` est activée. Voir **[Entrepôts](./entrepots.md)**.
 
 :::
 
-![img alt](/img/bons-sortie-creation-form-composition.webp)
+## Si le stock est insuffisant
 
-Félicitation 🎊, vous avez créé votre bon de sortie dans  **THEMERYS Pro**!
+Vous ne pouvez pas sortir plus que la quantité disponible. Le bon est refusé et rien n'est enregistré. Seuls les articles sans gestion de stock échappent à ce contrôle.
 
-## Modifier un bon
-Si vous souhaitez modifier les informations d'un bon de sortie, il vous faudra :
-1. **Le trouver dans la liste** 
+1. Vérifiez la quantité réelle dans votre entrepôt.
+2. Si elle est différente de celle affichée, corrigez-la avec un **[bon d'ajustement](./bons-ajustement.md)**.
+3. Enregistrez de nouveau le bon de sortie.
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (de préférence, le **numéro du bon**, le **numéro de la facture**, le **destinataire**, ...).*
+## Déstocker automatiquement
 
-2. **Formulaire d'édition** 
+Vous livrez toujours au moment de la facture ? Dans `Paramètres`, onglet `Autres`, activez `Déstocker automatiquement les articles facturés (locations comprises)`. Le stock se met alors à jour après chaque facture.
 
-Vous devez utiliser le bouton d'action situé à l'extrémité droite de la ligne (2), puis cliquez sur l'option `Modifier` (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
+## Consulter un bon
 
-3. **Validation**
+Cliquez sur la ligne pour afficher et imprimer le bon.
 
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
+![Liste des bons de sortie avec le menu d'un bon ouvert](/img/v350-bons-sortie-menu.webp)
 
-## Autres actions
-Sur la page des bons, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- afficher le bon (cela peut se faire également en cliquant sur la ligne (4) du bon souhaité),
-- consulter la **[facture](../facturation/factures/liste-factures)** à l'origine,
-- consulter la **[fiche du projet](../activités/projets/fiche-projet)** correspondant,
-- supprimer le bon de sortie
+Le menu de la ligne permet de :
 
-Vous pouvez retrouvez ces options dans les boutons d'action (2) à l'extrémité de chaque ligne du tableau.
+- `Consulter la facture à l'origine` (1) ;
+- `Retrouver dans le journal` (2) les mouvements du bon ;
+- `Annuler` (3) le bon.
 
-![img alt](/img/bons-sortie-modifier.webp)
+## Corriger ou annuler un bon
 
-:::info
+Un bon enregistré ne se modifie pas et ne se supprime pas. En cas d'erreur, annulez-le puis créez-en un autre.
 
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../outils/contact-support)**!
+1. Dans le menu du bon, cliquez sur `Annuler`. Seuls un administrateur ou un responsable voient cette option.
+2. Indiquez le motif de l'annulation.
+3. Confirmez.
+
+:::warning
+
+L'annulation est **irréversible**. Les quantités reviennent en stock et redeviennent à livrer. Pour une location, les bons de retour liés sont aussi annulés.
 
 :::
+
+Un bon lié à un ticket de caisse ne peut pas être annulé depuis cette page.
+
+Pour annuler plusieurs bons à la fois, ouvrez `Options`, puis `Actions groupées`.
+
+## Sortir des articles sans facture
+
+Pour une utilisation interne, un échantillon ou une casse, utilisez `Stocks`, puis `Entrées & Sorties libres`. Voir **[Entrées et sorties libres](./mouvements-libres.md)**.

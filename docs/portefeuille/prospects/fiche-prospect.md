@@ -1,49 +1,57 @@
 ---
 sidebar_position: 2
+description: Consultez les coordonnées, le commercial en charge, les proformas, les projets et les mémos d'un prospect sur une seule page dans THEMERYS Pro.
 ---
 
 # Fiche du prospect
-**THEMERYS Pro**, vous donne la possibilité d'avoir une vue globale sur les données commerciales et relationnelles pour chaque prospect.
+
+Préparez vos relances avec, sur une seule page, les coordonnées du prospect, ses proformas et vos notes.
 
 ## Accéder à la fiche
-Pour accéder à la fiche d'un prospect, il faudrait d'abord le retrouver dans la **[liste des prospects](./liste-prospects#accéder-à-la-liste)**.
-Puis utiliser le bouton d'action à l'extrémité de la ligne et choisir l'option `Consulter la fiche`.
 
-![img alt](/img/fiche-prospect-goto.webp)
+Dans la **[liste des prospects](./liste-prospects.md#accéder-à-la-liste)**, ouvrez la flèche en bout de ligne et cliquez sur `Consulter la fiche`. La fiche s'ouvre dans un nouvel onglet.
 
 ## Présentation
-Les fiches sont constituées de deux parties :
+
+![Fiche d'un prospect avec ses groupes, son commercial, ses coordonnées, son CA et ses onglets](/img/v350-fiche-prospect.webp)
 
 ### Le bloc d'information
-Il résume les informations liées à l'identité du prospect. Vous y trouverez :
-- une carte (1) pour marquer la position géographique du prospect
-- les informations du prospect (2)
-- quelques chiffres (CA, Reste à payer, ...) (3)
 
-![img alt](/img/fiche-prospect-bloc-info.webp)
+- `Groupe(s) d'appartenance` (1) : cliquez sur un groupe pour voir ses prospects.
+- `Commercial en charge` (2) : la personne qui suit ce prospect.
+- Les coordonnées (3), avec les boutons pour modifier ou supprimer le prospect.
+- `CA` (4) : le montant proposé au prospect, et non une vente. Il additionne les proformas retenus de ses projets et tous ses proformas sans projet, chaque version comprise.
+
+La carte, en haut de la page, situe le prospect si sa latitude et sa longitude sont renseignées.
 
 ### Le bloc des activités
-Vous y trouverez 3 onglets: 
 
-1. `PROJETS` : liste des éventuels projets enregistrés pour le compte du prospect
-2. `FACTURATION` : liste de toutes les factures et devis du prospect
-3. `MEMOS` : onglet dédié aux petites notes internes sur le prospect
+Les onglets (5) regroupent :
 
-![img alt](/img/fiche-client-bloc-activite.webp)
+- `Projets` : ses projets, selon votre formule ;
+- `Facturation` : ses proformas ;
+- `Mémos` : vos notes internes.
+
+La fiche d'un prospect n'affiche ni factures ni paiements. Dès sa première facture, il devient client et sa **[fiche client](../clients/fiche-client.md)** prend le relais.
 
 ## Actions possibles
-Vous pouvez effectuer pas mal d'actions depuis la fiche d'un prospect.
 
 ### Modifier le prospect
-Grâce au bouton `EDITER` (1) présent dans le **[bloc d'information](#le-bloc-dinformation)** vous pouvez rapidement modifier les informations du prospect.
-Notez également qu'il vous est possible de supprimer le prospect grace au bouton (2) de couleur rouge situé juste à côté.
 
-![img alt](/img/fiche-client-editer.webp)
+Cliquez sur `Editer`, corrigez les informations, puis cliquez sur `Enregistrer`. Vous pouvez aussi y changer le commercial.
 
-### Consulter les details des projets
-Grâce aux icones d'ouverture ![img alt](/img/dashboard-icon-open.webp) présents dans la liste des `projets`, vous pouvez consulter les fiches
-de ceux-ci directement depuis la page.
+### Ajouter un proforma
 
-### Factures et proforma
-Vous pouvez cliquer sur les lignes dans les tableaux de factures ou de proforma pour les **afficher** et les **télécharger**.
+Dans l'onglet `Facturation`, cliquez sur `+ Créer`. Le prospect est déjà choisi.
 
+Pour modifier un proforma ou créer sa facture, passez par la **[liste des proformas](../../facturation/proforma/liste-proforma.md)**.
+
+### Ajouter une note
+
+1. Ouvrez l'onglet `Mémos` et cliquez sur le bouton rond `+`.
+2. Choisissez un statut : standard, à rappeler ou urgent.
+3. Écrivez votre note, 300 caractères au maximum, puis cliquez sur `Enregistrer`.
+
+### Supprimer le prospect
+
+Le bouton rouge avec une corbeille est réservé aux administrateurs et aux responsables. La suppression est définitive. Elle est refusée si le prospect a des projets ou des proformas.

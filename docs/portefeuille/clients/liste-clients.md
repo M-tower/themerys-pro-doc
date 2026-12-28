@@ -1,72 +1,100 @@
 ---
 sidebar_position: 1
+description: Créez, modifiez, importez et classez vos clients par groupe, et voyez d'un coup d'œil ce que chacun vous doit dans THEMERYS Pro.
 ---
 
-# Listes de clients
-Dans **THEMERYS Pro**, vous retrouverez la liste de vos clients dans la rubrique `Portefeuille`.
+# Liste des clients
+
+Retrouvez tous vos clients au même endroit, avec le total facturé et le reste à payer de chacun.
 
 ## Accéder à la liste
-Depuis le **Tableau de bord** (ou n'importe quelle autre page), vous pouvez accéder à la liste des clients via le 
-menu de gauche, en cliquant sur `Portefeuille`(1) puis sur `Clients` (2).
 
-![img alt](/img/clients-goto.webp)
+Dans le menu de gauche, cliquez sur `Portefeuille`, puis sur `Clients`.
 
-### Créer un nouveau client
-Une fois sur la pages des `Clients`, vous trouverez un tableau de liste (1).
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../../outils/tableaux)** dédiée.
+![Liste des clients avec le bouton Créer, le menu Options, les montants et le menu d'une ligne](/img/v350-clients-liste.webp)
 
-Pour ajouter un nouveau client à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
+- `+ Créer` (1) ajoute un client.
+- `Options` (2) donne accès aux actions groupées et au nombre de lignes affichées par défaut.
+- `Total Facturé` et `Reste à payer` (3) additionnent les factures du client, y compris celles de ses projets. Les factures annulées ne comptent pas.
+- La flèche (4) ouvre les actions du client.
 
-![img alt](/img/clients-creation.webp)
+La colonne `Nbre. Projets` n'apparaît que si les projets clients sont activés dans votre espace.
 
-Vous vous trouverez ensuite face à un formulaire d'enregistrement. Veuillez remplire les champs puis cliquer sur le bouton `ENREGISTRER`.
+Pour la recherche, le tri et l'affichage, consultez **[Les tableaux de liste](../../outils/tableaux.md)**.
+
+## Créer un client
+
+Cliquez sur `+ Créer`.
+
+![Formulaire de création d'un client avec la raison sociale, le commercial, la date d'entrée et la position GPS](/img/v350-clients-creation.webp)
+
+1. Saisissez la raison sociale, ou le nom et le prénom (1). Ce champ est obligatoire.
+2. Choisissez le `Commercial` (2) qui suit ce client.
+3. Vérifiez la `Date d'entrée` (3), déjà remplie avec la date du jour.
+4. Complétez les autres informations si vous les avez : adresse, contacts, dirigeant, correspondant.
+5. Cliquez sur `Enregistrer` (4).
+
+La latitude et la longitude servent à placer le client sur la carte de sa fiche.
+
+## Modifier un client
+
+Cliquez sur la ligne du client, ou ouvrez la flèche en bout de ligne et choisissez `Modifier`. Corrigez les informations, puis cliquez sur `Enregistrer`.
 
 :::note
 
-Les champs qui doivent obligatoirement être remplis sont marqués par un `*`!
+Si vous changez le commercial d'un client, seules ses nouvelles factures et ses nouveaux devis sont comptés pour le nouveau commercial.
 
 :::
 
-![img alt](/img/clients-creation-form.webp)
+## Autres actions sur un client
 
-Félicitation 🎊, vous avez créé votre premier client dans  **THEMERYS Pro**!
+La flèche en bout de ligne permet aussi de :
 
-### Modifier un client
-Si vous souhaitez modifier les informations d'un client, il vous faudra :
-1. **Trouver le client dans la liste** 
+- `Consulter la fiche` : ouvrir la **[fiche du client](./fiche-client.md)** ;
+- `Ajouter un proforma` ou `Ajouter une facture` : préparer un document pour ce client.
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (la **raison sociale** de préférence).*
+## Classer vos clients par groupe
 
-2. **Formulaire d'édition** 
+En haut de la page `Clients`, cliquez sur `Groupes de clients`. Chaque carte affiche un groupe et son nombre de clients.
 
-Vous avez 2 possibilités : cliquer sur la ligne du client concerné (2) ou utiliser le bouton d'action situé à l'extrémité droite de la ligne (3).
-Cela déclenchera l'ouverture du formulaire d'enregistrement.
+![Page des groupes de clients avec le nombre de clients, le menu Options et l'ajout d'un groupe](/img/v350-clients-groupes.webp)
 
-![img alt](/img/clients-modifier.webp)
+- Cliquez sur une carte (1) pour voir les clients du groupe.
+- `Options` (2) permet d'`Ajouter des clients`, de `Retirer des clients`, de `Renommer` le groupe ou de le `Supprimer`.
+- `Ajouter un nouveau groupe` (3) crée un groupe. Donnez-lui un nom, ajoutez des clients si vous le souhaitez, puis cliquez sur `Créer`.
 
-3. **Validation**
+Un client peut appartenir à plusieurs groupes. Ouvert depuis un groupe, le tableau ne propose ni la création, ni l'export `Excel`, ni la suppression.
 
-Une fois que vous avez fini votre modification, cliquez sur le bouton `ENREGISTRER`.
+## Importer des clients depuis Excel
 
-### Autres actions
-Sur la page des clients, vous avez la possibilité d'effectuer un certain nombre d'actions, comme par exemple : 
-- consulter la **[fiche d'un client](./fiche-client)**
-- créer un proforma
-- créer une facture
-- supprimer le client
+L'importation est réservée aux administrateurs.
 
-Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
+1. Cliquez sur la petite flèche à côté de `+ Créer`, puis sur `Importer des données`.
+2. Cliquez sur `Télécharger les modèles` et remplissez le modèle des clients, sans changer l'ordre des colonnes.
+3. Cliquez sur `Choisir le fichier`. Il doit être au format .csv, .xls ou .xlsx et peser 1 Mo au maximum.
+4. Cliquez sur `Lancer l'importation`.
 
-![img alt](/img/clients-action-bouton.webp)
+Seule la raison sociale est obligatoire. Un fichier qui contient deux fois la même raison sociale est refusé. Un commercial inconnu est créé automatiquement.
 
-:::info
+## Exporter la liste
 
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../../outils/contact-support)**!
+Cliquez sur `Excel`, au-dessus du tableau. Le fichier contient les clients affichés, selon votre recherche en cours.
+
+## Supprimer un client
+
+La suppression est réservée aux administrateurs et aux responsables.
+
+1. Ouvrez la flèche en bout de ligne et cliquez sur `Supprimer`.
+2. Confirmez avec `Oui supprimer`.
+
+:::warning
+
+La suppression est **définitive**. Elle est refusée si le client est lié à d'autres enregistrements : projets, proformas ou factures.
 
 :::
+
+## Agir sur plusieurs lignes
+
+Cliquez sur `Options`, puis sur `Actions groupées`. Cochez les lignes, puis choisissez `Exporter` ou `Supprimer`.
+
+`Supprimer` suit les mêmes règles : les lignes liées à d'autres enregistrements sont refusées, les autres sont supprimées.

@@ -1,38 +1,92 @@
 ---
 sidebar_position: 1
+description: Cherchez, filtrez, triez et exportez vos listes, choisissez les colonnes affichées et traitez plusieurs lignes à la fois dans THEMERYS Pro.
 ---
 
 # Les tableaux de liste
 
-Les tableaux interactifs sont presque omniprésents dans **THEMERYS Pro**.
-Ils disposent de pas mal de fonctionnalités pour vous aider à gagnez du temps dans vos recherches et diverses actions.
+Retrouvez une ligne en quelques lettres, exportez une liste ou traitez plusieurs lignes à la fois. Les listes de THEMERYS Pro fonctionnent toutes de la même façon.
 
 ## Présentation
 
-Même si cela peut changer d'une page à l'autre, les tableaux de liste disposent de plusieurs parties :
-- **[le module de filtres](#le-module-de-filtres)** (1) permet une recherche multicritère et instantannée;
-- **les boutons d'action** (2) : bouton de rechargement du tableau, bouton de création d'un nouvel enregistrement, ...;
-- **la sélection du nombre de lignes** (3) à afficher par page;
-- **le champs de recherche** (4) ultra rapide, le tableau se trie automatiquement au fur et à mesure que vous y écrivez;
-- **l'entête du tableau** (5) qui peut contenir des titres cliquables pour tier le tableau en fonction de la colonne, par ordre croissant/décroissant;
-- **les boutons d'action** (6) des lignes permettent souvent d'avoir plusieurs options pour les données correspondantes;
-- **les boutons de pagination** (7) pour naviguer entre les pages du tableau sans chargement supplémentaire.  
+![Liste des factures avec les filtres, l'export Excel, le bouton Créer, le menu Options et la recherche](/img/v350-tableaux-structure.webp)
 
-![img alt](/img/tableaux-structure.webp)
+- `+ Filtre` (1) limite la liste selon une ou plusieurs colonnes.
+- `Excel` (2) exporte la liste.
+- `Créer` (3) ajoute un enregistrement. Sur plusieurs listes, la flèche à côté propose `Importer des données`.
+- `Options` (4) règle l'affichage et ouvre les actions groupées.
+- `Chercher` (5) filtre la liste pendant que vous écrivez.
 
-### Le module de filtres
-Il n'est présent que sur certains tableaux.
+Cliquez sur le titre d'une colonne pour trier. Cliquez de nouveau pour inverser l'ordre.
 
-Dès que vous cliquez sur le bouton `+ Filtre` (1), vous avez une liste déroulante des colonnes de filtre disponibles pour le tableau.
-Vous pouvez ensuite cliquer sur l'une d'entre elles pour l'appliquer et renseigner le panneau qui vous sera présenté (2).
+Au bout de chaque ligne, un menu regroupe les actions possibles sur cette ligne. En bas, `Préc.` et `Suiv.` changent de page.
 
-Dès que vous appliquez au moins 1 filtre au tableau, il y a un bouton d'effacement qui apparaît (3). Il permet de retirer tous les filtres à la fois.
+Certains éléments n'existent pas sur toutes les listes.
 
-![img alt](/img/tableaux-filtre.webp)
+## Le module de filtres
 
-Il existe 2 types de filtre : 
-- par texte simple : où vous remplissez un champ de texte (il s'agit de celui de l'exemple du dessus),
-- par choix : où vous activez des critaires. Cela est bien adapté pour des colonnes de type `Etat` par exemple.
+1. Cliquez sur `+ Filtre` et choisissez une colonne.
+2. Renseignez le filtre :
+   - un texte, par exemple un nom de client ;
+   - une date, avec `Aujourd'hui`, `Cette semaine`, `Ce mois`, `Cette année`, ou un début et une fin ;
+   - des cases à cocher, par exemple pour l'état.
+3. Ajoutez d'autres filtres si besoin : ils se cumulent.
 
-![img alt](/img/tableaux-filtre-choix.webp)
+`Retirer le filtre` enlève un filtre. `Retirer le(s) filtre(s)` les enlève tous.
 
+## Nombre de lignes par page
+
+La liste `Afficher ... lignes`, au-dessus du tableau, change le nombre de lignes pour cette fois.
+
+Pour garder ce choix, ouvrez `Options` :
+
+- sur les factures et les dépenses, choisissez `10`, `25`, `50` ou `100` sous `Lignes par défaut`. Ce réglage vous est personnel ;
+- sur les autres listes qui le proposent, cliquez par exemple sur `25 lignes par défaut`. Ce réglage vaut pour tout l'espace.
+
+## Colonnes affichées
+
+Sur les pages `Factures` et `Dépenses`, vous choisissez les colonnes visibles.
+
+![Menu Options ouvert avec les colonnes au choix, les colonnes verrouillées et les lignes par défaut](/img/v350-tableaux-colonnes.webp)
+
+1. Ouvrez `Options`.
+2. Sous `Colonnes affichées`, activez ou désactivez une colonne (1). Le changement est immédiat.
+3. Les colonnes avec un cadenas (2) restent toujours affichées.
+4. `Colonnes par défaut` (3) rétablit le choix de départ.
+5. `Lignes par défaut` (4) règle le nombre de lignes.
+
+Ce réglage est personnel. Une colonne masquée n'est plus proposée dans les filtres, mais elle reste dans l'export Excel.
+
+Si le tableau est plus large que l'écran, une barre de défilement apparaît en bas.
+
+## Exporter vers Excel
+
+1. Appliquez vos filtres ou votre recherche.
+2. Cliquez sur `Excel`.
+
+Le fichier contient toutes les lignes trouvées, pas seulement la page affichée.
+
+## Création rapide
+
+Certaines listes, comme les dépenses, les articles ou les mouvements libres, ont une première ligne avec le signe `+`. Elle permet d'enregistrer sans ouvrir de formulaire.
+
+1. Cliquez sur cette première ligne.
+2. Remplissez les champs.
+3. Cliquez sur `Enregistrer`, ou sur `Abandonner` pour annuler la saisie.
+
+## Actions groupées
+
+Traitez plusieurs lignes en une fois sur les listes qui le proposent.
+
+![Lignes cochées dans une liste et barre des actions groupées en bas de l'écran](/img/v350-tableaux-actions-groupees.webp)
+
+1. Ouvrez `Options` et cliquez sur `Actions groupées`.
+2. Cochez les lignes (1). La case de l'en-tête (2) coche toutes les lignes trouvées, sur toutes les pages.
+3. Dans la barre du bas, choisissez une action (3), par exemple `Exporter`.
+4. Vérifiez le message, puis confirmez.
+
+Les actions dépendent de la liste : annuler des factures, retirer des articles des stocks, changer une catégorie. Annuler ou supprimer en lot est réservé à l'administrateur et aux responsables.
+
+À la fin, un bilan indique les lignes traitées et refusées. Gardez la page ouverte jusque-là.
+
+Pour sortir, cliquez sur la croix de la barre ou sur `Quitter la sélection` dans `Options`.

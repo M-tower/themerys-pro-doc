@@ -1,58 +1,45 @@
 ---
 sidebar_position: 1
+description: Créez votre compte THEMERYS Pro, activez-le avec le lien reçu par e-mail et choisissez votre mot de passe.
 ---
 
 # Inscription
 
-Il n'y a rien de plus simple! 🤗
+Créez votre espace en quelques minutes : un formulaire court, un e-mail à confirmer, un mot de passe à choisir.
 
 ## Créez votre compte utilisateur
 
-1. **Accéder à THEMERYS Pro** via le lien **[themerys.com](https://themerys.com/identification.php?insc=1)**.
-2. Une fois sur la page, entrez les informations demandées.
+1. Ouvrez **[la page d'inscription](https://themerys.com/identification.php?insc=1)**, ou cliquez sur `Inscrivez-vous` depuis **[themerys.com](https://themerys.com)**.
+
+![Formulaire d'inscription avec le nom, l'e-mail, la case des conditions générales et le bouton Démarrer](/img/v350-inscription-formulaire.webp)
+
+2. Saisissez votre nom et votre e-mail (1).
+3. Cochez `J'accepte les conditions générales` (2).
+4. Cliquez sur `Démarrer` (3).
+
+L'écran `Félicitations` confirme la création du compte.
+
 :::warning
 
-Vous devez porter une attention particulière au champ **Email**, car des liens de vérification peuvent êtres envoyés dans votre boite mail.
-Nous verrons cela par la suite.
+Vérifiez bien votre e-mail avant de valider : le lien d'activation y est envoyé, et cette adresse sert ensuite à vous connecter.
 
 :::
-3. Cliquez sur `J'accepte les conditions générales` puis sur le bouton `DÉMARRER`
 
-![img alt](/img/signup.webp)
-
-4. Si tout se passe bien, Vous devez avoir un message de félicitations 🥳
-
-![img alt](/img/signup-congrat.webp)
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées.
-- Rééssayez l'insciption depuis le début.
-- Cliquez sur le bouton `Contact` en bas de la page, puis écrivez-nous pour demander de l'aide.
-
-:::
+Un message indique que l'adresse est déjà utilisée ? Vous avez déjà un compte. Cliquez sur `Connectez-vous`, ou demandez un **[nouveau mot de passe](../intro.md#mot-de-passe-oublié)**.
 
 ## Confirmation
-Maintenant, direction votre boite mail pour retrouver le message que **THEMERYS** vous a envoyé!
 
-N'hésitez pas à consulter vos spams, si vous ne trouvez pas de message.
-Notez également qu'il peut arriver que le message mette un peu de temps à vous parvenir (quelques minutes).
+1. Ouvrez l'e-mail dont l'objet commence par « Votre compte tout neuf ». Regardez aussi dans les courriers indésirables.
+2. Cliquez sur le lien.
+3. Choisissez un mot de passe d'au moins 8 caractères, puis saisissez-le une seconde fois.
+4. Cliquez sur `Confirmer`.
 
-![img alt](/img/signup-mail.webp)
-Message avec l'expéditeur au nom de **Themerys**.
+Votre espace se prépare et le tableau de bord s'ouvre.
 
-Une fois que vous avez reçu le message, procédez comme suit :
+:::note
 
-1. Ouvrez le message et **cliquez sur le lien** qu'il contient
+Le lien est valable 7 jours. S'il a expiré, la page affiche `Ce lien a expiré.` Cliquez sur `Renvoyer le lien` pour en recevoir un nouveau.
 
-![img alt](/img/confirmation-link.webp)
+:::
 
-<!-- <img src="/img/confirmation-link.webp" alt="Lien de confirmation" width="50%" /> -->
-
-2. Une fois sur la nouvelle page, définissez votre mot de passe dans le premier champs, puis 
-confirmez le dans le deuxième.
-
-![img alt](/img/confirmation-set-pwd.webp).
-
-3. Cliquez sur le bouton `CONFIRMER` puis patientez quelques instants, le temps que themerys créé votre espace.
+Étape suivante : **[configurer votre espace](./configuration/infos-entreprise.md)**.

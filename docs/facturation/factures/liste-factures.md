@@ -1,130 +1,179 @@
 ---
 sidebar_position: 1
+description: Retrouvez vos factures dans THEMERYS Pro, suivez les paiements en retard, enregistrez un paiement, partagez une facture par lien ou QR code et annulez-la.
 ---
 
 # Liste de Factures
-Dans **THEMERYS Pro**, vous retrouverez la liste de vos factures ou devis dans la rubrique `Facturation`.
+
+Suivez toutes vos factures sur une page : ce qui est payé, ce qui reste dû et ce qui est en retard.
 
 ## Accéder à la liste
-Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Facturation` puis sur `facture`.
 
-![img alt](/img/factures-goto.webp)
+Dans le menu de gauche, cliquez sur `Facturation`, puis sur `Factures`.
 
-## Présentation
-### Affichage par période
-Dans **THEMERYS Pro** vous avez la possibilité sur certaines pages d'y afficher les données par période. Cela se fait grâce à la barre de filtre (1) 
-présente en haut de la page.
-Si vous voulez en savoir plus sur le fonctionnement de la `barre de filtre` de **THEMERYS Pro**, veuillez consulter
-la **[documentation de la barre de filtre](../../outils/barre-de-filtre)**.
+## Structure de la page
 
-### Les stats
-Juste en dessous de la barre des filtres, vous pouvez apercevoir : 
-- le nombre total de clients facturés (2),
-- le total des montants facturés (3),
-- le total des restes à payer (4),
-- le total des paiements en retard (5) : conditionné par des modalités de type `par échéances`.
+![Page Factures avec la période, les chiffres, les barres de progression, les onglets et le bouton Créer](/img/v350-liste-factures-structure.webp)
 
-### Les panneaux de rapports
-Avant le tableau de liste, vous avez des barres de progression illustrant :
-- le total des montants `payés` par rapport aux `total facturé` (6),
-- le nombre de factures `livrées` par rapport aux `factures à livraison` (7),
-- les `factures soldées` par rapport à toutes les factures enregistrées (8).
-
-### Les tableaux de données
-Juste en dessous se trouve le tableau (9) de liste.
-
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../../outils/tableaux)** dédiée.
-![img alt](/img/factures-structure.webp)
-
-Parmi les colonnes présentées, certaines vous permettent de savoir en un coup d'oeil la situation de la facture.
-Nous avons donc :
-
-`Prochaine étape à payer` (1) : pour les factures avec une modalité de type `par étapes`, vous y avez le nom de l'étape de paiement avec le montant. Et pour les factures `à échéances`, vous y trouverez la date du prochain paiement et le montant.
+- `Affichage par période` (1) limite la page à la période choisie. Voir la **[barre de filtre](../../outils/barre-de-filtre.md)**.
+- Les chiffres (2) : `Clients facturés`, `Total facturé`, `Reste à payer` et `Paiements en retard`. Sous ce dernier, `Consulter la liste` affiche les factures concernées.
+- Les barres (3) comparent le montant payé au total facturé, les livraisons effectuées aux factures avec livraison, et les factures soldées à toutes les factures.
+- Les onglets (4) : `Vos factures`, `Les paiements clients` et `Classement clients`.
+- Le bouton `+ Créer` (5) ouvre une nouvelle facture. Sa flèche propose `Importer des données`.
 
 :::note
 
-Vous avez des notifications visuelles dans cette colonne sous la forme d'un point qui peut être :
-- **jaune** si la date se rapproche (dans les 2, 3 jours),
-- **rouge** si la date est dépassée
+Les chiffres et les barres ne sont visibles que par les administrateurs et les collaborateurs autorisés à voir les statistiques.
 
 :::
 
-`État` (2) : cette colonne peut contenir plusieurs indications à la fois, en forme d'icones. Ainsi on peut avoir :
-- ![img alt](/img/factures-icone-soldee.webp) si la facture est soldée,
-- ![img alt](/img/factures-icone-livree.webp) si les commandes liées à la facture sont livrées,
-- ![img alt](/img/factures-icone-liee-proforma.webp) si la facture a été générée à partir d'un proforma,
-- ![img alt](/img/factures-icone-envoyee.webp) si la facture a été envoyé par mail depuis **THEMERYS Pro**.
+Au-dessus du tableau, `Affichage par client` montre les factures d'un seul client, avec son total, le montant réglé et le montant dû.
 
-![img alt](/img/factures-colonnes.webp)
+Pour les filtres, la recherche et l'export, consultez la page **[Les tableaux de liste](../../outils/tableaux.md)**.
+
+### Choisir les colonnes affichées
+
+Ouvrez `Options`, au-dessus du tableau.
+
+- `Colonnes affichées` : activez ou masquez `Payé`, `Reste à payer`, `Proch. étape à payer`, `Composition` et `Créé par`. Les colonnes marquées d'un cadenas restent toujours affichées.
+- `Colonnes par défaut` rétablit l'affichage d'origine.
+- `Lignes par défaut` fixe le nombre de lignes affichées à l'ouverture de la page.
+
+Ce réglage est personnel : il ne change rien pour vos collègues.
+
+### Lire la situation d'une facture
+
+La colonne `État` réunit plusieurs icônes. Passez la souris dessus pour lire leur signification.
+
+| Icône | Signification |
+| --- | --- |
+| Pastille verte cochée | La facture est soldée |
+| Croix rouge | La facture est annulée, sa ligne est grisée |
+| Camion vert | Les commandes sont livrées |
+| Remorque bleue | Les articles loués sont chez le client |
+| Remorque verte | Les articles loués sont revenus |
+| Document gris | La facture vient d'un proforma |
+| Ticket gris | La facture vient d'un ticket de caisse |
+| Enveloppe | La facture a été envoyée par mail |
+
+La colonne `Proch. étape à payer`, masquée au départ, donne la prochaine étape ou la prochaine date de paiement, avec son montant. Pour les paiements par échéances, un point la complète :
+
+- **orange** : le paiement est attendu dans les 3 jours ;
+- **rouge** : la date est arrivée ou dépassée.
 
 ## Créer une nouvelle facture
-Tout d'abord, vous devez savoir qu'il vous est possible de lancer la création d'une facture depuis le `bouton d'ajout rapide` présent sur toutes les pages connectées.
-![img alt](/img/factures-ajout-rapide.webp)
 
-Néanmoins, une fois sur la pages des `factures`, pour ajouter une nouvelle facture à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` (1) situé juste au dessus du champ de recherche (2).
-Vous serez redirigé(e)s sur la **[pages d'édition](./edition-facture)**.
+Cliquez sur `+ Créer`. Depuis une autre page, cliquez sur le bouton `+` de la barre du haut, puis sur `Nouvelle facture`.
 
-:::info
-
-Dans **THEMERYS Pro** et contrairement aux autres entités, les documents de facturation (factures, proforma) disposent d'une page d'édition. 
-Cela nous permet de vous proposer le plus d'options possibles pour la création de vos documents.
-
-:::
-
-![img alt](/img/factures-creation.webp)
+La **[page d'édition](./edition-facture.md)** s'ouvre.
 
 ## Modifier une facture
-Si vous souhaitez modifier les informations d'une facture, il vous faudra :
-1. **Trouver la facture dans la liste** 
 
-Si vous ne la voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (de préférence le **numero du document**, la **raison sociale** du client).*
+1. Retrouvez la facture avec le champ de recherche, par son numéro ou le nom du client.
+2. Ouvrez le menu de la ligne avec la flèche, à droite.
+3. Cliquez sur `Modifier`.
 
-2. **Page d'édition** 
+:::note
 
-Vous devez ensuite cliquer sur le bouton d'action situé à l'extrémité droite de la ligne (2), puis sur `Modifier` (3).
-Cela déclenchera une redirection vers la **[pages d'édition](./edition-facture)**.
-
-![img alt](/img/factures-modifier.webp)
-
-## Autres actions
-En plus de la modification, vous pouvez effectuer d'autres actions :
-- afficher la facture (cela peut se faire également en cliquant sur la ligne de la concernée dans le tableau),
-- consulter la **[fiche du projet](../../activités/projets/fiche-projet)** (si liée),
-- **[relancer les clients](#les-relances-sur-les-paiements)** sur les paiements,
-- dupliquer (créer une copie),
-- afficher le devis parent (si la facture a été générée à partir d'un proforma),
-- consulter les **[bons de livraison](../../stocks/bons-sortie)** émis (pour les factures concernées)
-- consulter les **[bons de retour](../../stocks/bons-retour)** émis (pour les factures concernées)
-- supprimer la facture
-
-Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/factures-action-bouton.webp)
-
-### Les relances sur les paiements
-Dans **THEMERYS Pro**, il vous est possible de gérer les relances sur une facture. 
-Il vous est donc possible d'enregistrer vos relances effectuées : 
-- `par appel` : où vous notez un résumé de la conversation,
-- `par mail` : où vous envoyez directement un mail de relance depuis l'aapplication.
-
-**Formulaire de relance**
-
-Dès que vous cliquez sur l'option `Relance` depuis le **[bouton d'action](#autres-actions)** de la ligne souhaitée, Vous vous trouverez face au formulaire de relance.
-
-Il est composé de 2 parties : le panneau d'enregistrement des relances (1) et la liste des relances déjà effectuées (2).
-
-Dans le panneau d'enregistrement, vous pouvez y choisir le type de relance (3) et dans la liste, vous pouvez utiliser le bouton d'action (4) sur les lignes pour afficher le contenu de chaque relance (5).
-
-![img alt](/img/factures-form-relance.webp)
-
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../../outils/contact-support)**!
+Une facture annulée ou issue d'un ticket de caisse ne se modifie pas.
 
 :::
+
+## Afficher, imprimer et partager une facture
+
+Cliquez sur la ligne de la facture. Le document s'ouvre.
+
+![Facture affichée avec les boutons pour imprimer, modifier, copier le lien et afficher le code QR](/img/v350-liste-factures-apercu.webp)
+
+- L'imprimante (1) prépare le PDF.
+- Le crayon (2) ouvre la page d'édition.
+- Le maillon (3) copie le lien de téléchargement. Collez-le dans un message à votre client. Le lien est **valable jusqu'à minuit**.
+- Le code QR (4) s'affiche à la place du document. Votre client le scanne pour ouvrir le même lien. `Retour au document` revient à la facture.
+
+Pour envoyer la facture par mail, utilisez l'onglet `Envoyer` de la **[page d'édition](./edition-facture.md#envoyer-la-facture-par-mail)**.
+
+## Enregistrer un paiement
+
+Un paiement s'ajoute après l'enregistrement de la facture. Dans le menu de la ligne, cliquez sur `Paiements` : l'onglet `Les paiements clients` s'ouvre sur cette facture.
+
+![Onglet Les paiements clients avec la ligne d'ajout d'un paiement remplie](/img/v350-liste-factures-paiement.webp)
+
+1. Cliquez sur la première ligne du tableau, `Ajouter un paiement` (1).
+2. Choisissez la facture. Le montant (2) reprend le reste à payer. Diminuez-le pour un paiement partiel.
+3. Choisissez le mode de paiement (3), puis la caisse ou le compte qui reçoit l'argent (4).
+4. Ajoutez une référence si besoin : numéro de chèque ou de reçu.
+5. Cliquez sur `Enregistrer` (5).
+
+| Mode | Où va l'argent |
+| --- | --- |
+| `Espèce` | La caisse choisie |
+| `Virement` ou `Carte B.` | Le compte bancaire choisi |
+| `Mobile money` | Le compte mobile money choisi |
+| `Chèque` | Aucun compte : le chèque reste en attente de dépôt |
+
+Seuls les caisses et les comptes actifs sont proposés. Vous pouvez ensuite `Imprimer la facture avec le nouveau solde`.
+
+### Annuler un paiement
+
+Seuls les administrateurs et les responsables peuvent annuler un paiement.
+
+1. Dans l'onglet `Les paiements clients`, ouvrez le menu de la ligne et cliquez sur `Annuler`.
+2. Indiquez le motif, puis cliquez sur `Oui je confirme`.
+
+L'annulation est définitive. Un paiement par chèque dont le dépôt est déjà déclaré ne peut pas être annulé.
+
+## Les relances sur les paiements
+
+Gardez la trace de vos rappels, ou envoyez un mail de relance.
+
+1. Dans le menu de la ligne, cliquez sur `Relance de paiement`.
+2. Choisissez le type :
+   - `Par Appel` : notez la date et le résumé de la conversation, puis cliquez sur `Enregistrer` ;
+   - `Par Mail` : vérifiez l'adresse et l'objet, écrivez le message, puis cliquez sur `Envoyer`.
+
+Les relances déjà faites apparaissent à droite, avec leur contenu.
+
+:::note
+
+Une relance porte sur une étape ou une échéance à payer. Si la facture n'en a pas, ajoutez-en dans ses **[modalités de paiement](./edition-facture.md#les-modalités-de-paiement)**.
+
+:::
+
+## Annuler une facture
+
+Une facture ne se supprime pas : elle s'annule et reste dans la liste, grisée, avec une croix rouge.
+
+:::warning
+
+L'annulation est **irréversible**. La facture, ses paiements et ses mouvements associés sont marqués comme annulés, de façon définitive.
+
+:::
+
+Seuls les **administrateurs** et les **responsables** voient cette option.
+
+1. Dans le menu de la ligne, cliquez sur `Annuler`.
+2. Lisez le message et indiquez le `Motif de l'annulation`.
+3. Cliquez sur `Oui je confirme`. Pour renoncer, cliquez sur `Abandonner`.
+
+Bon à savoir :
+
+- si la facture vient d'un proforma, ce proforma redevient modifiable ;
+- la facture d'un projet bouclé ne peut pas être annulée ;
+- une facture issue d'un ticket de caisse ne s'annule pas ici.
+
+### Annuler plusieurs factures
+
+Ouvrez `Options`, cliquez sur `Actions groupées`, cochez les factures, puis cliquez sur `Annuler`. Le motif s'applique à toute la sélection. Les factures non concernées sont ignorées.
+
+## Autres actions
+
+![Menu d'une ligne de facture avec les actions Afficher, Modifier, Dupliquer, Paiements, Relance de paiement et Annuler](/img/v350-liste-factures-menu.webp)
+
+Selon la facture, le menu de la ligne propose aussi :
+
+- `Dupliquer` : prépare une copie, sans les paiements. Cette action n'existe pas pour une facture issue d'un ticket de caisse ;
+- `Consulter la fiche du projet` : ouvre la **[fiche du projet](../../activités/projets/fiche-projet.md)** lié ;
+- `Afficher le devis parent` : ouvre le proforma d'origine ;
+- `Afficher le ticket POS parent` : ouvre le ticket de caisse d'origine ;
+- `Livraisons d'articles` : ouvre les **[bons de sortie](../../stocks/bons-sortie.md)** de la facture ;
+- `Retours après location` : ouvre les **[bons de retour](../../stocks/bons-retour.md)** des articles loués.

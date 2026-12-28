@@ -1,104 +1,91 @@
 ---
 sidebar_position: 1
+description: Suivez vos proforma dans THEMERYS Pro, créez une nouvelle version, activez celle que le client retient et transformez-la en facture.
 ---
 
 # Liste de Proforma
-Dans **THEMERYS Pro**, vous retrouverez la liste de vos proforma ou devis dans la rubrique `Facturation`.
+
+Suivez vos proforma, gardez plusieurs versions d'une même offre et transformez la bonne en facture.
 
 ## Accéder à la liste
-Dans le menu de gauche, vous pouvez y accéder en cliquant sur `Facturation` puis sur `Proforma`.
 
-![img alt](/img/proforma-goto.webp)
+Dans le menu de gauche, cliquez sur `Facturation`, puis sur `Proforma`.
 
-## Présentation
-### Affichage par période
-Dans **THEMERYS Pro** vous avez la possibilité sur certaines pages d'y afficher les données par période. Cela se fait grâce à la barre de filtre (1) 
-présentes au dessus de l'espace réservée au tableau.
-Si vous voulez en savoir plus sur le fonctionnement de la `barre de filtre` de **THEMERYS Pro**, veuillez consulter
-la **[documentation de la barre de filtre](../../outils/barre-de-filtre)**.
+## Structure de la page
 
-### Les panneaux de rapports
-Avant le tableau de liste, vous avez des barres de progression illustrant :
-- le nombre de proforma `approuvés` par rapport aux `versions actives` (2),
-- le nombre de proforma `en attente` par rapport aux `versions actives` (3),
-- les `versions non actives` par rapport à tous les enregistrements (4),
+![Page Proforma avec la période, les barres de progression, le bouton Créer et les colonnes État et Version active](/img/v350-liste-proforma-structure.webp)
 
-### Les tableaux de données
-Juste en dessous se trouve le tableau (5) de liste.
+- `Affichage par période` (1) limite la page à la période choisie. Voir la **[barre de filtre](../../outils/barre-de-filtre.md)**.
+- Les barres (2) comparent les proforma approuvés et en attente aux versions actives, et les versions non actives à l'ensemble.
+- Le bouton `+ Créer` (3) ouvre un nouveau proforma.
+- La colonne `État` (4) donne la situation de la version active.
+- La colonne `Version active` (5) marque d'une étoile la version retenue. Un document gris indique qu'une facture en a été tirée, une enveloppe que le proforma a été envoyé par mail.
 
-Si vous voulez en savoir plus sur le fonctionnement des `tableaux de liste` de **THEMERYS Pro**, veuillez consulter
-la **[documentation](../../outils/tableaux)** dédiée.
-![img alt](/img/proforma-structure.webp)
+Pour les filtres, la recherche et l'export, consultez la page **[Les tableaux de liste](../../outils/tableaux.md)**.
 
-Parmi les colonnes présentées, certaines vous permettent de savoir en un coup d'oeil la situation du proforma.
-Nous avons donc :
+### Les états d'un proforma
 
-`État` (1) ne concernant que les versions actives, vous pouvez avoir : `En attente`, `Approuvé` et `Sans suite`.
-
-`Vesrion active` (2) qui est marquée par une étoile ⭐ si c'est le cas. D'autre icones peuvent également y faire leur apparition 
-comme celui d'un document (3) si le proforma est à la source d'une facture.
-
-![img alt](/img/proforma-colonnes.webp)
+- `En attente` : l'offre est en cours de validité.
+- `Approuvé` : une facture a été générée.
+- `Sans suite` : la date de fin de validité est dépassée.
 
 ## Créer un nouveau proforma
-Tout d'abord, vous devez savoir qu'il vous est possible de lancer la création d'une facture depuis le `bouton d'ajout rapide` présent sur toutes les pages.
-![img alt](/img/proforma-ajout-rapide.webp)
 
-Néanmoins, une fois sur la pages des `Proforma`, vous trouverez un tableau de liste (1).
+Cliquez sur `+ Créer`. Depuis une autre page, cliquez sur le bouton `+` de la barre du haut, puis sur `Nouveau proforma`.
 
-Pour ajouter un nouveau proforma à la liste, il vous suffirait de cliquer sur le bouton `+ CRÉER` (2) situé juste au dessus du champ de recherche.
-Vous serez redirigé(e)s sur la **[pages d'édition](./edition-proforma)**.
+La **[page d'édition](./edition-proforma.md)** s'ouvre.
 
-:::info
+## Modifier un proforma
 
-Dans **THEMERYS Pro** et contrairement aux autres entités, les documents de facturation (factures, proforma) disposent d'une page d'édition. 
-Cela nous permet de vous proposer le plus d'options possibles pour la création de vos documents.
+Dans le menu de la ligne, cliquez sur `Modifier`.
+
+:::note
+
+Dès qu'une facture est générée, aucune version du proforma ne peut plus être modifiée. Si la facture est annulée, le proforma redevient modifiable.
 
 :::
 
-![img alt](/img/proforma-creation.webp)
+## Gérer les versions
 
-## Modifier un proforma
-Si vous souhaitez modifier les informations d'un proforma, il vous faudra :
-1. **Trouver le proforma dans la liste** 
+Votre client demande un changement ? Gardez l'offre d'origine et créez une version.
 
-Si vous ne le voyez pas dans la liste qui vous est présentée, utilisez le champs de recherche (1) du tableau
-en y entrant une information qui lui est propre (de préférence le **numero du document**, la **raison sociale** du client ou prospect).*
+![Menu d'une ligne de proforma avec les actions Modifier, Nouvelle version, Générer la facture, Dupliquer et Supprimer](/img/v350-liste-proforma-menu.webp)
 
-2. **Page d'édition** 
+1. Dans le menu de la ligne, cliquez sur `Nouvelle version`.
+2. Modifiez le document, puis cliquez sur `Enregistrer`. La version enregistrée devient la version active.
 
-Vous devez ensuite cliquer sur le bouton d'action situé à l'extrémité droite de la ligne (2), puis sur `Modifier` (3).
-Cela déclenchera une redirection vers la **[pages d'édition](./edition-proforma)**.
+Le client préfère une version précédente ? Dans le menu de celle-ci, cliquez sur `Activer cette version`. Une seule version est active à la fois.
+
+## Générer la facture
+
+1. Ouvrez le menu de la version active.
+2. Cliquez sur `Générer la facture`. La **[page d'édition de la facture](../factures/edition-facture.md)** s'ouvre, déjà remplie. Le client ne peut pas être changé.
+3. Vérifiez, puis cliquez sur `Enregistrer`.
+
+Le proforma passe à `Approuvé`. `Afficher la facture générée` ouvre la facture.
+
+## Afficher, imprimer et partager
+
+Cliquez sur la ligne du proforma. Vous pouvez l'imprimer, copier son lien de téléchargement, valable jusqu'à minuit, ou afficher son code QR. Les boutons sont les mêmes que pour **[une facture](../factures/liste-factures.md#afficher-imprimer-et-partager-une-facture)**.
+
+## Supprimer un proforma
+
+Un proforma se supprime, à la différence d'une facture, qui s'annule.
 
 :::warning
 
-Les proforma qui sont `Approuvés` (à l'origine d'une facture) ne peuvent plus être modifiés.
+La version supprimée ne reste pas dans la liste. S'il s'agit de la seule version, tout le proforma disparaît.
 
 :::
 
-![img alt](/img/proforma-modifier.webp)
+Dans le menu de la ligne, cliquez sur `Supprimer`, lisez le message, puis cliquez sur `Oui supprimer`.
+
+La suppression est refusée dans deux cas :
+
+- la version est approuvée : annulez d'abord la facture correspondante ;
+- la version est active et il en existe d'autres : activez-en d'abord une autre.
 
 ## Autres actions
-En plus de la modification, vous pouvez effectuer d'autres actions :
-- afficher le proforma (cela peut se faire également en cliquant sur la ligne du concerné dans le tableau),
-- créer une nouvelle version (option non disponible pour les proforma `Approuvés`),
-- activer la version,
-- générer la facture (option non disponible pour les proforma déjà `Approuvés`),
-- afficher la facture (s'il en est à l'origine),
-- consulter la **[fiche du projet](../../activités/projets/fiche-projet)**,
-- dupliquer (créer une copie),
-- supprimer le proforma
 
-Vous pouvez retrouvez ces options dans les boutons d'action à l'extrémité de chaque ligne du tableau.
-
-![img alt](/img/proforma-action-bouton.webp)
-
-:::info
-
-**Si vous avez un problème**, vous pouvez procéder comme suit :
-- Si vous avez un message d'erreur, lisez le! Cela peut vous aider à comprendre d'où vient le problème.
-- Vérifiez si toutes les étapes précitées ont été respectées. N'hésitez pas à reéssayer!
-- Vérifiez votre connexion internet!
-- Contactez le support en suivant les **[indications ici](../../outils/contact-support)**!
-
-:::
+- `Dupliquer` prépare un nouveau proforma à partir de celui-ci.
+- `Consulter la fiche du projet` ouvre la **[fiche du projet](../../activités/projets/fiche-projet.md)** lié.
