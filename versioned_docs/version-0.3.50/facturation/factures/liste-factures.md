@@ -98,7 +98,7 @@ Un paiement s'ajoute après l'enregistrement de la facture. Dans le menu de la l
 
 ![Onglet Les paiements clients avec la ligne d'ajout d'un paiement remplie](/img/v350-liste-factures-paiement.webp)
 
-1. Cliquez sur la première ligne du tableau, `Ajouter un paiement` (1).
+1. Dans la première ligne du tableau, `Ajouter un paiement`, cliquez sur le `+` (1).
 2. Choisissez la facture. Le montant (2) reprend le reste à payer. Diminuez-le pour un paiement partiel.
 3. Choisissez le mode de paiement (3), puis la caisse ou le compte qui reçoit l'argent (4).
 4. Ajoutez une référence si besoin : numéro de chèque ou de reçu.
