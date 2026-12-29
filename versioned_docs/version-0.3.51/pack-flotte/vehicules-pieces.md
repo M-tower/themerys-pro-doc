@@ -22,11 +22,11 @@ Dans le menu de gauche, cliquez sur `Véhicules`.
 
 ## Structure de la page
 
-![Liste des véhicules avec les onglets, le bouton Créer, les caractéristiques et le menu d'actions](/img/vehicules-structure.webp)
+![Liste des véhicules avec les onglets, le bouton Créer, les caractéristiques et le menu d'actions](/img/v351-vehicules-structure.webp)
 
 - Les onglets `Véhicules` et `Stocks de pièces` (1) font passer d'une liste à l'autre.
 - Le bouton `+ Créer` (2) ajoute un véhicule.
-- La colonne `Caractéristiques` (3) résume la situation de chaque véhicule par des icônes.
+- La colonne `Caractéristiques` (3) résume la situation de chaque véhicule par des icônes. Faites défiler le tableau vers la droite si elle n'est pas visible.
 - La flèche (4) ouvre le menu d'actions du véhicule.
 
 Dans `Options`, sous `Colonnes affichées`, choisissez les colonnes visibles : l'année, les compteurs ou le conducteur.
@@ -119,6 +119,6 @@ Le statut d'un composant se calcule tout seul :
 
 L'onglet `Stocks de pièces` liste vos pièces, avec la quantité disponible et le coût unitaire.
 
-![Liste des pièces détachées](/img/vehicules-pieces-liste.webp)
+![Liste des pièces détachées](/img/v351-pieces-liste.webp)
 
 Cliquez sur `+ Créer` pour ajouter une pièce, ou sur `Création rapide` pour la saisir directement dans le tableau.

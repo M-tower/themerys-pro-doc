@@ -16,7 +16,7 @@ Dans le menu de gauche, cliquez sur `Articles & prestations`.
 
 ## Structure de la page
 
-![Page Articles et prestations avec les onglets, les listes, le bouton Créer, les options et le menu d'une ligne](/img/v350-articles-structure.webp)
+![Page Articles et prestations avec les onglets, les listes, le bouton Créer, les options et le menu d'une ligne](/img/v351-articles-structure.webp)
 
 - Choisissez `Articles` ou `Prestations` (1).
 - Dans `Articles`, passez de `Tous vos Articles` à `Catégories` (2).
@@ -26,7 +26,7 @@ Dans le menu de gauche, cliquez sur `Articles & prestations`.
 
 Si les points de vente sont activés, les onglets `Options` et `Groupes d'options` s'ajoutent. Voir **[Créer vos options](./pack-restauration/options-note-cuisine.md#créer-vos-options)**.
 
-Dans `Options`, sous `Colonnes affichées`, choisissez les colonnes visibles. `Bénéfice`, par exemple, est masquée au départ.
+Dans `Options`, sous `Colonnes affichées`, choisissez les colonnes visibles, par exemple `Bénéfice` ou `Qté vendue`.
 
 Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](./outils/tableaux.md)** dédiée.
 

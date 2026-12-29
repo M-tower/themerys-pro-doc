@@ -61,10 +61,12 @@ Pour un frais simple du quotidien, saisissez la dépense directement dans le tab
 
 La fenêtre `Paiement personnalisé` convient à un paiement partiel, ou qui ne sort pas de la caisse.
 
-1. Indiquez le montant et la date. Le reste à payer se calcule tout seul.
-2. Choisissez le mode de paiement, puis la caisse ou le compte.
-3. Ajoutez une référence. Elle est obligatoire pour un chèque.
-4. Cliquez sur `Valider` pour revenir à la ligne, puis sur `Enregistrer`.
+![Fenêtre Paiement personnalisé avec le montant, la date, le mode, la référence et le compte](/img/v351-depenses-paiement.webp)
+
+1. Indiquez le montant (1) et la date (2). Le reste à payer se calcule tout seul.
+2. Choisissez le mode de paiement (3), puis la caisse ou le compte (5).
+3. Ajoutez une référence (4). Elle est obligatoire pour un chèque.
+4. Cliquez sur `Valider` (6) pour revenir à la ligne, puis sur `Enregistrer`.
 
 La dépense et son paiement sont enregistrés ensemble. Tant que vous n'avez pas cliqué sur `Enregistrer`, rien n'est gardé.
 

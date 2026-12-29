@@ -155,16 +155,21 @@ Cet onglet adapte **THEMERYS Pro** à votre activité : vos modules en haut, vos
 
 ### Vos modules
 
-Chaque module a sa carte. Son interrupteur l'active ou le désactive, et la carte indique son état.
+Chaque module a sa carte.
+
+![Cartes des modules Points de vente et Restaurant avec leur interrupteur, leur état et le lien qui les relie](/img/v351-parametres-modules.webp)
+
+- L'interrupteur (1) active ou désactive le module.
+- L'état (2) indique `Actif`, `Inactif` ou `En pause`, quand il manque un autre module.
+- `Liens et QR` (3) ouvre la liste de vos caisses.
+- Un lien (4) relie deux modules qui fonctionnent ensemble : `Indispensable` ou `En complément`. Survolez-le pour lire son explication.
 
 | Module | À quoi il sert |
 | --- | --- |
-| `Points de vente` | Vendre en caisse. `Liens et QR` ouvre la liste de vos caisses. |
+| `Points de vente` | Vendre en caisse. |
 | `Restaurant` | Envoyer les commandes en cuisine et au bar. Voir le **[Pack Restauration](./pack-restauration/presentation.md)**. |
 | `Projets clients` | Suivre les comptes de chaque **[projet](./activités/projets/liste-projets.md)**. Réservé aux formules payantes. |
 | `Flotte et maintenance` | Suivre vos véhicules et leur entretien. Voir le **[Pack Flotte](./pack-flotte/presentation.md)**. La carte permet aussi d'importer vos véhicules et leurs pièces depuis Excel. |
-
-Des liens relient les cartes qui fonctionnent ensemble : `Indispensable` ou `En complément`. Survolez un lien pour lire son explication.
 
 :::note
 
@@ -176,12 +181,14 @@ Si une carte affiche `Pack requis`, **[contactez-nous](https://themeryspro.com/#
 
 ### Réglages
 
+![Réglages de l'onglet Autres avec les taxes, le stock, l'affichage et l'écran de veille](/img/v351-parametres-reglages.webp)
+
 | Bloc | Ce que vous réglez |
 | --- | --- |
-| `TVA et autres taxes` | Vos taxes et vos combinaisons de taxes. Cliquez sur `Une taxe` ou sur `Une combinaison` pour en ajouter. |
-| `Stock` | `Vendre au-delà du stock`, `Déstocker à la facture` et `Réceptionner à l'achat`. |
-| `Affichage` | `Lots sur les bons` et `Éléments annulés`. |
-| `Écran de veille` | L'animation affichée après 5 minutes sans activité. |
+| `TVA et autres taxes` (1) | Vos taxes et vos combinaisons de taxes. Cliquez sur `Une taxe` ou sur `Une combinaison` pour en ajouter. |
+| `Stock` (2) | `Vendre au-delà du stock`, `Déstocker à la facture` et `Réceptionner à l'achat`. |
+| `Affichage` (3) | `Lots sur les bons` et `Éléments annulés`. |
+| `Écran de veille` (4) | L'animation affichée après 5 minutes sans activité. |
 
 ### Réinitialiser l'espace
 
