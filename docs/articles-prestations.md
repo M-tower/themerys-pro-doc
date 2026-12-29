@@ -26,6 +26,8 @@ Dans le menu de gauche, cliquez sur `Articles & prestations`.
 
 Si les points de vente sont activés, les onglets `Options` et `Groupes d'options` s'ajoutent. Voir **[Créer vos options](./pack-restauration/options-note-cuisine.md#créer-vos-options)**.
 
+Dans `Options`, sous `Colonnes affichées`, choisissez les colonnes visibles. `Bénéfice`, par exemple, est masquée au départ.
+
 Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](./outils/tableaux.md)** dédiée.
 
 ## Créer un article
@@ -54,9 +56,15 @@ Un article composé réunit d'autres articles : un menu, un kit ou une recette.
 2. Dépliez la rubrique `Composition`. Elle s'appelle `Composition & Options` si les points de vente sont activés.
 3. Cliquez sur `Ajouter un autre article au tableau`, puis indiquez l'article et sa quantité.
 
+Un article composé se crée sans stock de départ.
+
 ### Suivre le stock
 
 Dans la rubrique `Stocks`, `Activer la gestion de stock` fait apparaître l'article dans vos **[inventaires](./stocks/inventaires.md)**. Vous pouvez y régler le `Seuil d'Alerte`, la `Durée de vie` et l'alerte d'expiration.
+
+La quantité maximale doit être supérieure au seuil d'alerte.
+
+La quantité d'un article existant se change avec un **[bon de réception](./stocks/bons-reception.md)** ou un **[ajustement](./stocks/bons-ajustement.md)**.
 
 Sans gestion de stock, l'article reste utilisable dans les ventes et les achats, mais sans alerte de rupture.
 
@@ -78,7 +86,7 @@ Le menu d'une ligne permet de modifier la catégorie, de `Consulter les articles
 
 :::note
 
-Avec le module Restaurant, la catégorie indique aussi le poste qui prépare ses articles. Voir **[Écrans cuisine et bar](./pack-restauration/ecrans-cuisine-bar.md)**.
+Avec le module Restaurant, la catégorie indique aussi le poste qui prépare ses articles. Les articles sans poste portent une icône orange, et le repère `Sans poste`, au-dessus du tableau, les affiche d'un clic. Voir **[Écrans cuisine et bar](./pack-restauration/ecrans-cuisine-bar.md)**.
 
 :::
 

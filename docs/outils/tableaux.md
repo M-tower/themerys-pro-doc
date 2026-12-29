@@ -40,12 +40,12 @@ La liste `Afficher ... lignes`, au-dessus du tableau, change le nombre de lignes
 
 Pour garder ce choix, ouvrez `Options` :
 
-- sur les factures et les dépenses, choisissez `10`, `25`, `50` ou `100` sous `Lignes par défaut`. Ce réglage vous est personnel ;
+- sur les listes de factures, de dépenses, d'articles, de prestations, de véhicules et de pièces, choisissez `10`, `25`, `50` ou `100` sous `Lignes par défaut`. Ce réglage vous est personnel ;
 - sur les autres listes qui le proposent, cliquez par exemple sur `25 lignes par défaut`. Ce réglage vaut pour tout l'espace.
 
 ## Colonnes affichées
 
-Sur les pages `Factures` et `Dépenses`, vous choisissez les colonnes visibles.
+Sur les listes de factures, de dépenses, d'articles, de prestations, de véhicules et de pièces, vous choisissez les colonnes visibles.
 
 ![Menu Options ouvert avec les colonnes au choix, les colonnes verrouillées et les lignes par défaut](/img/v350-tableaux-colonnes.webp)
 

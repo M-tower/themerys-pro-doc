@@ -72,7 +72,7 @@ Pour un article loué, indiquez la `Durée de location` sous la ligne.
 
 :::note
 
-Si l'option `Facturer ou Vendre au-delà de la quantité disponible` est désactivée, la quantité facturée d'un article suivi en stock est limitée au stock disponible. Cette option se trouve dans `Paramètres`, onglet `Autres`.
+Si l'option `Vendre au-delà du stock` est désactivée, la quantité facturée d'un article suivi en stock est limitée au stock disponible. Cette option se trouve dans `Paramètres`, onglet `Autres`.
 
 :::
 
@@ -85,7 +85,7 @@ Une ligne déjà livrée ne peut plus être retirée.
 - `Total HT`, `Total TTC`, `Total Payé` et `Solde` se calculent seuls.
 - `Arrondi` apparaît seulement si le total a été arrondi. Voir **[Arrondir le total](#arrondir-le-total)**.
 
-Vos taxes se créent dans **[Paramètres](../../parametres.md)**, onglet `Autres`, bloc `TVA & Autres taxes`.
+Vos taxes se créent dans **[Paramètres](../../parametres.md)**, onglet `Autres`, bloc `TVA et autres taxes`.
 
 ### Les modalités de paiement
 

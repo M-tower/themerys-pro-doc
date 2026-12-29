@@ -43,7 +43,7 @@ Les articles sont rangés dans un entrepôt dont l'option `Utiliser pour recevoi
 
 ## Recevoir automatiquement
 
-Vous recevez toujours vos achats en totalité ? Dans `Paramètres`, onglet `Autres`, activez `Réception automatique des articles achetés`. Le stock se met alors à jour après chaque dépense d'achat d'articles.
+Vous recevez toujours vos achats en totalité ? Dans `Paramètres`, onglet `Autres`, activez `Réceptionner à l'achat`. Le stock se met alors à jour après chaque dépense d'achat d'articles.
 
 ## Consulter un bon
 
@@ -68,6 +68,6 @@ L'annulation est **irréversible**. Les quantités reçues sont retirées du sto
 
 Pour annuler plusieurs bons à la fois, ouvrez `Options`, puis `Actions groupées`.
 
-Pour revoir les bons annulés dans la liste, activez `Afficher les éléments annulés` dans `Paramètres`, onglet `Autres`.
+Pour revoir les bons annulés dans la liste, activez `Éléments annulés` dans `Paramètres`, onglet `Autres`.
 
 Vous rendez des articles à un fournisseur ? Voir **[Retours au fournisseur](./bons-renvoi.md)**.

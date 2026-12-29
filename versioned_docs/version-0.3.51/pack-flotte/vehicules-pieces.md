@@ -29,6 +29,8 @@ Dans le menu de gauche, cliquez sur `Véhicules`.
 - La colonne `Caractéristiques` (3) résume la situation de chaque véhicule par des icônes.
 - La flèche (4) ouvre le menu d'actions du véhicule.
 
+Dans `Options`, sous `Colonnes affichées`, choisissez les colonnes visibles : l'année, les compteurs ou le conducteur.
+
 Pour en savoir plus sur les `tableaux de liste`, consultez la **[documentation](../outils/tableaux.md)** dédiée.
 
 ### Lire les icônes

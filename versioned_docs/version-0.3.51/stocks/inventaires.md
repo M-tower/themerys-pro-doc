@@ -54,7 +54,7 @@ Une facture qui contient des articles crée des livraisons en attente. Une dépe
 
 Pour une location, un point orange signale une date proche et un point rouge un retard.
 
-### Vider le fil d'attente
+### Vider la file d'attente
 
 Le menu `Options` (4) permet de retirer toutes les entrées, toutes les sorties ou toutes les locations en attente.
 

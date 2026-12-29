@@ -36,7 +36,9 @@ Une erreur ? Ouvrez `Traités` et touchez `Remettre à traiter`.
 
 ## Régler l'écran
 
-Les boutons en haut à droite permettent de couper ou d'activer le son des nouvelles commandes, de passer en plein écran et de se déconnecter.
+L'écran est loin des yeux ? Le bouton `Taille du texte`, en haut à droite, agrandit les commandes. L'appareil garde ce choix.
+
+Les autres boutons permettent de couper ou d'activer le son des nouvelles commandes, de passer en plein écran et de se déconnecter.
 
 :::warning
 

@@ -37,11 +37,11 @@ La **[page d'édition](./edition-proforma.md)** s'ouvre.
 
 ## Modifier un proforma
 
-Dans le menu de la ligne, cliquez sur `Modifier`.
+Dans le menu de la version active, cliquez sur `Modifier`. Seule la version active se modifie : pour changer une autre version, cliquez d'abord sur `Activer cette version`.
 
 :::note
 
-Dès qu'une facture est générée, aucune version du proforma ne peut plus être modifiée. Si la facture est annulée, le proforma redevient modifiable.
+Dès qu'une facture est générée, aucune version du proforma ne peut plus être modifiée ni supprimée. Si la facture est annulée, le proforma redevient modifiable.
 
 :::
 
@@ -58,9 +58,11 @@ Le client préfère une version précédente ? Dans le menu de celle-ci, cliquez
 
 ## Générer la facture
 
-1. Ouvrez le menu de la version active.
+1. Ouvrez le menu de la version choisie par votre client.
 2. Cliquez sur `Générer la facture`. La **[page d'édition de la facture](../factures/edition-facture.md)** s'ouvre, déjà remplie. Le client ne peut pas être changé.
 3. Vérifiez, puis cliquez sur `Enregistrer`.
+
+Cette version n'est pas active ? Un message vous demande de confirmer. Elle devient active, puis la facture s'ouvre.
 
 Le proforma passe à `Approuvé`. `Afficher la facture générée` ouvre la facture.
 
@@ -80,9 +82,10 @@ La version supprimée ne reste pas dans la liste. S'il s'agit de la seule versio
 
 Dans le menu de la ligne, cliquez sur `Supprimer`, lisez le message, puis cliquez sur `Oui supprimer`.
 
-La suppression est refusée dans deux cas :
+La suppression est refusée dans trois cas :
 
-- la version est approuvée : annulez d'abord la facture correspondante ;
+- le proforma est déjà facturé ;
+- la version est liée à une facture, même annulée ;
 - la version est active et il en existe d'autres : activez-en d'abord une autre.
 
 ## Autres actions

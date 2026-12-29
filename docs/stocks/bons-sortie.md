@@ -44,7 +44,7 @@ Vous ne pouvez pas sortir plus que la quantité disponible. Le bon est refusé e
 
 ## Déstocker automatiquement
 
-Vous livrez toujours au moment de la facture ? Dans `Paramètres`, onglet `Autres`, activez `Déstocker automatiquement les articles facturés (locations comprises)`. Le stock se met alors à jour après chaque facture.
+Vous livrez toujours au moment de la facture ? Dans `Paramètres`, onglet `Autres`, activez `Déstocker à la facture`. Le stock se met alors à jour après chaque facture, locations comprises.
 
 ## Consulter un bon
 

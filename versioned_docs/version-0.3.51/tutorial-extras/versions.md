@@ -3,6 +3,32 @@
 <!-- ![img alt](/img/illus-update.webp) -->
 <img src="../../img/illus-update.webp" alt="Historique des versions" width="400" style={{ borderRadius: '12px'}} />
 
+## Version 0.3.51-beta
+
+- **Modules et réglages**
+
+    Activez vos modules depuis leurs cartes et voyez ceux qui fonctionnent ensemble. En savoir plus sur les **[paramètres](../parametres.md#vos-modules)**.
+
+- **Colonnes affichées**
+
+    Choisissez aussi les colonnes de vos articles, prestations, véhicules et pièces. En savoir plus sur les **[tableaux](../outils/tableaux.md#colonnes-affichées)**.
+
+- **Dépenses**
+
+    Détaillez un paiement partiel dans une fenêtre dédiée. La dépense et son paiement s'enregistrent ensemble. En savoir plus sur les **[dépenses](../depenses.md#détailler-le-paiement)**.
+
+- **Proforma**
+
+    Facturez en un clic la version choisie par votre client, même si elle n'est pas active. En savoir plus sur les **[versions](../facturation/proforma/liste-proforma.md#générer-la-facture)**.
+
+- **Pack Restauration**
+
+    Repérez les articles sans poste de préparation et agrandissez le texte des écrans Cuisine et Bar. En savoir plus sur les **[écrans](../pack-restauration/ecrans-cuisine-bar.md#régler-lécran)**.
+
+- **Caisse**
+
+    Lisez plus vite le rapport de clôture et imprimez-le sur une page.
+
 ## Version 0.3.50-beta
 
 - **Mobile money**

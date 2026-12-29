@@ -9,7 +9,7 @@ Regroupez les factures, proforma et dépenses d'un même chantier ou contrat, et
 
 :::info
 
-Les projets sont réservés aux formules payantes. Le menu `Activités` apparaît quand un administrateur active `Activer le module des projets clients`, dans **[Paramètres](../../parametres.md#autres)**, onglet `Autres`.
+Les projets sont réservés aux formules payantes. Le menu `Activités` apparaît quand un administrateur active le module `Projets clients`, dans **[Paramètres](../../parametres.md#autres)**, onglet `Autres`.
 
 :::
 

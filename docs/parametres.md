@@ -151,13 +151,41 @@ Pour imprimer vos informations bancaires ou vos conditions, activez `Afficher su
 
 ## Autres
 
-Cet onglet adapte **THEMERYS Pro** à votre activité. Vous pouvez y :
+Cet onglet adapte **THEMERYS Pro** à votre activité : vos modules en haut, vos réglages en dessous.
 
-- choisir le comportement des stocks et gérer vos taxes ;
-- activer des modules, par exemple les projets clients, la **[flotte de véhicules](./pack-flotte/maintenance.md)** ou le **[restaurant](./pack-restauration/presentation.md)** ;
-- importer vos véhicules et leurs pièces depuis un fichier Excel ;
-- activer l'écran de veille, qui s'affiche après 5 minutes sans activité ;
-- effacer tout ou partie des données de l'espace.
+### Vos modules
+
+Chaque module a sa carte. Son interrupteur l'active ou le désactive, et la carte indique son état.
+
+| Module | À quoi il sert |
+| --- | --- |
+| `Points de vente` | Vendre en caisse. `Liens et QR` ouvre la liste de vos caisses. |
+| `Restaurant` | Envoyer les commandes en cuisine et au bar. Voir le **[Pack Restauration](./pack-restauration/presentation.md)**. |
+| `Projets clients` | Suivre les comptes de chaque **[projet](./activités/projets/liste-projets.md)**. Réservé aux formules payantes. |
+| `Flotte et maintenance` | Suivre vos véhicules et leur entretien. Voir le **[Pack Flotte](./pack-flotte/presentation.md)**. La carte permet aussi d'importer vos véhicules et leurs pièces depuis Excel. |
+
+Des liens relient les cartes qui fonctionnent ensemble : `Indispensable` ou `En complément`. Survolez un lien pour lire son explication.
+
+:::note
+
+Le Restaurant fonctionne dans la caisse. Activez d'abord les `Points de vente`. Pour désactiver les `Points de vente`, désactivez d'abord le Restaurant.
+
+:::
+
+Si une carte affiche `Pack requis`, **[contactez-nous](https://themeryspro.com/#contact)** pour l'activer.
+
+### Réglages
+
+| Bloc | Ce que vous réglez |
+| --- | --- |
+| `TVA et autres taxes` | Vos taxes et vos combinaisons de taxes. Cliquez sur `Une taxe` ou sur `Une combinaison` pour en ajouter. |
+| `Stock` | `Vendre au-delà du stock`, `Déstocker à la facture` et `Réceptionner à l'achat`. |
+| `Affichage` | `Lots sur les bons` et `Éléments annulés`. |
+| `Écran de veille` | L'animation affichée après 5 minutes sans activité. |
+
+### Réinitialiser l'espace
+
+Tout en bas, vous pouvez effacer tout ou partie des données de l'espace.
 
 :::danger
 

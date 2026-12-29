@@ -32,6 +32,8 @@ Le pack vous intéresse ? **[Contactez-nous](https://themeryspro.com/#contact)**
 
 Suivez ces étapes une seule fois, dans l'ordre.
 
+Le module `Restaurant` s'active dans **[Paramètres](../parametres.md#vos-modules)**, onglet `Autres`, après les `Points de vente`.
+
 ### 1. Créer les postes de préparation
 
 Dans le menu de gauche, cliquez sur `Points de vente`, puis ouvrez l'onglet `Postes`.
@@ -48,7 +50,7 @@ Dans `Articles & Prestations`, modifiez chaque catégorie et choisissez son post
 
 :::warning
 
-Un article dont la catégorie n'a pas de poste n'apparaît sur **aucun écran**. La caisse vous le signale au moment de l'envoi.
+Un article dont la catégorie n'a pas de poste n'apparaît sur **aucun écran**. La caisse nomme les articles concernés au moment de l'envoi. Pour les trouver avant, cliquez sur `Sans poste`, au-dessus de la liste des articles.
 
 :::
 

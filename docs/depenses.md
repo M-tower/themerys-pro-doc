@@ -52,10 +52,27 @@ Pour un frais simple du quotidien, saisissez la dépense directement dans le tab
 2. Indiquez la date, le motif (1) et le total (2).
 3. Choisissez le règlement (3) :
    - `En espèces` : tout est payé le jour même. Choisissez la caisse ;
-   - `Personnalisé` : indiquez le montant réglé, la date, la référence, le mode et le compte ;
+   - `Personnalisé` : une fenêtre s'ouvre pour détailler le paiement, voir ci-dessous ;
    - `Non payée` : vous payerez plus tard.
 4. Choisissez le fournisseur (4), si besoin.
 5. Cliquez sur `Enregistrer` (5).
+
+### Détailler le paiement
+
+La fenêtre `Paiement personnalisé` convient à un paiement partiel, ou qui ne sort pas de la caisse.
+
+1. Indiquez le montant et la date. Le reste à payer se calcule tout seul.
+2. Choisissez le mode de paiement, puis la caisse ou le compte.
+3. Ajoutez une référence. Elle est obligatoire pour un chèque.
+4. Cliquez sur `Valider` pour revenir à la ligne, puis sur `Enregistrer`.
+
+La dépense et son paiement sont enregistrés ensemble. Tant que vous n'avez pas cliqué sur `Enregistrer`, rien n'est gardé.
+
+:::note
+
+Un mode de paiement n'est proposé que si vous avez un compte actif pour lui, en banque ou en Mobile money.
+
+:::
 
 ## Créer une nouvelle dépense
 
@@ -103,7 +120,7 @@ Une fenêtre propose la suite :
 - `Réception d'article` : déclarer les articles reçus dans un **[bon de réception](./stocks/bons-reception.md)** ;
 - `Nouvelle dépense`.
 
-Le stock peut aussi se mettre à jour seul après chaque achat d'articles : activez `Réception automatique des articles achetés` dans **[Paramètres](./parametres.md)**, onglet `Autres`.
+Le stock peut aussi se mettre à jour seul après chaque achat d'articles : activez `Réceptionner à l'achat` dans **[Paramètres](./parametres.md)**, onglet `Autres`.
 
 ## Les détails des paiements
 
